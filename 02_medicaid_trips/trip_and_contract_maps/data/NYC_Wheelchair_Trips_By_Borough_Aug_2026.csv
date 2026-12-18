@@ -1,0 +1,9 @@
+﻿Row type,Geography,Pickup trip legs,Drop-off trip legs
+Borough,Brooklyn,17216,16065
+Borough,Queens,13440,11362
+Borough,Bronx,12895,10795
+Borough,Manhattan,6546,10011
+Borough,Staten Island,1597,1399
+Other,Outside NYC,0,2060
+Other,Unknown,0,2
+Total,All records,51694,51694

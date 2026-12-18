@@ -1,0 +1,145 @@
+NAME,acs_population,acs_with_disability,acs_age65_74,acs_age75plus,acs_disabled_65_74,acs_disabled_75plus,acs_ambulatory,acs_ambulatory_65plus,state,public use microdata area
+St. Lawrence County PUMA; New York,105286,18595,11818,7495,3372,3556,8873,4389,36,00100
+"Clinton, Franklin, Essex & Hamilton Counties PUMA; New York",160939,27802,20665,13092,5515,6159,12780,6954,36,00200
+Warren & Washington Counties PUMA; New York,123440,19379,16717,10745,3383,4951,8789,5054,36,00300
+Herkimer (North & Central) & Oneida (Outer) Counties PUMA; New York,108009,16736,14257,8914,3191,4082,7600,3935,36,00401
+Oneida County (Central)--Greater Utica & Rome Cities PUMA; New York,156991,24650,16624,12400,3892,5884,11983,6151,36,00402
+"Otsego, Schoharie, Oneida (South) & Herkimer (South) Counties PUMA; New York",107094,14763,13407,8938,2974,3671,6707,3888,36,00403
+Jefferson & Lewis Counties PUMA; New York,129449,19336,13149,8452,3217,4357,8662,4731,36,00500
+Oswego County PUMA; New York,117188,18045,12634,7488,2899,3619,8054,3894,36,00600
+Onondaga County (Central)--Syracuse City PUMA; New York,143729,23911,12368,7017,3864,3135,11474,4666,36,00701
+Onondaga County (North) PUMA; New York,126990,16132,14231,8724,2731,3895,6789,3812,36,00702
+Onondaga County (Central)--Syracuse City (Outer) PUMA; New York,161928,20158,18374,14749,2707,6294,10195,6006,36,00703
+Cayuga & Onondaga (South) Counties PUMA; New York,106941,14603,13766,8818,2534,4041,6205,3515,36,00704
+Wayne & Seneca & Yates Counties PUMA; New York,146424,21528,18308,11487,3949,5293,10254,5730,36,00800
+Monroe County (East) PUMA; New York,133716,16496,16671,11805,3192,4959,7168,4855,36,00901
+Monroe County (Central)--Rochester City (East) PUMA; New York,104728,20122,8339,5168,2165,2477,9250,3424,36,00902
+Monroe County (Central)--Rochester City (West) PUMA; New York,101780,19270,8136,3656,2804,1768,8424,2798,36,00903
+Monroe County (Central)--Greece & Gates Towns PUMA; New York,124474,18463,14765,10754,3175,5026,8729,5137,36,00904
+Monroe County (North & West) PUMA; New York,104441,13346,11933,7231,2086,3050,5955,3063,36,00905
+Monroe County (South) PUMA; New York,178378,20368,19828,15091,2977,6508,7976,5747,36,00906
+"Genesee, Orleans & Wyoming Counties PUMA; New York",132671,19495,15873,10174,3822,4417,9950,5172,36,01000
+Niagara County (Southwest)--Greater Niagara Falls & North Tonawanda Area PUMA; New York,104228,17412,12161,8348,3241,3843,8670,4308,36,01101
+Niagara County (North & East) PUMA; New York,105347,14451,13395,7710,2775,3226,7007,3831,36,01102
+Erie County (Northwest) PUMA; New York,108020,14533,13671,7338,3170,3155,6791,3941,36,01201
+Erie County (North Central) PUMA; New York,128907,13165,14442,12154,1984,4613,5360,3431,36,01202
+Erie County (Northeast) PUMA; New York,111643,13123,13660,10300,2811,4113,5712,3887,36,01203
+Erie County (Central) PUMA; New York,153663,21744,16580,13066,3640,6134,10600,5791,36,01204
+Erie County (West Central)--Buffalo City (East) PUMA; New York,154311,27538,14711,7935,4647,4128,14012,5858,36,01205
+Erie County (West Central)--Buffalo City (West) PUMA; New York,120345,17646,9755,4958,2432,2098,7995,2855,36,01206
+Erie County (South) PUMA; New York,165498,21254,21362,14136,3934,6074,9866,5481,36,01207
+Livingston & Ontario Counties PUMA; New York,171830,25242,21351,14033,4774,6180,10720,5946,36,01300
+Madison & Cortland Counties PUMA; New York,113040,15111,12651,7947,2330,3429,6620,3380,36,01500
+Fulton & Montgomery Counties PUMA; New York,100851,16929,11802,7536,3019,3199,8290,3806,36,01600
+Schenectady County--Schenectady City PUMA; New York,158042,20507,16261,10711,3442,4507,9089,4715,36,01700
+Saratoga County (South & Central) PUMA; New York,114686,12481,13624,8836,2042,3823,5185,2991,36,01801
+Saratoga County (Outer) PUMA; New York,120736,14381,13978,8871,2990,3510,6496,3829,36,01802
+Rensselaer County--Troy City PUMA; New York,158807,22713,17310,10469,4081,4823,11015,5702,36,01900
+Albany County (East Central)--Albany City PUMA; New York,107540,15710,8492,5597,2264,2550,6797,3091,36,02001
+Albany County (Outside Albany City) PUMA; New York,204452,23341,24199,15708,4274,6742,9856,5852,36,02002
+Columbia & Greene Counties PUMA; New York,105468,15311,15566,10360,3705,3970,7516,4703,36,02100
+Broome County (West Central)--Greater Binghamton City & Greater Johnson City Village PUMA; New York,125803,20300,12272,9684,2617,4012,8541,4207,36,02201
+"Chenango, Delaware Counties & Broome County outside Greater Binghamton City PUMA; New York",159580,27089,21505,15178,5311,6830,13539,7364,36,02204
+Tompkins County PUMA; New York,102175,12238,9841,6289,1959,2250,4075,2251,36,02300
+"Tioga (South), Chemung (South) & Steuben (East) Counties--Elmira & Corning Cities PUMA; New York",125531,19116,14151,10234,3168,4810,9363,4960,36,02403
+"Steuben (outside Corning City), Schuyler, Chemung (North) & Tioga (North) Counties PUMA; New York",112602,17949,14635,9263,3479,4319,8226,4260,36,02404
+Cattaraugus & Allegany Counties PUMA; New York,122266,20483,14779,9198,3684,4342,9381,4685,36,02500
+Chautauqua County PUMA; New York,124637,22130,15531,10121,3798,4699,10168,4925,36,02600
+Sullivan & Ulster (West) Counties PUMA; New York,109498,17988,14921,8934,4108,3768,9305,4501,36,02701
+Ulster County (East) PUMA; New York,145827,19629,16432,11320,3146,5062,9637,5421,36,02702
+Dutchess County (North & East) PUMA; New York,113672,14911,13461,9354,2774,3675,6398,3746,36,02803
+Dutchess County (Southwest)--Fishkill & Wappinger town PUMA; New York,139416,19610,14500,10139,3737,4644,9632,5388,36,02804
+Putnam County & Southern Dutchess County PUMA; New York,135085,13276,14791,9504,2523,4231,5859,3853,36,02805
+Orange County (Northeast)--Greater Newburgh City PUMA; New York,123338,16124,11025,8215,2994,3660,7971,4085,36,02901
+Orange County (Northwest) PUMA; New York,126529,17039,12577,7224,3568,3557,8468,4137,36,02902
+Orange County (Southeast) PUMA; New York,146225,11554,10932,6629,1991,2799,5196,3069,36,02903
+Rockland County (North)--New City & Congers PUMA; New York,104131,10890,10674,8696,1832,3363,5502,3273,36,03001
+"Rockland County (South)--Orangetown, Clarkstown (South) & Ramapo (Southeast) Towns PUMA; New York",108695,11272,10483,9882,1866,4585,5173,3556,36,03002
+"Rockland County (West)--Spring Valley, Suffern Villages & Monsey PUMA; New York",124377,8012,7484,4581,1267,1849,3706,2039,36,03003
+Westchester County (Northwest) PUMA; New York,147795,15389,15423,11084,2641,4469,7235,4361,36,03102
+Westchester County (Northeast) PUMA; New York,135543,10823,14604,11391,1376,4287,4581,3165,36,03103
+Westchester County (Southeast)--White Plains & Rye City PUMA; New York,145756,12806,12633,11008,2122,4605,6134,4241,36,03110
+Westchester County (Central) PUMA; New York,110801,8378,11503,8535,1639,3388,4165,3111,36,03111
+Westchester County (Southwest)--Yonkers City PUMA; New York,208703,29405,19608,14914,4728,7129,15254,7857,36,03112
+Westchester County (South Central East)--Mount Vernon City PUMA; New York,118851,12865,11952,9314,2105,3873,6893,4287,36,03113
+Westchester County (South Central West)--New Rochelle City PUMA; New York,119287,11710,11575,7997,2360,3382,5201,3310,36,03114
+Nassau County (Northwest)--North Hempstead Town (North) PUMA; New York,117216,10049,12297,11418,1141,4575,4247,3194,36,03201
+Nassau County (Northeast)--Oyster Bay Town (North) & Glen Cove City PUMA; New York,111610,10574,13066,9962,1809,3882,4467,3178,36,03202
+Nassau County (East Central)--Oyster Bay Town (Central) PUMA; New York,104881,9500,11250,8908,1823,3866,5186,3795,36,03203
+Nassau County (West Central)--North Hempstead Town (South) PUMA; New York,117904,11142,11777,9218,2467,3607,5217,3942,36,03204
+Nassau County (West Central)--Hempstead Town (Northwest) PUMA; New York,118616,10363,12038,8516,1735,3718,5069,3435,36,03205
+Nassau County (Central)--Hempstead Town (North Central)--Meadowbrook Corridor PUMA; New York,154243,11909,12080,8076,2261,3332,7175,4009,36,03206
+Nassau County (Central)--Hempstead Town (Northeast) PUMA; New York,111342,11198,12744,8198,2522,3505,5886,3630,36,03207
+Nassau County (Southeast)--Oyster Bay Town (South) PUMA; New York,108981,11092,12571,8328,1968,3479,5039,3250,36,03208
+Nassau County (Central)--Hempstead Town (East Central) PUMA; New York,104516,9685,10810,6867,2016,2752,4781,3096,36,03209
+Nassau County (South Central)--Hempstead Town (Southeast) PUMA; New York,106386,9987,12370,8309,2311,3229,5427,3756,36,03210
+Nassau County (West Central)--Hempstead Town (West Central) PUMA; New York,114446,10932,12394,7656,1821,3406,5666,3637,36,03211
+Nassau County (Southwest)--Hempstead Town (Southwest) & Long Beach City PUMA; New York,109604,9565,11061,7890,1669,3343,4900,3388,36,03212
+Suffolk County (Northwest)--Huntington Town (North) PUMA; New York,99971,9570,11791,7507,1866,3116,5377,3128,36,03301
+Suffolk County (Northwest)--Huntington Town (South) PUMA; New York,102495,10180,11095,9227,1667,3731,4817,3514,36,03302
+Suffolk County (Northwest)--Smithtown Town PUMA; New York,114558,10719,10525,9247,1539,3560,4765,2961,36,03303
+Suffolk County (North Central)--Brookhaven Town (North) PUMA; New York,115245,11070,12288,9022,2463,3005,5151,3515,36,03304
+Suffolk County (East) PUMA; New York,158728,16463,24774,15905,3924,5698,7394,5235,36,03305
+Suffolk County (South Central)--Brookhaven Town (South) PUMA; New York,132913,13891,12851,7413,2490,2509,6954,3416,36,03306
+Suffolk County (Central)--Brookhaven Town (Central) PUMA; New York,127357,14474,12513,7855,2849,3283,7374,4252,36,03307
+Suffolk County (Central)--Brookhaven Town (West Central) PUMA; New York,110808,11490,10140,6959,1987,2859,6253,3350,36,03308
+Suffolk County (Central)--Islip Town (East) PUMA; New York,98882,9806,9672,7144,1871,2856,4686,3047,36,03309
+Suffolk County (Central)--Islip Town (Northwest) PUMA; New York,132800,13348,8795,6562,2580,3177,6526,3818,36,03310
+Suffolk County (Southwest)--Islip Town (South) PUMA; New York,105346,9700,9517,6477,1482,2718,4409,2278,36,03311
+Suffolk County (Southwest)--Babylon Town (Southeast) PUMA; New York,100788,10720,9824,6794,1815,2834,5608,3208,36,03312
+Suffolk County (West Central)--Babylon Town (Northwest) PUMA; New York,116231,11982,8744,8050,1862,3789,6023,3676,36,03313
+NYC-Manhattan Community District 3--Lower East Side & Chinatown PUMA; New York,152634,21301,17134,12785,3930,6938,12541,8315,36,04103
+NYC-Manhattan Community District 4--Chelsea & Hell's Kitchen PUMA; New York,117005,13540,11979,7190,3278,3733,7674,5310,36,04104
+NYC-Manhattan Community District 7--Upper West Side PUMA; New York,217351,21121,24484,21663,3606,8642,11758,8329,36,04107
+NYC-Manhattan Community District 8--Upper East Side & Roosevelt Island PUMA; New York,210689,17983,23417,24791,2699,8941,10247,8116,36,04108
+NYC-Manhattan Community District 9--Morningside Heights & Hamilton Heights PUMA; New York,112294,13563,8770,6535,2453,3677,7666,4227,36,04109
+NYC-Manhattan Community District 10--Harlem PUMA; New York,134603,18469,9656,6401,3557,3549,11201,5377,36,04110
+NYC-Manhattan Community District 11--East Harlem PUMA; New York,122979,21288,10579,7852,3352,4400,11882,6375,36,04111
+NYC-Manhattan Community District 12--Washington Heights & Inwood PUMA; New York,198083,33923,19039,12669,7200,7313,20022,11214,36,04112
+NYC-Manhattan Community Districts 1 & 2--Financial District & Greenwich Village PUMA; New York,157286,9217,12424,9320,1909,3647,4852,3763,36,04121
+"NYC-Manhattan Community Districts 5 & 6--Midtown, East Midtown, & Flatiron PUMA; New York",196676,15206,19478,18017,2377,5389,7101,4896,36,04165
+NYC-Bronx Community District 4--Highbridge & Concourse PUMA; New York,148888,26380,10493,6821,4401,4596,16342,7509,36,04204
+NYC-Bronx Community District 5--Morris Heights & Mount Hope PUMA; New York,133708,21673,8509,3596,3990,2102,11912,4881,36,04205
+"NYC-Bronx Community District 7--Fordham, Bedford Park, & Norwood PUMA; New York",131142,17934,8955,4777,3489,2682,11170,4818,36,04207
+"NYC-Bronx Community District 8--Riverdale, Kingsbridge, & Marble Hill PUMA; New York",95687,13721,10312,9133,2131,4187,7592,4690,36,04208
+NYC-Bronx Community District 9--Soundview & Parkchester PUMA; New York,170214,26698,14191,10581,4804,6307,16570,8673,36,04209
+NYC-Bronx Community District 10--Co-op City & Throgs Neck PUMA; New York,126986,20959,12679,11234,3697,6155,11475,7010,36,04210
+NYC-Bronx Community District 11--Pelham Parkway & Morris Park PUMA; New York,111117,15321,9253,7105,2491,3682,8481,4455,36,04211
+"NYC-Bronx Community District 12--Wakefield, Williamsbridge, & Eastchester PUMA; New York",159048,22664,13499,10513,3361,4840,12790,6144,36,04212
+"NYC-Bronx Community Districts 1 & 2--Melrose, Mott Haven, Longwood, & Hunts Point PUMA; New York",151326,32241,10539,7318,5016,5308,19595,8753,36,04221
+"NYC-Bronx Community Districts 3 & 6--Morrisania, Tremont, Belmont, & West Farms PUMA; New York",174431,34149,11906,7167,5276,4918,19097,8244,36,04263
+NYC-Brooklyn Community District 1--Williamsburg & Greenpoint PUMA; New York,202744,16933,11046,7434,3359,4070,9287,5880,36,04301
+NYC-Brooklyn Community District 2--Downtown Brooklyn & Fort Greene PUMA; New York,124694,11834,8024,6925,1998,3574,6149,4178,36,04302
+NYC-Brooklyn Community District 3--Bedford-Stuyvesant PUMA; New York,179854,19800,10753,7448,3814,4387,12270,6808,36,04303
+NYC-Brooklyn Community District 4--Bushwick PUMA; New York,111715,11938,6771,4635,1989,2558,6428,3453,36,04304
+NYC-Brooklyn Community District 5--East New York & Cypress Hills PUMA; New York,199886,24660,16736,11978,3705,7140,15827,8541,36,04305
+NYC-Brooklyn Community District 6--Park Slope & Carroll Gardens PUMA; New York,120445,8970,8888,5547,1952,2066,4597,2822,36,04306
+NYC-Brooklyn Community District 7--Sunset Park & Windsor Terrace PUMA; New York,118669,10576,9241,6032,2272,3397,5963,4154,36,04307
+NYC-Brooklyn Community District 8--Crown Heights (North) PUMA; New York,109117,12421,8546,4780,2483,2678,7436,4202,36,04308
+NYC-Brooklyn Community District 9--Crown Heights (South) PUMA; New York,96810,10865,8822,6784,2298,3197,6726,4299,36,04309
+NYC-Brooklyn Community District 10--Bay Ridge & Dyker Heights PUMA; New York,124363,13543,13590,10035,3213,4628,8152,5540,36,04310
+NYC-Brooklyn Community District 11--Bensonhurst & Bath Beach PUMA; New York,182104,18982,17685,13279,4208,7524,11923,8702,36,04311
+NYC-Brooklyn Community District 12--Borough Park & Kensington PUMA; New York,193810,14573,14879,8247,3204,4448,8324,5511,36,04312
+NYC-Brooklyn Community District 13--Coney Island & Brighton Beach PUMA; New York,108731,20767,14438,13684,4707,8920,14715,11161,36,04313
+NYC-Brooklyn Community District 14--Flatbush & Midwood PUMA; New York,158994,16913,15948,8842,3872,4539,10440,6828,36,04314
+NYC-Brooklyn Community District 15--Sheepshead Bay & Gravesend (East) PUMA; New York,155594,17528,18140,12895,4140,6712,11593,8593,36,04315
+NYC-Brooklyn Community District 16--Ocean Hill & Brownsville PUMA; New York,100698,15960,7881,4647,2568,2897,10165,4511,36,04316
+NYC-Brooklyn Community District 17--East Flatbush PUMA; New York,152019,15600,16061,10426,3171,4511,10039,6256,36,04317
+NYC-Brooklyn Community District 18--Canarsie & Flatlands PUMA; New York,191889,20222,21623,15094,4004,6324,12557,7892,36,04318
+NYC-Queens Community District 1--Astoria & Queensbridge PUMA; New York,175221,17171,13931,9211,3361,4283,9141,5447,36,04401
+"NYC-Queens Community District 2--Long Island City, Sunnyside, & Woodside PUMA; New York",123417,7670,9164,6384,2046,1966,4508,3181,36,04402
+NYC-Queens Community District 3--Jackson Heights & East Elmhurst PUMA; New York,161265,15845,14090,8834,3300,4131,8785,5189,36,04403
+NYC-Queens Community District 4--Elmhurst & Corona PUMA; New York,167899,16703,13288,9211,3417,4936,10020,6642,36,04404
+"NYC-Queens Community District 5--Ridgewood, Maspeth, & Middle Village PUMA; New York",180527,15830,16303,10479,3288,4450,8636,5455,36,04405
+NYC-Queens Community District 6--Forest Hills & Rego Park PUMA; New York,120718,13593,12932,11456,2605,5789,7996,5935,36,04406
+"NYC-Queens Community District 7--Flushing, Murray Hill, & Whitestone PUMA; New York",244198,24950,32175,23548,5720,9888,15416,11581,36,04407
+"NYC-Queens Community District 8--Fresh Meadows, Hillcrest, & Briarwood PUMA; New York",153876,15238,15737,11255,3017,5044,8999,5783,36,04408
+"NYC-Queens Community District 9--Kew Gardens, Richmond Hill, & Woodhaven PUMA; New York",148694,14969,13951,7424,3593,3824,9036,5614,36,04409
+NYC-Queens Community District 10--South Ozone Park & Howard Beach PUMA; New York,135360,15818,15276,9766,3480,4867,9372,5679,36,04410
+"NYC-Queens Community District 11--Auburndale, Bayside, & Douglaston PUMA; New York",120849,11785,15490,10808,2528,4552,7029,4964,36,04411
+"NYC-Queens Community District 12--Jamaica, St. Albans, & Hollis PUMA; New York",253624,27852,22617,15314,5748,7909,17923,10479,36,04412
+"NYC-Queens Community District 13--Queens Village, Bellerose, & Rosedale PUMA; New York",203788,22908,24119,17799,4293,7682,14056,8969,36,04413
+NYC-Queens Community District 14--The Rockaways PUMA; New York,127197,18170,11686,8187,2945,3734,10506,5035,36,04414
+NYC-Staten Island Community District 1--North Shore PUMA; New York,179739,18571,15743,9578,3504,4307,10104,5568,36,04501
+NYC-Staten Island Community District 2--Mid-Island PUMA; New York,140897,15654,15380,11031,3017,5304,9464,5816,36,04502
+NYC-Staten Island Community District 3--South Shore PUMA; New York,168694,16616,18162,11009,3759,4282,10195,5671,36,04503

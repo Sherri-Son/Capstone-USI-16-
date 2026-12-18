@@ -1,0 +1,18 @@
+ZIP->CD rows: 311 | ZIPs: 215 | CDs covered: 59 of 59 | sources: {'arya_2020_fallback': 36, 'manual (City Island = Bronx CD 10)': 1, 'mingda_2023': 178}
+Trips: 51,694
+Home ZIP -> CD matched: 99.9% | facility ZIP -> CD matched: 96.2%
+Top home ZIPs with no CD (mostly outside NYC): {'10550': 4, '12550': 2, '11520': 2, '10701': 2, '11803': 2, '10952': 2, '10950': 2, '11510': 1, '07011': 1, '11542': 1}
+DFTA contracts with positive FY2025 transportation units: 62
+ACS acs_population = S1810_C01_001E: Estimate!!Total!!Total civilian noninstitutionalized population
+ACS acs_with_disability = S1810_C02_001E: Estimate!!With a disability!!Total civilian noninstitutionalized population
+ACS acs_age65_74 = S1810_C01_017E: Estimate!!Total!!Total civilian noninstitutionalized population!!AGE!!65 to 74 years
+ACS acs_age75plus = S1810_C01_018E: Estimate!!Total!!Total civilian noninstitutionalized population!!AGE!!75 years and over
+ACS acs_disabled_65_74 = S1810_C02_017E: Estimate!!With a disability!!Total civilian noninstitutionalized population!!AGE!!65 to 74 years
+ACS acs_disabled_75plus = S1810_C02_018E: Estimate!!With a disability!!Total civilian noninstitutionalized population!!AGE!!75 years and over
+ACS acs_ambulatory = S1810_C02_047E: Estimate!!With a disability!!Total civilian noninstitutionalized population!!DISABILITY TYPE BY DETAILED AGE!!With an ambulatory difficulty
+ACS acs_ambulatory_65plus = S1810_C02_052E: Estimate!!With a disability!!Total civilian noninstitutionalized population!!DISABILITY TYPE BY DETAILED AGE!!With an ambulatory difficulty!!Population 65 years and over
+ACS 2023 5-year S1810 matched to 59 of 59 CDs (PUMAs covering 2 CDs are split evenly; see acs_puma_shared)
+CD rows: 59 (expected 59)
+Trips assigned to a home CD: 51,652 of 51,694 (99.9%)
+CDs with zero home trips: []
+Gap-flagged CDs: [['Brooklyn CD 13', 'high demand, low DFTA transport'], ['Bronx CD 12', 'high demand'], ['Queens CD 14', 'high demand'], ['Brooklyn CD 17', 'high demand, low DFTA transport'], ['Queens CD 7', 'high demand'], ['Brooklyn CD 5', 'high demand'], ['Bronx CD 9', 'high demand'], ['Bronx CD 7', 'high demand, low DFTA transport'], ['Bronx CD 11', 'high demand'], ['Brooklyn CD 15', 'high demand'], ['Bronx CD 5', 'high demand, low DFTA transport'], ['Queens CD 8', 'high demand'], ['Brooklyn CD 18', 'high demand'], ['Queens CD 13', 'high demand'], ['Queens CD 12', 'high demand']]
