@@ -1,0 +1,110 @@
+[
+  {
+    "original_workspace_relative_path": "tmp/data-review-20261028/inventory_contracts.py",
+    "package_path": "original_scripts/data-review-20261028/inventory_contracts.py",
+    "sha256": "8df81e5ba884f99372fb4cd425ad96abf474b07cb9d91ef2358a7df2d2ad1543",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/data-review-20261028/analyze_contract_workbooks.py",
+    "package_path": "original_scripts/data-review-20261028/analyze_contract_workbooks.py",
+    "sha256": "d4b8af0229b0e94ec1acd1f6be3b0bab6417fb180c2322122c98b3e1af6561fd",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/contract-findings-20261029/inspect_oac_candidates.py",
+    "package_path": "original_scripts/contract-findings-20261029/inspect_oac_candidates.py",
+    "sha256": "c27060aa7b4ca7658e17c4a0357081f99de0ec5053a34fb69e53cf5749185f35",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/contract-findings-20261029/extract_oac_transportation.py",
+    "package_path": "original_scripts/contract-findings-20261029/extract_oac_transportation.py",
+    "sha256": "5bc3168c255e66f5dfd00a537abd934aac548a9abbb82d6e33c4727825789434",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/contract-findings-20261029/extract_transport_contracts.py",
+    "package_path": "original_scripts/contract-findings-20261029/extract_transport_contracts.py",
+    "sha256": "554a33d1b6c42764beb3b36dedcd6bf3fea26cf76c693a9e8cd6c84a3dd70f80",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-20261105/aging/build_aging.py",
+    "package_path": "original_scripts/dataset-20261105/aging/build_aging.py",
+    "sha256": "ddebfd22dcfbe1aea8b1e43d1cdc23b2b0c23d9810fba1f90fbe441e244f3977",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-20261105/aging/schema_aging.py",
+    "package_path": "original_scripts/dataset-20261105/aging/schema_aging.py",
+    "sha256": "5e70596a8b046ea226c3c5ef31f892145316b4b6e50fee8bbddb55ea3649cfa0",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-20261105/workbooks/build_workbooks.py",
+    "package_path": "original_scripts/dataset-20261105/workbooks/build_workbooks.py",
+    "sha256": "33420a91b431308f1071c16b680d933dbb20375f49b5fde3cd67ae8f4960d4df",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-v2-20261105/core/build_core.py",
+    "package_path": "original_scripts/dataset-v2-20261105/core/build_core.py",
+    "sha256": "971b079434d08ce348356e0964837606d406a26269dd561c4872fe04c9116851",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-v2-20261105/directory/build_directory.py",
+    "package_path": "original_scripts/dataset-v2-20261105/directory/build_directory.py",
+    "sha256": "c621cd05544aaaaecba4e73136e240d246b724a7f6227385f3df2797760d7103",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-v2-20261105/geography/extract_rfp_geography.py",
+    "package_path": "original_scripts/dataset-v2-20261105/geography/extract_rfp_geography.py",
+    "sha256": "9b207ff49e4beeb8b0fa41067618f4cf4cecde95d8cc3cb3985b6061a7b9353b",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-v2-20261105/curate_analysis.py",
+    "package_path": "original_scripts/dataset-v2-20261105/curate_analysis.py",
+    "sha256": "0e0a28685f8638dc25d196a4e8862c37c1d782af05e674d0a91a753854258e1b",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-v2-20261105/assemble_dataset.py",
+    "package_path": "original_scripts/dataset-v2-20261105/assemble_dataset.py",
+    "sha256": "2f59969f6f1ccd4c15d107ed90f5f9d40b412524bf56864f6fb217c3e39ebc51",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-v2-20261105/build_dataset.mjs",
+    "package_path": "original_scripts/dataset-v2-20261105/build_dataset.mjs",
+    "sha256": "e8686d5578c4d90c97b757d786505d77437f9e31362b156e72d2391eb8b1b3a1",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset_reaudit_2026-11-11/pdf_numeric_audit.py",
+    "package_path": "original_scripts/dataset_reaudit_2026-11-11/pdf_numeric_audit.py",
+    "sha256": "404690d752fa955fc8a1f57d0ba237ff57a75f51df3ff4d319f66f0c44397aa3",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset_reaudit_2026-11-11/audit_service_areas.py",
+    "package_path": "original_scripts/dataset_reaudit_2026-11-11/audit_service_areas.py",
+    "sha256": "4ad59033d0367338d780a17c203d584e8e7ee8ee2644030bd4065f434007e06f",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/contract-findings-20261029/summarize_oac_transportation.py",
+    "package_path": "original_scripts/contract-findings-20261029/summarize_oac_transportation.py",
+    "sha256": "a682549462e30dbd0b02c875c91757ab34ce616b026b2dd664b40d20cfc0b231",
+    "status": "recovered_original_unmodified"
+  },
+  {
+    "original_workspace_relative_path": "tmp/dataset-v2-20261105/verify_deliverables.py",
+    "package_path": "original_scripts/dataset-v2-20261105/verify_deliverables.py",
+    "sha256": "f64e542e7d28bb7fc3d3f696c41e27e3d5e09366496885e47e6fcd649ccebe69",
+    "status": "recovered_original_unmodified"
+  }
+]

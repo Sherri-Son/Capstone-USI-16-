@@ -1,0 +1,651 @@
+{
+  "archive_sha256": "41f91d9280364b7ca39c7f0188da82661ad5f04e6c660409ce3d5c74f57f50e1",
+  "verified_files": [
+    {
+      "filename": "106_MID-BRONX__788055.pdf",
+      "archive_member": "FOIL Request/Department of Aging/106_MID-BRONX__788055.pdf",
+      "sha256": "da31bd213ac16faaf3c79ea27beb26de4f877432dbd87b29d592cb227bd81f4e"
+    },
+    {
+      "filename": "106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf",
+      "archive_member": "FOIL Request/Department of Aging/106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf",
+      "sha256": "fc32351b03324221847fb06385f409d0342b040846cfa362e44e64a567d79e6d"
+    },
+    {
+      "filename": "196_RAIN_1223925.pdf",
+      "archive_member": "FOIL Request/Department of Aging/196_RAIN_1223925.pdf",
+      "sha256": "0a6dd94704c7447447f71aa4f0d162ca4842d3dfc9ef85355645f07d1e4e81a3"
+    },
+    {
+      "filename": "196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf",
+      "archive_member": "FOIL Request/Department of Aging/196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf",
+      "sha256": "af14a4f29476d4164e37f861eab53b36d4c1978dd71e239a988f641c0c0468a5"
+    },
+    {
+      "filename": "246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf",
+      "archive_member": "FOIL Request/Department of Aging/246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf",
+      "sha256": "a06f8c580c188161b569ddf30916e8c28ca33f04bf7a132b5136b2dfa78b853c"
+    },
+    {
+      "filename": "246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf",
+      "archive_member": "FOIL Request/Department of Aging/246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf",
+      "sha256": "908b2cdd593a540d9e01afc7c799a198ebf6a60ed7309b259a03e10f4eed664c"
+    },
+    {
+      "filename": "309_ARC_XVI_FORT_WASHINGTON_1155054.pdf",
+      "archive_member": "FOIL Request/Department of Aging/309_ARC_XVI_FORT_WASHINGTON_1155054.pdf",
+      "sha256": "5c625fd576ed089a1c33cf581991b55ce634d115c2cd943b4bbb9d6888211639"
+    },
+    {
+      "filename": "309_ARC_XVI_FT_WASHINGTON_1351167.pdf",
+      "archive_member": "FOIL Request/Department of Aging/309_ARC_XVI_FT_WASHINGTON_1351167.pdf",
+      "sha256": "e24794f1bf44412ca7c34df99a73eed12094e69240cb23beba9b488459e0dfbe"
+    },
+    {
+      "filename": "367_NEW_YORK_FOUNDATION_1539298.pdf",
+      "archive_member": "FOIL Request/Department of Aging/367_NEW_YORK_FOUNDATION_1539298.pdf",
+      "sha256": "466eb2ea77b6ea54dd93b7310d2ecdde6342db1beb66af63bed67d480d31c28d"
+    },
+    {
+      "filename": "367_NY_FOUNDATION_1891218.pdf",
+      "archive_member": "FOIL Request/Department of Aging/367_NY_FOUNDATION_1891218.pdf",
+      "sha256": "a8c3912854dda5e3e4aa30076bfc935b16e8f014dfebf69f807140f31ca81f03"
+    },
+    {
+      "filename": "446_HANAC_1154890.pdf",
+      "archive_member": "FOIL Request/Department of Aging/446_HANAC_1154890.pdf",
+      "sha256": "3c336f72ab63b0da1ef8164c6fed0d4a91df2968ce1f3cdd493a27609ab87224"
+    },
+    {
+      "filename": "446_HANAC_1954323.pdf",
+      "archive_member": "FOIL Request/Department of Aging/446_HANAC_1954323.pdf",
+      "sha256": "2ef402655ec16c03a4ad2a4551b06ecc4dca8a5e9273e5f237603e0b0f2e08d1"
+    },
+    {
+      "filename": "44Z_ALLEN_AME_CHURCH_1154196.pdf",
+      "archive_member": "FOIL Request/Department of Aging/44Z_ALLEN_AME_CHURCH_1154196.pdf",
+      "sha256": "6ab1ad94d7bc46bc72f1075e1c1cc9f2fc414e17b46d1b10cd2a7d5d21c39439"
+    },
+    {
+      "filename": "499_CATHAY_EXPRESS_1146732.pdf",
+      "archive_member": "FOIL Request/Department of Aging/499_CATHAY_EXPRESS_1146732.pdf",
+      "sha256": "ddffaf601d7e8d99f9024edccfb4b34b1f2fec0623124af654a595ae24eefd8d"
+    },
+    {
+      "filename": "538_CASC_1353273.pdf",
+      "archive_member": "FOIL Request/Department of Aging/538_CASC_1353273.pdf",
+      "sha256": "96d94cc3f741c98dbc1ad0409a9be7d92817fbad1d8911b07cd712d6e17d3e06"
+    },
+    {
+      "filename": "538_COMMUNITY_AGENCY_FOR_SENIOR_CITIZENS_1747074.pdf",
+      "archive_member": "FOIL Request/Department of Aging/538_COMMUNITY_AGENCY_FOR_SENIOR_CITIZENS_1747074.pdf",
+      "sha256": "86e6b74263bf521c91312a5a4368b941f87eeeaa99218f853c208cd996f4e27c"
+    },
+    {
+      "filename": "614_FEJOST_1566393.pdf",
+      "archive_member": "FOIL Request/Department of Aging/614_FEJOST_1566393.pdf",
+      "sha256": "311e984761398f443887790ed0b70bf8084fd3b048393f8095ec64d3e2cf2a66"
+    },
+    {
+      "filename": "Annual_rides_by_volume.xlsx",
+      "archive_member": "FOIL Request/Department of Aging/Annual_rides_by_volume.xlsx",
+      "sha256": "d7c6597cdf9b4b48fc422638f9b6207d62a36624b8c9c7a7673b5fb0280bbcfc"
+    },
+    {
+      "filename": "C01_AGUDATH_ISRAEL_OF_AMERICA_7493700.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C01_AGUDATH_ISRAEL_OF_AMERICA_7493700.pdf",
+      "sha256": "aa97f3cc7090e32bf7e891701d68d3226eaef0cb6fbcf40fb947dd80f39fee67"
+    },
+    {
+      "filename": "C02_ALLEN_AME_CHURCH_7463388.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C02_ALLEN_AME_CHURCH_7463388.pdf",
+      "sha256": "548972accb1a39cf6868a013714afdf75bf88f0330202590bd35bab6fc367e02"
+    },
+    {
+      "filename": "C03_ALPHA_PHI_ALPHA_2262903.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C03_ALPHA_PHI_ALPHA_2262903.pdf",
+      "sha256": "d3118a0e9d73f5996cbf19f27057907cb372a7a9a7458a488955fd5fa5dd6ca7"
+    },
+    {
+      "filename": "C04_AMICO_2606916.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C04_AMICO_2606916.pdf",
+      "sha256": "5aa4eee9d90f52597c75e53dea3fe9761abc2e5ad422bac91226f094ab3202e0"
+    },
+    {
+      "filename": "C05_ARC_XVI_FORT_WASHINGTON_7764669.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C05_ARC_XVI_FORT_WASHINGTON_7764669.pdf",
+      "sha256": "859e38d47546501502f54cfacdf8eed056bec90a5be535c20e220c2e7c0fb711"
+    },
+    {
+      "filename": "C06_ASSOCIATION_OF_BLACK_SOCIAL_WORKERS_2166561.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C06_ASSOCIATION_OF_BLACK_SOCIAL_WORKERS_2166561.pdf",
+      "sha256": "ccda59ff5b88e3fa6a957c4d31fb9fdbe0e722ae4ee16ebe860c44d5254dc13c"
+    },
+    {
+      "filename": "C07_BEDFORD_PARK_MULTI-SERVICE_CENTER_1879377.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C07_BEDFORD_PARK_MULTI-SERVICE_CENTER_1879377.pdf",
+      "sha256": "1a15e03f1e454e617daf6942f3ee5a5f97b7306ed697d66c09d79d6ad366946a"
+    },
+    {
+      "filename": "C08_BERGEN_BASIN_13514697.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C08_BERGEN_BASIN_13514697.pdf",
+      "sha256": "9dbefd26af8d6bcc65679f6e295b13db88d21f3863f7d86efbd3101c2dfba67e"
+    },
+    {
+      "filename": "C09_BOWERY_RESIDENTS_COMMITTEE_2188760.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C09_BOWERY_RESIDENTS_COMMITTEE_2188760.pdf",
+      "sha256": "11cd739b265ed75b29614b7bb60a27005d380e560430324739866c48cdccf3b6"
+    },
+    {
+      "filename": "C10_BRONX_HOUSE_1905000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C10_BRONX_HOUSE_1905000.pdf",
+      "sha256": "15d3ad36c2c560c42499fa4c449d92ff877f33ba86666f0ce5085db061bda00b"
+    },
+    {
+      "filename": "C11_BRONXWORKS_12397056.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C11_BRONXWORKS_12397056.pdf",
+      "sha256": "ae45adf5287b32979738825ea0d9ea5cbbcf788450b57b7d0889e709bd3fee93"
+    },
+    {
+      "filename": "C12_BROOKLYN_CHINESE-AMERICAN_ASSOCIATION_5331000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C12_BROOKLYN_CHINESE-AMERICAN_ASSOCIATION_5331000.pdf",
+      "sha256": "7f88935a0f5dbd4365ce78f62cea08a22ed616ae3845e6a5d49c12934d9f8c7a"
+    },
+    {
+      "filename": "C13_BROOKLYN_SECTION_NATIONAL_COUNCIL_3193389.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C13_BROOKLYN_SECTION_NATIONAL_COUNCIL_3193389.pdf",
+      "sha256": "e3b2ef03418042c493e2b7f062fe23dab6cbd72fa4944cc928ce66a36bb2a58c"
+    },
+    {
+      "filename": "C16_CARTER_BURDEN_NETWORK_10531416.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C16_CARTER_BURDEN_NETWORK_10531416.pdf",
+      "sha256": "2b65a57950dbe7a4bce6488dfdd558c7817a8d40a1cbd225cce680186a02f12c"
+    },
+    {
+      "filename": "C17_CCNS_42718810.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C17_CCNS_42718810.pdf",
+      "sha256": "398d3c5cdd3c4ba65128d025f8d73c1f20d94c5942cde2ac22dd79b99378c84f"
+    },
+    {
+      "filename": "C18_CATHOLIC_CHARITIES_OF_STATEN_ISLAND_3648000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C18_CATHOLIC_CHARITIES_OF_STATEN_ISLAND_3648000.pdf",
+      "sha256": "4c2896b324e147df0478e0a81a0b8a8107bd06ff46a525b7bb19b1bb0999f41c"
+    },
+    {
+      "filename": "C19_CENTRAL_HARLEM_SCC_6369851.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C19_CENTRAL_HARLEM_SCC_6369851.pdf",
+      "sha256": "bde7960bb2c2d01888b64794f2e72a90f50f519837864d8c3438f359fd8aca93"
+    },
+    {
+      "filename": "C20_CHILD_DEVELOPMENT_CENTER_4375425 (1).pdf",
+      "archive_member": "FOIL Request/Department of Aging/C20_CHILD_DEVELOPMENT_CENTER_4375425 (1).pdf",
+      "sha256": "a5fa18425eb8ecd821f518e019cdf68c2fda380b3a5062ee639cc4fa11bc36dd"
+    },
+    {
+      "filename": "C21_CHINESE-AMERICAN_PLANNING_COUNCIL_17483905.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C21_CHINESE-AMERICAN_PLANNING_COUNCIL_17483905.pdf",
+      "sha256": "7d9853081048ab115f1150205ecec0714fb039d56c09bf19ebc3bacf3f8c261a"
+    },
+    {
+      "filename": "C22_CASC_5480002.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C22_CASC_5480002.pdf",
+      "sha256": "c539465da8f49f528bd8da3a74df18f7e6cd8cd16715da26253a4d3b90c470cf"
+    },
+    {
+      "filename": "C23_CONGREGATION_YETEV_LEV_DSATMAR_2114550.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C23_CONGREGATION_YETEV_LEV_DSATMAR_2114550.pdf",
+      "sha256": "0f703a9432baef025d88f228a1a546fbc9209139c756ea5c053a93d38bf1f509"
+    },
+    {
+      "filename": "C24_CONVENT_AVENUE_BAPTIST_CHURCH_2188098.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C24_CONVENT_AVENUE_BAPTIST_CHURCH_2188098.pdf",
+      "sha256": "dfcbd6cd4ce6389a6e775045efb0f31ab53a5ba7a8748d235ea239fbc5c9e130"
+    },
+    {
+      "filename": "C25_CORONA_CONGREGATIONAL_CHURCH_2208750.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C25_CORONA_CONGREGATIONAL_CHURCH_2208750.pdf",
+      "sha256": "cb581701f069ba82b12e0e954c715bc6d73d6f5aac178fad225e8266ba75b844"
+    },
+    {
+      "filename": "C26_COTHOA_LUNCHEON_CLUB_5834547.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C26_COTHOA_LUNCHEON_CLUB_5834547.pdf",
+      "sha256": "5cea9af71890ad4af63021b4d8ba3c9c7a3132444d1bfb7cf2cbedf8e477917e"
+    },
+    {
+      "filename": "C27_COUNCIL_OF_PEOPLES_ORG_2874375.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C27_COUNCIL_OF_PEOPLES_ORG_2874375.pdf",
+      "sha256": "ea757883a02a765cfab5c6db0a241e636f2a9dc7c20f694e911228b7fbac7fa4"
+    },
+    {
+      "filename": "C28_CYPRESS_HILLS-FULTON_STREET_2565840.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C28_CYPRESS_HILLS-FULTON_STREET_2565840.pdf",
+      "sha256": "4351c2f1785071d8425a6dbdd93f103df4a3146dcce899a700944ef9fdfdc5f7"
+    },
+    {
+      "filename": "C29_DORCHESTER_SENIOR_CITIZENS_1905000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C29_DORCHESTER_SENIOR_CITIZENS_1905000.pdf",
+      "sha256": "b05b2fc38b309bc05b377942178c7be693c0b55e4a37a2a5cf9b6145b7edd978"
+    },
+    {
+      "filename": "C30_EAST_HARLEM_COUNCIL_2051334.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C30_EAST_HARLEM_COUNCIL_2051334.pdf",
+      "sha256": "5e89102d1237a1860c91309a3ba5ca93ef14c69d1690d3f052489d2ad50b2689"
+    },
+    {
+      "filename": "C31_EAST_SIDE_HOUSE_4936805.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C31_EAST_SIDE_HOUSE_4936805.pdf",
+      "sha256": "4e0fb68473bf21df14838b711ee27574855149374119d13cb3b013689b2e8db5"
+    },
+    {
+      "filename": "C32_EDITH_AND_CARL_MARKS_2211705.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C32_EDITH_AND_CARL_MARKS_2211705.pdf",
+      "sha256": "4f2baae523326948db8b8a1afe4d3f5743cb8d1413f9bcd21e6be7d741efef5e"
+    },
+    {
+      "filename": "C33_FIND_AID_FOR_THE_AGED_12267757.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C33_FIND_AID_FOR_THE_AGED_12267757.pdf",
+      "sha256": "d86afa80c9a642b3588d5daa581d8735e435e19e802f8eefb0aed79813755cdc"
+    },
+    {
+      "filename": "C34_FOOD_BANK_FOR_NYC_1763034.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C34_FOOD_BANK_FOR_NYC_1763034.pdf",
+      "sha256": "84e970f7e9632af803be0a319aadbb6e8d8d2e5fa13c3b475e74e328a94c1385"
+    },
+    {
+      "filename": "C35_FORT_GREENE_COUNCIL_26231859.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C35_FORT_GREENE_COUNCIL_26231859.pdf",
+      "sha256": "c46097075b8e77297aa242f1328f252df6571dbbc844171c2603b9e5268f951a"
+    },
+    {
+      "filename": "C36_GODDARD-RIVERSIDE_4205913.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C36_GODDARD-RIVERSIDE_4205913.pdf",
+      "sha256": "4e3febb2456bf3b48369bd2cc1c19b1587a96befecd5ce43456c694a57fe52c2"
+    },
+    {
+      "filename": "C37_GRAND_STREET_SETTLEMENT_3350550.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C37_GRAND_STREET_SETTLEMENT_3350550.pdf",
+      "sha256": "c4db6dd08747936e4ee03813f07b310e812b8f3abbac5df2bef8b91966f4aa76"
+    },
+    {
+      "filename": "C38_HAMILTON_MADISON_HOUSE_6141232.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C38_HAMILTON_MADISON_HOUSE_6141232.pdf",
+      "sha256": "857a9d031ae7bf90be085a4b12b7e25be21f356e6be07f952ed4619f8135f318"
+    },
+    {
+      "filename": "C39_HANAC_8440124.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C39_HANAC_8440124.pdf",
+      "sha256": "f461fd8a096e5d090d9489bb346a06a9c796dccba5653859b513c8e23317bfc4"
+    },
+    {
+      "filename": "C40_HEIGHTS_AND_HILLS_1839118.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C40_HEIGHTS_AND_HILLS_1839118.pdf",
+      "sha256": "ed6c3cdcf54e9e83d034fe2ec2952ee617b2147cce3bd3f4dee7590eeda6b229"
+    },
+    {
+      "filename": "C41_HENRY_STREET_SETTLEMENT_2696794.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C41_HENRY_STREET_SETTLEMENT_2696794.pdf",
+      "sha256": "389ba4f44ee52059200fc74a3dbfa9a418706f05ffa946ef0d5bfcdb2e9db7e9"
+    },
+    {
+      "filename": "C42_HOMECREST_COMMUNITY_2057517.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C42_HOMECREST_COMMUNITY_2057517.pdf",
+      "sha256": "ceb7d1ed4790f1d74bd1141c8a77ab4fc00e821bb4898548d16e3f0dcbdff92b"
+    },
+    {
+      "filename": "C43_HOPE_OF_ISRAEL_1891908.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C43_HOPE_OF_ISRAEL_1891908.pdf",
+      "sha256": "9ba57d08a9f4f06e959723feacc755eff90c8c821bfb5860bde046db546c340f"
+    },
+    {
+      "filename": "C44_INDIA_HOME_1824000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C44_INDIA_HOME_1824000.pdf",
+      "sha256": "3e2f1cb99df4b8986fce6e52bf81945299b5d1fdf52abd379c32ddad75092c02"
+    },
+    {
+      "filename": "C45_ITALIAN_SENIOR_CITIZENS_CENTER_2667696.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C45_ITALIAN_SENIOR_CITIZENS_CENTER_2667696.pdf",
+      "sha256": "f1051168549b67cb3642336a8a8ebd02b767a0eb31e062b5b61e2141052f3bcf"
+    },
+    {
+      "filename": "C46_JACOB_A_RIIS_1449129.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C46_JACOB_A_RIIS_1449129.pdf",
+      "sha256": "8a2f20aaa5ed39f2b0de204e2230dcb5488d135004624db2d6f108aba8c9f359"
+    },
+    {
+      "filename": "C47_JCC_OF_GREATER_CONEY_ISLAND_24062528.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C47_JCC_OF_GREATER_CONEY_ISLAND_24062528.pdf",
+      "sha256": "eeb0b41beab958a821251f24df64ae8fe1dd3f6577d2524e762d0fc31a3ce5ef"
+    },
+    {
+      "filename": "C48_KIPS_BAY_BOYS_AND_GIRLS_CLUB_1817604.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C48_KIPS_BAY_BOYS_AND_GIRLS_CLUB_1817604.pdf",
+      "sha256": "b2aa1939898744a07245f1b4f4dc7aa0018ccf67ed34d75b03d2aab2ccbcde8f"
+    },
+    {
+      "filename": "C49_KOREAN_COMMUNITY_SERVICES_7785000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C49_KOREAN_COMMUNITY_SERVICES_7785000.pdf",
+      "sha256": "22da5c6f7690463a9427e38a514951767f8a186fb05ee72a50ae961511d5b2c7"
+    },
+    {
+      "filename": "C50_MID_BRONX_2635300.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C50_MID_BRONX_2635300.pdf",
+      "sha256": "c88d963b216b53ea30e3084d876b457c292042736e4d7165a3e6e0dbf4532dac"
+    },
+    {
+      "filename": "C51_NY_FOUNDATION_6647295.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C51_NY_FOUNDATION_6647295.pdf",
+      "sha256": "6c7e770cb05d1f966db5faa1a2c0c92a4592ed15e4db7b9cafce28320da76ecf"
+    },
+    {
+      "filename": "C52_NORTHEAST_BRONX_2292954.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C52_NORTHEAST_BRONX_2292954.pdf",
+      "sha256": "dd792fc6d892dff495047fe148e14b055301d3288ff35e14ccfb1f65a679dea2"
+    },
+    {
+      "filename": "C53_OCEAN_BAY_COMMUNITY_1674000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C53_OCEAN_BAY_COMMUNITY_1674000.pdf",
+      "sha256": "301f462b538a238e5e0efed2a017aa5e55b90cd1524c8b96032e6e9f5351b6e0"
+    },
+    {
+      "filename": "C54_PETER_CARDELLA_3465675.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C54_PETER_CARDELLA_3465675.pdf",
+      "sha256": "d0b581048533bf07c94f5ba1f5814581a0be11b90ebd6130ded0840147693ad9"
+    },
+    {
+      "filename": "C55_POLISH_AND_SLAVIC_CENTER_5012490.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C55_POLISH_AND_SLAVIC_CENTER_5012490.pdf",
+      "sha256": "6ed8e1fb241fdfe76390629acc4fe3c67bb30bf6b4318eb9c2593ddb00e356e4"
+    },
+    {
+      "filename": "C56_QUEENS_COMMUNITY_HOUSE_11318663.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C56_QUEENS_COMMUNITY_HOUSE_11318663.pdf",
+      "sha256": "5a3c223e4f0cb30de5677adca383706b2a02608936b2ec99f1ec85ab8be9bc2b"
+    },
+    {
+      "filename": "C57_RABBI_ISRAEL_MEYER_HACOHEN_1905000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C57_RABBI_ISRAEL_MEYER_HACOHEN_1905000.pdf",
+      "sha256": "3635d670959fbcc76616d2456a344f7d020c9952d288581578c6f64423a8f939"
+    },
+    {
+      "filename": "C58_RAIN_22849964.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C58_RAIN_22849964.pdf",
+      "sha256": "2a5d2c35d4b3b5bc3b43ade80f6c5a631c3c65e9dc37f20ca4413671634563bc"
+    },
+    {
+      "filename": "C59_RIDGEWOOD_OLDER_ADULT_CENTER_1868844.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C59_RIDGEWOOD_OLDER_ADULT_CENTER_1868844.pdf",
+      "sha256": "7cac3a3699b09aad28777989c8873f276408c2434d121620e339076f6e2c5cac"
+    },
+    {
+      "filename": "C61_RIVERDALE_SENIOR_SERVICES_3323499.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C61_RIVERDALE_SENIOR_SERVICES_3323499.pdf",
+      "sha256": "2c776c72b03edda2c21aedb1205b3c304d58a22857256a6d51bbc3eb7ca47956"
+    },
+    {
+      "filename": "C62_RIVERSTONE_SENIOR_LIFE_2466000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C62_RIVERSTONE_SENIOR_LIFE_2466000.pdf",
+      "sha256": "674f384ed9b58316629f8eca89c206c5572c89183d070eeea9611ad1b05116a8"
+    },
+    {
+      "filename": "C63_ROCHDALE_VILLAGE_1841400.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C63_ROCHDALE_VILLAGE_1841400.pdf",
+      "sha256": "b5ffb6a7915270bf9074fa72658cf88bacd35f6e82ff154db69a971a5e4f6ada"
+    },
+    {
+      "filename": "C64_SAMARITAN_DAYTOP_VILLAGE_1674000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C64_SAMARITAN_DAYTOP_VILLAGE_1674000.pdf",
+      "sha256": "c211bd98ce2de9c1c267b0407255c782635a316b6163a14557eb0a33eeb912f8"
+    },
+    {
+      "filename": "C65_SAMUEL_FIELD_3741977.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C65_SAMUEL_FIELD_3741977.pdf",
+      "sha256": "d0df30cf7f76c5c655fcbab7184c0790cdf55fd3b38ddf014a8ca23e2af1a109"
+    },
+    {
+      "filename": "C66_SBH_COMMUNITY_1870503.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C66_SBH_COMMUNITY_1870503.pdf",
+      "sha256": "19f1d0a1ffa0fb0c5e701e5f43862a30580d232f67e1d6c8568d49bcf17b0a58"
+    },
+    {
+      "filename": "C67_SEBCO_DEVELOPMENT_2461215.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C67_SEBCO_DEVELOPMENT_2461215.pdf",
+      "sha256": "d830c22efcf39b0bd869ed93773c686772defe9439c01ac0c929f454a64e6bc7"
+    },
+    {
+      "filename": "C68_SEPHARDIC_MULTI_SERVICES_4263495.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C68_SEPHARDIC_MULTI_SERVICES_4263495.pdf",
+      "sha256": "ed47e551b90493db34fb14326c5190372fc5914a94da8289a778bcf5d5e430a3"
+    },
+    {
+      "filename": "C69_SAGE_8714418.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C69_SAGE_8714418.pdf",
+      "sha256": "c13c7d7ba4229b0f9b868a3e044c8e96ec6c4b6a53409dcd11d9d19a406d9ad6"
+    },
+    {
+      "filename": "C70_SNAP_7665399.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C70_SNAP_7665399.pdf",
+      "sha256": "c666228884c0b562053f2f219f478030d5d9a617e212fcd5cb8651c0ad39124f"
+    },
+    {
+      "filename": "C71_SOUTHSIDE_UNITED_HOUSING_1788186.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C71_SOUTHSIDE_UNITED_HOUSING_1788186.pdf",
+      "sha256": "3419919987377a8eec33fb72f85a76acc56e28bda04194ccf4425ff5703f44f1"
+    },
+    {
+      "filename": "C72_RAICES_10575605.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C72_RAICES_10575605.pdf",
+      "sha256": "9303389065bf2cfcc3acc41d207351636b9ad242cc223bbe454cac71e9af2086"
+    },
+    {
+      "filename": "C73_ST_GABRIELS_EPISCOPAL_1674000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C73_ST_GABRIELS_EPISCOPAL_1674000.pdf",
+      "sha256": "47aebd132b43b6efaa38b2b01a94b72ccb34d921faa75e52f14475a1a28afe9d"
+    },
+    {
+      "filename": "C74_ST_JOHN_ST_MATTHEW_EMANUEL_1904175.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C74_ST_JOHN_ST_MATTHEW_EMANUEL_1904175.pdf",
+      "sha256": "e8c2ca21df093efa5d548c8934e2e5b99dc59de0a47c469b316a7d239ef9e753"
+    },
+    {
+      "filename": "C75_ST_NICKS_ALLIANCE_2730450.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C75_ST_NICKS_ALLIANCE_2730450.pdf",
+      "sha256": "ee69ef7deefec8d97f723c7d3bd31d4a35170a567c02404fe64214121eead63f"
+    },
+    {
+      "filename": "C76_STANLEY_M_ISAACS_2320456.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C76_STANLEY_M_ISAACS_2320456.pdf",
+      "sha256": "b9a4c5d676f7dd0ad4712af28aeeacb405ede866c16b7b8411c78e8c1c5222ab"
+    },
+    {
+      "filename": "C77_STATEN_ISLAND_COMM_SVCS_FRIENDSHIP_CLUBS_11256504.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C77_STATEN_ISLAND_COMM_SVCS_FRIENDSHIP_CLUBS_11256504.pdf",
+      "sha256": "5a513897c6038462e907672078a6b258401339e1ba5ca99c9d0e188c357cc75a"
+    },
+    {
+      "filename": "C78_STEIN_SENIOR_CENTER_2454954.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C78_STEIN_SENIOR_CENTER_2454954.pdf",
+      "sha256": "20aca6953d96a1374e9eb23c5550e7732bc9bea5f2afdc36eafd7d3431cc1ed9"
+    },
+    {
+      "filename": "C79_SUNNYSIDE_COMMUNITY_4065435.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C79_SUNNYSIDE_COMMUNITY_4065435.pdf",
+      "sha256": "8fc2113b08bf8b997509137c4526750a9fc935f69202460566b84f60f659d5cc"
+    },
+    {
+      "filename": "C80_SUNSET_PARK_HEALTH_COUNCIL_4287237.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C80_SUNSET_PARK_HEALTH_COUNCIL_4287237.pdf",
+      "sha256": "f4c274d5c2f2fcc237bbd7b7bbb1bd49fcc0cc0cad69798900207d4fbeb8c29a"
+    },
+    {
+      "filename": "C81_EDUCATIONAL_ALLIANCE_10279340.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C81_EDUCATIONAL_ALLIANCE_10279340.pdf",
+      "sha256": "0127d5af40b81cf5c874f281c7c385eafd828848123d2de5c6712b0d67c85b87"
+    },
+    {
+      "filename": "C82_HUDSON_GUILD_3308876.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C82_HUDSON_GUILD_3308876.pdf",
+      "sha256": "278e2a5a4077eed84b1660cb9abd6d4e91cdbe2df7285c4a2b7d181bae0e2b18"
+    },
+    {
+      "filename": "C83_JASA_21651323.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C83_JASA_21651323.pdf",
+      "sha256": "6a57fb36b1960691d621db136419b5ed39a2e11ea230d92c509d3160df60281d"
+    },
+    {
+      "filename": "C84_NSHOPP_4476311.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C84_NSHOPP_4476311.pdf",
+      "sha256": "21648c2a45e34fd4f3b92c3da9aa2e77485e746b7b7f0eb32142e6ca86e60dfb"
+    },
+    {
+      "filename": "C85_UJC_OF_THE_EAST_SIDE_4286250.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C85_UJC_OF_THE_EAST_SIDE_4286250.pdf",
+      "sha256": "afd6558ad89562e60767c4aeb738592ad151378dbe8b23338e201f5ba292d9b9"
+    },
+    {
+      "filename": "C86_UNITED_SENIOR_CITIZENS_OF_SUNSET_PARK_2659800.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C86_UNITED_SENIOR_CITIZENS_OF_SUNSET_PARK_2659800.pdf",
+      "sha256": "3694b25efecaa79ac4608c3d4cd4ae60add50ac85b905e98dc34a13c61f174f1"
+    },
+    {
+      "filename": "C87_UNIVERSITY_SETTLEMENT_4061227.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C87_UNIVERSITY_SETTLEMENT_4061227.pdf",
+      "sha256": "3b7d029819394b64785b249360d29a14e8aba9907ed6124fe8fb987b40d6aa2b"
+    },
+    {
+      "filename": "C88_VISIONS_2952750.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C88_VISIONS_2952750.pdf",
+      "sha256": "5d3abc060b3e415c33a6d0bc2dd005be5e0ab7d4a35f5253f88da4de95cc4f6e"
+    },
+    {
+      "filename": "C89_WASHINGTON_HEIGHTS_COMMUNITY_3055646.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C89_WASHINGTON_HEIGHTS_COMMUNITY_3055646.pdf",
+      "sha256": "3edc9b1c5b2cda864fdf492a8290b32cd467e2a3e512ffb23faf03e9360e9982"
+    },
+    {
+      "filename": "C90_WAYSIDE_8684681.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C90_WAYSIDE_8684681.pdf",
+      "sha256": "7347fb7a9c11a22d6b787f1faf662cfd631382caef9951022aa70fd2e276690f"
+    },
+    {
+      "filename": "C91_WEST_SIDE_FEDERATION_5209467.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C91_WEST_SIDE_FEDERATION_5209467.pdf",
+      "sha256": "c1e0426cb1b20084d99079b4d2d3b16e4a2ce7980e3ac935a869b6ccab5a5f5b"
+    },
+    {
+      "filename": "C92_WILLIAM_HODSON_1955154.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C92_WILLIAM_HODSON_1955154.pdf",
+      "sha256": "3edffdecdd32cb53f4cbf5c900ee8632f17c5484b63bdfb45e6147d9f4798836"
+    },
+    {
+      "filename": "C93_YMCA_OF_GREATER_NEW_YORK_3579000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C93_YMCA_OF_GREATER_NEW_YORK_3579000.pdf",
+      "sha256": "2f1a44785ee832aa8450a8f94d8d840f08afd62b34ec4914a9acf52f6dcd3f24"
+    },
+    {
+      "filename": "C94_YOUNG_ISRAEL_PROGRAMS_7505223.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C94_YOUNG_ISRAEL_PROGRAMS_7505223.pdf",
+      "sha256": "a3d139d31c3418e00cf75fa18544bb947517320bb2504bfd0f38939f6799d03f"
+    },
+    {
+      "filename": "C95_YMYWHA_WASHINGTON_HEIGHTS_INWOOD_3188187.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C95_YMYWHA_WASHINGTON_HEIGHTS_INWOOD_3188187.pdf",
+      "sha256": "9eeaa3409c600e6baf863f52fb89d48841b50aab3ed48ad7ff87ba9b6fbacd10"
+    },
+    {
+      "filename": "C96_YMYWHA_OF_BORO_PARK_1507245.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C96_YMYWHA_OF_BORO_PARK_1507245.pdf",
+      "sha256": "92b47d9348f62321b92fe9e67506f513f7643e0762acdd29e4547953c5e8b6cc"
+    },
+    {
+      "filename": "C97_YMYWHA_OF_THE_BRONX_2286000.pdf",
+      "archive_member": "FOIL Request/Department of Aging/C97_YMYWHA_OF_THE_BRONX_2286000.pdf",
+      "sha256": "d1225005e313a4bf010f83f7dc195dd9c0f31b83f373022b87b1cbbf0c8574fa"
+    },
+    {
+      "filename": "DFTA_Contracts_Summary.xlsx",
+      "archive_member": "FOIL Request/Department of Aging/DFTA_Contracts_Summary.xlsx",
+      "sha256": "e112946fd6c317b4f26f0c4297c413e6d71af85e483474d6e12240e8dfccc590"
+    },
+    {
+      "filename": "OAC-NORC_RFP_4.14.21_Final_Version.pdf",
+      "archive_member": "FOIL Request/Department of Aging/OAC-NORC_RFP_4.14.21_Final_Version.pdf",
+      "sha256": "409eaa2f0b6e146a589cce5cf17fb3dbf1135fb213a166c09d1f42002bd6cbee"
+    },
+    {
+      "filename": "Transportation_RFP_2023.pdf",
+      "archive_member": "FOIL Request/Department of Aging/Transportation_RFP_2023.pdf",
+      "sha256": "4cf937e14842f041212806fcf71cf87008b2afaa6d04a7a92dd8e224353f60fd"
+    },
+    {
+      "filename": "W11_AMICO_2210703.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W11_AMICO_2210703.pdf",
+      "sha256": "460cd5bc8ee2a738eb8d708a37389c3c1c63f5787901136d1e1062bc1ba2ba20"
+    },
+    {
+      "filename": "W12_BAY_RIDGE_CENTER_7029608.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W12_BAY_RIDGE_CENTER_7029608.pdf",
+      "sha256": "b320f6d85ccde4616bcba07ec3dc47ba493f4629e91208cba07902fc93b0c446"
+    },
+    {
+      "filename": "W13_ELMCOR_3452625.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W13_ELMCOR_3452625.pdf",
+      "sha256": "8d580ce636f08d613839b148827c1d4584ff2ee7493ff1e5c211ad309a9c893e"
+    },
+    {
+      "filename": "W14_ENCORE_5217600.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W14_ENCORE_5217600.pdf",
+      "sha256": "e5e16dd17443ce30bd2771aa9b08ebca3d1330a42226e997ee9920475f1b163e"
+    },
+    {
+      "filename": "W15_GREENWICH_HOUSE_9882233.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W15_GREENWICH_HOUSE_9882233.pdf",
+      "sha256": "edcdd8dd3e9a914190a0d30ece5f2c6b368112e9ef9f762d3f2b450a40da0f32"
+    },
+    {
+      "filename": "W16_IPRHE_16298964.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W16_IPRHE_16298964.pdf",
+      "sha256": "87128583c63cbc978dd966953f728480ce990d42046d4847732bada061d9597e"
+    },
+    {
+      "filename": "W17_JCC_OF_STATEN_ISLAND_9433875.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W17_JCC_OF_STATEN_ISLAND_9433875.pdf",
+      "sha256": "71ec9f4a2736c57faa97f7ba3b934d64f642c803a908b3bd3563f68598d12bf1"
+    },
+    {
+      "filename": "W18_LENOX_HILL_10658448.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W18_LENOX_HILL_10658448.pdf",
+      "sha256": "c321c37686e14aa5f510fded48feec1cff632c0c9b3fb0293787b5a19f38a1fe"
+    },
+    {
+      "filename": "W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf",
+      "sha256": "233ce804b346c7547f4a2779af5baad365607f32e5851e8e307a6e65be6a4b22"
+    },
+    {
+      "filename": "W20_RISEBORO_22496092.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W20_RISEBORO_22496092.pdf",
+      "sha256": "f44261fad66857f95281fb03c4449989c0bb25e9f186be5198735adc6d9de209"
+    },
+    {
+      "filename": "W21_SELFHELP_17952666.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W21_SELFHELP_17952666.pdf",
+      "sha256": "87fab67dd57be4fda48798fda8cfc3b9d3dbbdab80236820ed56f93c064204dd"
+    },
+    {
+      "filename": "W22_JASA_10507693.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W22_JASA_10507693.pdf",
+      "sha256": "ce8f7d0e72bdbead46622ced9f76e30aebdb2590d070c462c5f3a94921ee9ea1"
+    },
+    {
+      "filename": "W23_NSHOPP_6298251.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W23_NSHOPP_6298251.pdf",
+      "sha256": "609f195419cfc7b8e2ca98c1f5caa4a0af4d46efcfa220e5802996ece78343ef"
+    },
+    {
+      "filename": "W24_UNION_SETTLEMENT_6361426.pdf",
+      "archive_member": "FOIL Request/Department of Aging/W24_UNION_SETTLEMENT_6361426.pdf",
+      "sha256": "0f8a13bde00e7e94300d30e3177832505a22dcd874f9b1d58a5259b6f5df9154"
+    }
+  ],
+  "scope": "127 Aging PDFs and 2 Aging source workbooks; no DOH, MTA, TLC or NYC H+H observations."
+}

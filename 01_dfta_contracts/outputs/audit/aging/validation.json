@@ -1,0 +1,1719 @@
+{
+  "dataset_as_of": "2026-11-05",
+  "source_pdf_count": 125,
+  "source_hashes_matched": 125,
+  "table_profiles": {
+    "aging_contracts": {
+      "row_count": 125,
+      "fields": [
+        "contract_id",
+        "provider_id",
+        "program_id",
+        "document_family",
+        "provider_name_raw",
+        "provider_name_normalized",
+        "government_party",
+        "contract_start",
+        "contract_end",
+        "term_source_page",
+        "appendix_start",
+        "appendix_end",
+        "term_conflict_flag",
+        "listed_renewal_start",
+        "listed_renewal_end",
+        "renewal_execution_status",
+        "current_service_status",
+        "payment_ceiling_usd",
+        "budget_table_total_usd",
+        "budget_annual_sum_usd",
+        "lower_labeled_budget_total_usd",
+        "budget_conflict_flag",
+        "budget_scope",
+        "currency",
+        "service_area_raw",
+        "service_area_page",
+        "transportation_plan_status",
+        "service_scope",
+        "observed_actual_trips",
+        "observed_wav_fleet_count",
+        "actual_operating_data_status",
+        "dollaride_named_contract_party",
+        "source_file",
+        "source_relative_path",
+        "source_sha256",
+        "pdf_page_count",
+        "verification_scope",
+        "dataset_as_of"
+      ]
+    },
+    "aging_providers": {
+      "row_count": 109,
+      "fields": [
+        "provider_id",
+        "provider_name_normalized",
+        "provider_names_raw",
+        "contract_document_count",
+        "entity_resolution_basis",
+        "legal_entity_verification"
+      ]
+    },
+    "aging_service_area_bridge": {
+      "row_count": 332,
+      "fields": [
+        "contract_id",
+        "borough",
+        "borough_code",
+        "community_district",
+        "borocd",
+        "geography_basis",
+        "service_area_raw",
+        "measure_allocation",
+        "source_file",
+        "pdf_page"
+      ]
+    },
+    "aging_annual_budgets": {
+      "row_count": 475,
+      "fields": [
+        "contract_id",
+        "fiscal_year",
+        "budget_usd",
+        "currency",
+        "measurement_basis",
+        "period_start",
+        "period_end",
+        "period_coverage",
+        "period_basis",
+        "term_conflict_flag",
+        "source_file",
+        "pdf_page"
+      ]
+    },
+    "aging_transportation_plans": {
+      "row_count": 502,
+      "fields": [
+        "contract_id",
+        "fiscal_year",
+        "service_code",
+        "service_label_raw",
+        "planned_units",
+        "raw_cell",
+        "value_status",
+        "unit_definition",
+        "service_components",
+        "measurement_basis",
+        "comparable_unit_group",
+        "period_coverage",
+        "source_file",
+        "pdf_page"
+      ]
+    },
+    "aging_evidence": {
+      "row_count": 864,
+      "fields": [
+        "evidence_id",
+        "contract_id",
+        "field_name",
+        "extracted_value",
+        "source_file",
+        "source_sha256",
+        "pdf_page",
+        "source_excerpt",
+        "verification_method"
+      ]
+    },
+    "aging_quality_issues": {
+      "row_count": 5,
+      "fields": [
+        "issue_id",
+        "contract_id",
+        "issue_code",
+        "severity",
+        "affected_fields",
+        "description",
+        "source_file",
+        "pdf_page"
+      ]
+    }
+  },
+  "document_family_counts": {
+    "TRANSPORTATION": 9,
+    "TRANSPORTATION_RENEWAL": 8,
+    "OAC": 94,
+    "OACN": 14
+  },
+  "oac_transportation_status_counts": {
+    "positive_plan": 53,
+    "explicit_zero": 27,
+    "dash_cells": 11,
+    "blank_cells": 15,
+    "no_transportation_row": 2
+  },
+  "checks": {
+    "unique_contract_ids": true,
+    "unique_source_hashes": true,
+    "foreign_keys_valid": true,
+    "annual_fact_grains_unique": true,
+    "nonnegative_numeric_measures": true,
+    "all_59_valid_BoroCD_codes_covered": true,
+    "dedicated_FY2024_individual_plan_total": 72201,
+    "dedicated_FY2024_listed_group_plan_total": 17546,
+    "dedicated_FY2026_annual_budget_total_usd": 4745143
+  },
+  "issues": [
+    {
+      "issue_id": "AGING_C_af14a4f29476d416_budget_conflict",
+      "contract_id": "AGING_C_af14a4f29476d416",
+      "issue_code": "budget_conflict",
+      "severity": "medium",
+      "affected_fields": "budget_table_total_usd|lower_labeled_budget_total_usd",
+      "description": "Upper annual-table total 831358 differs from lower Contract Total Amount 813358. Both source values retained.",
+      "source_file": "196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf",
+      "pdf_page": 3
+    },
+    {
+      "issue_id": "AGING_C_466eb2ea77b6ea54_budget_conflict",
+      "contract_id": "AGING_C_466eb2ea77b6ea54",
+      "issue_code": "budget_conflict",
+      "severity": "medium",
+      "affected_fields": "budget_table_total_usd|lower_labeled_budget_total_usd",
+      "description": "Upper annual-table total 1539298 differs from lower Contract Total Amount 769649. Both source values retained.",
+      "source_file": "367_NEW_YORK_FOUNDATION_1539298.pdf",
+      "pdf_page": 3
+    },
+    {
+      "issue_id": "AGING_C_6ab1ad94d7bc46bc_budget_conflict",
+      "contract_id": "AGING_C_6ab1ad94d7bc46bc",
+      "issue_code": "budget_conflict",
+      "severity": "medium",
+      "affected_fields": "budget_table_total_usd|lower_labeled_budget_total_usd",
+      "description": "Upper annual-table total 1154196 differs from lower Contract Total Amount 577098. Both source values retained.",
+      "source_file": "44Z_ALLEN_AME_CHURCH_1154196.pdf",
+      "pdf_page": 3
+    },
+    {
+      "issue_id": "AGING_C_ee69ef7deefec8d9_term_conflict",
+      "contract_id": "AGING_C_ee69ef7deefec8d9",
+      "issue_code": "term_conflict",
+      "severity": "medium",
+      "affected_fields": "contract_start|contract_end|appendix_start|appendix_end",
+      "description": "Body term 2021-12-16 to 2024-12-15; Appendix C 2021-12-01 to 2024-11-30. Body dates retained with the conflict flag; verify with sponsor.",
+      "source_file": "C75_ST_NICKS_ALLIANCE_2730450.pdf",
+      "pdf_page": 97
+    },
+    {
+      "issue_id": "AGING_C_3694b25efecaa79a_budget_ceiling_conflict",
+      "contract_id": "AGING_C_3694b25efecaa79a",
+      "issue_code": "budget_ceiling_conflict",
+      "severity": "medium",
+      "affected_fields": "payment_ceiling_usd|budget_table_total_usd|budget_annual_sum_usd",
+      "description": "Body payment ceiling 2760170; Appendix C printed total 2659800; annual amount sum 2659800. All source values retained.",
+      "source_file": "C86_UNITED_SENIOR_CITIZENS_OF_SUNSET_PARK_2659800.pdf",
+      "pdf_page": 98
+    }
+  ],
+  "source_checks": [
+    {
+      "contract_id": "AGING_C_da31bd213ac16faa",
+      "source_file": "106_MID-BRONX__788055.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        5,
+        105
+      ],
+      "page_count": 155
+    },
+    {
+      "contract_id": "AGING_C_fc32351b03324221",
+      "source_file": "106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        3
+      ],
+      "page_count": 14
+    },
+    {
+      "contract_id": "AGING_C_0a6dd94704c74474",
+      "source_file": "196_RAIN_1223925.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        5,
+        105
+      ],
+      "page_count": 155
+    },
+    {
+      "contract_id": "AGING_C_af14a4f29476d416",
+      "source_file": "196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        3
+      ],
+      "page_count": 14
+    },
+    {
+      "contract_id": "AGING_C_a06f8c580c188161",
+      "source_file": "246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        3
+      ],
+      "page_count": 14
+    },
+    {
+      "contract_id": "AGING_C_908b2cdd593a540d",
+      "source_file": "246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        5,
+        105
+      ],
+      "page_count": 155
+    },
+    {
+      "contract_id": "AGING_C_5c625fd576ed089a",
+      "source_file": "309_ARC_XVI_FORT_WASHINGTON_1155054.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        3
+      ],
+      "page_count": 14
+    },
+    {
+      "contract_id": "AGING_C_e24794f1bf44412c",
+      "source_file": "309_ARC_XVI_FT_WASHINGTON_1351167.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        5,
+        105
+      ],
+      "page_count": 155
+    },
+    {
+      "contract_id": "AGING_C_466eb2ea77b6ea54",
+      "source_file": "367_NEW_YORK_FOUNDATION_1539298.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        3
+      ],
+      "page_count": 14
+    },
+    {
+      "contract_id": "AGING_C_a8c3912854dda5e3",
+      "source_file": "367_NY_FOUNDATION_1891218.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        5,
+        105
+      ],
+      "page_count": 155
+    },
+    {
+      "contract_id": "AGING_C_3c336f72ab63b0da",
+      "source_file": "446_HANAC_1154890.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        3
+      ],
+      "page_count": 14
+    },
+    {
+      "contract_id": "AGING_C_2ef402655ec16c03",
+      "source_file": "446_HANAC_1954323.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        5,
+        105
+      ],
+      "page_count": 155
+    },
+    {
+      "contract_id": "AGING_C_6ab1ad94d7bc46bc",
+      "source_file": "44Z_ALLEN_AME_CHURCH_1154196.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        3
+      ],
+      "page_count": 14
+    },
+    {
+      "contract_id": "AGING_C_ddffaf601d7e8d99",
+      "source_file": "499_CATHAY_EXPRESS_1146732.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        5,
+        105
+      ],
+      "page_count": 155
+    },
+    {
+      "contract_id": "AGING_C_96d94cc3f741c98d",
+      "source_file": "538_CASC_1353273.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        5,
+        99
+      ],
+      "page_count": 149
+    },
+    {
+      "contract_id": "AGING_C_86e6b74263bf521c",
+      "source_file": "538_COMMUNITY_AGENCY_FOR_SENIOR_CITIZENS_1747074.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        3
+      ],
+      "page_count": 14
+    },
+    {
+      "contract_id": "AGING_C_311e984761398f44",
+      "source_file": "614_FEJOST_1566393.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        5,
+        99
+      ],
+      "page_count": 149
+    },
+    {
+      "contract_id": "AGING_C_aa97f3cc7090e32b",
+      "source_file": "C01_AGUDATH_ISRAEL_OF_AMERICA_7493700.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_548972accb1a39cf",
+      "source_file": "C02_ALLEN_AME_CHURCH_7463388.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_d3118a0e9d73f599",
+      "source_file": "C03_ALPHA_PHI_ALPHA_2262903.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_5aa4eee9d90f5259",
+      "source_file": "C04_AMICO_2606916.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_859e38d475465015",
+      "source_file": "C05_ARC_XVI_FORT_WASHINGTON_7764669.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_ccda59ff5b88e3fa",
+      "source_file": "C06_ASSOCIATION_OF_BLACK_SOCIAL_WORKERS_2166561.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_1a15e03f1e454e61",
+      "source_file": "C07_BEDFORD_PARK_MULTI-SERVICE_CENTER_1879377.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_9dbefd26af8d6bcc",
+      "source_file": "C08_BERGEN_BASIN_13514697.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_11cd739b265ed75b",
+      "source_file": "C09_BOWERY_RESIDENTS_COMMITTEE_2188760.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_15d3ad36c2c560c4",
+      "source_file": "C10_BRONX_HOUSE_1905000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_ae45adf5287b3297",
+      "source_file": "C11_BRONXWORKS_12397056.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_7f88935a0f5dbd43",
+      "source_file": "C12_BROOKLYN_CHINESE-AMERICAN_ASSOCIATION_5331000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_e3b2ef03418042c4",
+      "source_file": "C13_BROOKLYN_SECTION_NATIONAL_COUNCIL_3193389.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_2b65a57950dbe7a4",
+      "source_file": "C16_CARTER_BURDEN_NETWORK_10531416.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_398d3c5cdd3c4ba6",
+      "source_file": "C17_CCNS_42718810.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98,
+        99
+      ],
+      "page_count": 178
+    },
+    {
+      "contract_id": "AGING_C_4c2896b324e147df",
+      "source_file": "C18_CATHOLIC_CHARITIES_OF_STATEN_ISLAND_3648000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_bde7960bb2c2d018",
+      "source_file": "C19_CENTRAL_HARLEM_SCC_6369851.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_a5fa18425eb8ecd8",
+      "source_file": "C20_CHILD_DEVELOPMENT_CENTER_4375425 (1).pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 177
+    },
+    {
+      "contract_id": "AGING_C_7d9853081048ab11",
+      "source_file": "C21_CHINESE-AMERICAN_PLANNING_COUNCIL_17483905.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_c539465da8f49f52",
+      "source_file": "C22_CASC_5480002.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_0f703a9432baef02",
+      "source_file": "C23_CONGREGATION_YETEV_LEV_DSATMAR_2114550.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_dfcbd6cd4ce6389a",
+      "source_file": "C24_CONVENT_AVENUE_BAPTIST_CHURCH_2188098.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 177
+    },
+    {
+      "contract_id": "AGING_C_cb581701f069ba82",
+      "source_file": "C25_CORONA_CONGREGATIONAL_CHURCH_2208750.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_5cea9af71890ad4a",
+      "source_file": "C26_COTHOA_LUNCHEON_CLUB_5834547.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_ea757883a02a765c",
+      "source_file": "C27_COUNCIL_OF_PEOPLES_ORG_2874375.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_4351c2f1785071d8",
+      "source_file": "C28_CYPRESS_HILLS-FULTON_STREET_2565840.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_b05b2fc38b309bc0",
+      "source_file": "C29_DORCHESTER_SENIOR_CITIZENS_1905000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_5e89102d1237a186",
+      "source_file": "C30_EAST_HARLEM_COUNCIL_2051334.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_4e0fb68473bf21df",
+      "source_file": "C31_EAST_SIDE_HOUSE_4936805.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 177
+    },
+    {
+      "contract_id": "AGING_C_4f2baae523326948",
+      "source_file": "C32_EDITH_AND_CARL_MARKS_2211705.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_d86afa80c9a642b3",
+      "source_file": "C33_FIND_AID_FOR_THE_AGED_12267757.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_84e970f7e9632af8",
+      "source_file": "C34_FOOD_BANK_FOR_NYC_1763034.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_c46097075b8e7729",
+      "source_file": "C35_FORT_GREENE_COUNCIL_26231859.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_4e3febb2456bf3b4",
+      "source_file": "C36_GODDARD-RIVERSIDE_4205913.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_c4db6dd08747936e",
+      "source_file": "C37_GRAND_STREET_SETTLEMENT_3350550.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 177
+    },
+    {
+      "contract_id": "AGING_C_857a9d031ae7bf90",
+      "source_file": "C38_HAMILTON_MADISON_HOUSE_6141232.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_f461fd8a096e5d09",
+      "source_file": "C39_HANAC_8440124.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_ed6c3cdcf54e9e83",
+      "source_file": "C40_HEIGHTS_AND_HILLS_1839118.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_389ba4f44ee52059",
+      "source_file": "C41_HENRY_STREET_SETTLEMENT_2696794.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_ceb7d1ed4790f1d7",
+      "source_file": "C42_HOMECREST_COMMUNITY_2057517.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_9ba57d08a9f4f06e",
+      "source_file": "C43_HOPE_OF_ISRAEL_1891908.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_3e2f1cb99df4b898",
+      "source_file": "C44_INDIA_HOME_1824000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_f1051168549b67cb",
+      "source_file": "C45_ITALIAN_SENIOR_CITIZENS_CENTER_2667696.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_8a2f20aaa5ed39f2",
+      "source_file": "C46_JACOB_A_RIIS_1449129.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_eeb0b41beab958a8",
+      "source_file": "C47_JCC_OF_GREATER_CONEY_ISLAND_24062528.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_b2aa1939898744a0",
+      "source_file": "C48_KIPS_BAY_BOYS_AND_GIRLS_CLUB_1817604.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_22da5c6f7690463a",
+      "source_file": "C49_KOREAN_COMMUNITY_SERVICES_7785000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_c88d963b216b53ea",
+      "source_file": "C50_MID_BRONX_2635300.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_6c7e770cb05d1f96",
+      "source_file": "C51_NY_FOUNDATION_6647295.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_dd792fc6d892dff4",
+      "source_file": "C52_NORTHEAST_BRONX_2292954.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_301f462b538a238e",
+      "source_file": "C53_OCEAN_BAY_COMMUNITY_1674000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_d0b581048533bf07",
+      "source_file": "C54_PETER_CARDELLA_3465675.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_6ed8e1fb241fdfe7",
+      "source_file": "C55_POLISH_AND_SLAVIC_CENTER_5012490.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_5a3c223e4f0cb30d",
+      "source_file": "C56_QUEENS_COMMUNITY_HOUSE_11318663.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_3635d670959fbcc7",
+      "source_file": "C57_RABBI_ISRAEL_MEYER_HACOHEN_1905000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_2a5d2c35d4b3b5bc",
+      "source_file": "C58_RAIN_22849964.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_7cac3a3699b09aad",
+      "source_file": "C59_RIDGEWOOD_OLDER_ADULT_CENTER_1868844.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_2c776c72b03edda2",
+      "source_file": "C61_RIVERDALE_SENIOR_SERVICES_3323499.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_674f384ed9b58316",
+      "source_file": "C62_RIVERSTONE_SENIOR_LIFE_2466000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_b5ffb6a7915270bf",
+      "source_file": "C63_ROCHDALE_VILLAGE_1841400.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_c211bd98ce2de9c1",
+      "source_file": "C64_SAMARITAN_DAYTOP_VILLAGE_1674000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_d0df30cf7f76c5c6",
+      "source_file": "C65_SAMUEL_FIELD_3741977.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_19f1d0a1ffa0fb0c",
+      "source_file": "C66_SBH_COMMUNITY_1870503.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_d830c22efcf39b0b",
+      "source_file": "C67_SEBCO_DEVELOPMENT_2461215.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_ed47e551b90493db",
+      "source_file": "C68_SEPHARDIC_MULTI_SERVICES_4263495.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_c13c7d7ba4229b0f",
+      "source_file": "C69_SAGE_8714418.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 177
+    },
+    {
+      "contract_id": "AGING_C_c666228884c0b562",
+      "source_file": "C70_SNAP_7665399.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_3419919987377a8e",
+      "source_file": "C71_SOUTHSIDE_UNITED_HOUSING_1788186.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_9303389065bf2cfc",
+      "source_file": "C72_RAICES_10575605.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_47aebd132b43b6ef",
+      "source_file": "C73_ST_GABRIELS_EPISCOPAL_1674000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_e8c2ca21df093efa",
+      "source_file": "C74_ST_JOHN_ST_MATTHEW_EMANUEL_1904175.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_ee69ef7deefec8d9",
+      "source_file": "C75_ST_NICKS_ALLIANCE_2730450.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 177
+    },
+    {
+      "contract_id": "AGING_C_b9a4c5d676f7dd0a",
+      "source_file": "C76_STANLEY_M_ISAACS_2320456.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_5a513897c6038462",
+      "source_file": "C77_STATEN_ISLAND_COMM_SVCS_FRIENDSHIP_CLUBS_11256504.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_20aca6953d96a137",
+      "source_file": "C78_STEIN_SENIOR_CENTER_2454954.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_8fc2113b08bf8b99",
+      "source_file": "C79_SUNNYSIDE_COMMUNITY_4065435.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_f4c274d5c2f2fcc2",
+      "source_file": "C80_SUNSET_PARK_HEALTH_COUNCIL_4287237.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_0127d5af40b81cf5",
+      "source_file": "C81_EDUCATIONAL_ALLIANCE_10279340.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_278e2a5a4077eed8",
+      "source_file": "C82_HUDSON_GUILD_3308876.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_6a57fb36b1960691",
+      "source_file": "C83_JASA_21651323.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_21648c2a45e34fd4",
+      "source_file": "C84_NSHOPP_4476311.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_afd6558ad89562e6",
+      "source_file": "C85_UJC_OF_THE_EAST_SIDE_4286250.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_3694b25efecaa79a",
+      "source_file": "C86_UNITED_SENIOR_CITIZENS_OF_SUNSET_PARK_2659800.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_3b7d029819394b64",
+      "source_file": "C87_UNIVERSITY_SETTLEMENT_4061227.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_5d3abc060b3e415c",
+      "source_file": "C88_VISIONS_2952750.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_3edc9b1c5b2cda86",
+      "source_file": "C89_WASHINGTON_HEIGHTS_COMMUNITY_3055646.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_7347fb7a9c11a22d",
+      "source_file": "C90_WAYSIDE_8684681.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_c1e0426cb1b20084",
+      "source_file": "C91_WEST_SIDE_FEDERATION_5209467.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_3edffdecdd32cb53",
+      "source_file": "C92_WILLIAM_HODSON_1955154.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_2f1a44785ee832aa",
+      "source_file": "C93_YMCA_OF_GREATER_NEW_YORK_3579000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_a3d139d31c3418e0",
+      "source_file": "C94_YOUNG_ISRAEL_PROGRAMS_7505223.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_9eeaa3409c600e6b",
+      "source_file": "C95_YMYWHA_WASHINGTON_HEIGHTS_INWOOD_3188187.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_92b47d9348f62321",
+      "source_file": "C96_YMYWHA_OF_BORO_PARK_1507245.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_d1225005e313a4bf",
+      "source_file": "C97_YMYWHA_OF_THE_BRONX_2286000.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_460cd5bc8ee2a738",
+      "source_file": "W11_AMICO_2210703.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_b320f6d85ccde461",
+      "source_file": "W12_BAY_RIDGE_CENTER_7029608.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_8d580ce636f08d61",
+      "source_file": "W13_ELMCOR_3452625.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_e5e16dd17443ce30",
+      "source_file": "W14_ENCORE_5217600.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 177
+    },
+    {
+      "contract_id": "AGING_C_edcdd8dd3e9a9141",
+      "source_file": "W15_GREENWICH_HOUSE_9882233.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_87128583c63cbc97",
+      "source_file": "W16_IPRHE_16298964.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_71ec9f4a2736c57f",
+      "source_file": "W17_JCC_OF_STATEN_ISLAND_9433875.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        98
+      ],
+      "page_count": 175
+    },
+    {
+      "contract_id": "AGING_C_c321c37686e14aa5",
+      "source_file": "W18_LENOX_HILL_10658448.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_233ce804b346c754",
+      "source_file": "W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97,
+        98
+      ],
+      "page_count": 177
+    },
+    {
+      "contract_id": "AGING_C_f44261fad66857f9",
+      "source_file": "W20_RISEBORO_22496092.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_87fab67dd57be4fd",
+      "source_file": "W21_SELFHELP_17952666.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_ce8f7d0e72bdbead",
+      "source_file": "W22_JASA_10507693.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_609f195419cfc7b8",
+      "source_file": "W23_NSHOPP_6298251.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    },
+    {
+      "contract_id": "AGING_C_0f8a13bde00e7e94",
+      "source_file": "W24_UNION_SETTLEMENT_6361426.pdf",
+      "sha256_matched": true,
+      "original_pdf_pages_checked": [
+        2,
+        4,
+        5,
+        97
+      ],
+      "page_count": 176
+    }
+  ],
+  "extraction_dependencies": [
+    {
+      "path": "regenerated_inputs/contract_inventory.json",
+      "sha256": "3d25875ac1688869f19419bab0bf253f92c4de8c4708defae9f487f3395599b7"
+    },
+    {
+      "path": "regenerated_inputs/oac_transportation.json",
+      "sha256": "24c455e7070b48e5fc82c2364dc52bf0b0645e18b6fd86e4102de921f848af74"
+    },
+    {
+      "path": "regenerated_inputs/transport_contracts.json",
+      "sha256": "662b80243d159eda5e025e7535401d29d9d5369bdb7a471c6752d5027e4c0285"
+    }
+  ],
+  "limitations": [
+    "The 125 rows count contract documents. Repeated DFTA IDs across years stay distinct.",
+    "Budgets are whole-agreement planned amounts. OAC budgets include multiple service categories.",
+    "OAC transportation units combine escort, individual and group services. Dedicated group rides and older TRAN units have separate counting definitions.",
+    "A missing/dash/absent plan value remains null. An explicit zero remains zero.",
+    "Service-area links describe contract catchments. Contract totals must be aggregated before joins to multiple districts.",
+    "Boroughwide Brooklyn is expanded only as area membership. Citywide FEJOST remains unallocated.",
+    "Renewal periods printed on original contracts do not establish executed renewals. Current service, actual trips and WAV counts need operating data.",
+    "Provider IDs normalize names only. Similar legal entities and spelling variants may still need manual entity resolution.",
+    "Current extraction covers contract parties, terms, geography, budgets and transportation plans. Full legal clauses and every OAC nontransportation service have not been converted into data."
+  ]
+}

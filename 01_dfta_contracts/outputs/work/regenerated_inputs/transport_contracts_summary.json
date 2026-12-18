@@ -1,0 +1,35 @@
+{
+  "cohort": "Nine supplied original Transportation contracts, FY2024-FY2026",
+  "contract_count": 9,
+  "annual_budget_usd": 4745143,
+  "three_year_budget_usd": 14235429,
+  "annual_individual_rides": 72201,
+  "annual_group_rides_listed": 17546,
+  "contracts_with_group_row": 6,
+  "contracts_without_group_row": [
+    "106",
+    "538",
+    "614"
+  ],
+  "raw_group_passenger_units_available": false,
+  "no_dollaride_named_counterparty_files": 17,
+  "not_actual_volume": true,
+  "no_mixing_with_FY22_23": true,
+  "old_budget_conflicts": [
+    {
+      "source_file": "196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf",
+      "page": 3,
+      "note": "Upper fiscal-year table total 831358 differs from lower Contract Total Amount 813358. Both values retained; lower value is 18000 less."
+    },
+    {
+      "source_file": "367_NEW_YORK_FOUNDATION_1539298.pdf",
+      "page": 3,
+      "note": "Upper fiscal-year table total 1539298 differs from lower Contract Total Amount 769649. Both values retained; lower value is annual amount."
+    },
+    {
+      "source_file": "44Z_ALLEN_AME_CHURCH_1154196.pdf",
+      "page": 3,
+      "note": "Upper fiscal-year table total 1154196 differs from lower Contract Total Amount 577098. Both values retained; lower value is annual amount."
+    }
+  ]
+}

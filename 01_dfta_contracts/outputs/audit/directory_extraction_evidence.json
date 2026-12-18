@@ -1,0 +1,1122 @@
+[
+  {
+    "entry_id": "OAC-FY2023-P068-R01",
+    "pdf_page": 68,
+    "source_row": 1,
+    "bbox": [
+      148.3,
+      187.503125,
+      737.92,
+      245.85444444444443
+    ],
+    "program_address_raw_without_phone": "SEBCO Older Adult Center\n887 Southern Blvd,\nBronx, NY 10459",
+    "rides_raw": "32",
+    "website_raw": "sebcodevelopment.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P068-R02",
+    "pdf_page": 68,
+    "source_row": 2,
+    "bbox": [
+      148.3,
+      245.85444444444443,
+      737.92,
+      314.1777014814815
+    ],
+    "program_address_raw_without_phone": "William Hodson Community\nCenter\n1320 Webster Ave.\nBronx, NY 10456",
+    "rides_raw": "27",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P068-R03",
+    "pdf_page": 68,
+    "source_row": 3,
+    "bbox": [
+      148.3,
+      314.1777014814815,
+      737.92,
+      372.39888666666667
+    ],
+    "program_address_raw_without_phone": "BronxWorks Morris\n80 East 181st St\nBronx, NY 10453",
+    "rides_raw": "46",
+    "website_raw": "bronxworks.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P068-R04",
+    "pdf_page": 68,
+    "source_row": 4,
+    "bbox": [
+      148.3,
+      372.39888666666667,
+      737.92,
+      431.0348192592592
+    ],
+    "program_address_raw_without_phone": "RAIN Mt. Carmel OAC\n2405 Southern Boulevard\nBronx, NY 10462",
+    "rides_raw": "32",
+    "website_raw": "raininc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P068-R05",
+    "pdf_page": 68,
+    "source_row": 5,
+    "bbox": [
+      148.3,
+      431.0348192592592,
+      737.92,
+      519.9759866666667
+    ],
+    "program_address_raw_without_phone": "Riverdale Y: New Beginnings\n5625 Arlington Ave\nBronx, NY 10471",
+    "rides_raw": "65",
+    "website_raw": "riverdaley.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P069-R01",
+    "pdf_page": 69,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      259.65370814814816
+    ],
+    "program_address_raw_without_phone": "Northeast Bronx Older Adult\nCenter\n2968 Bruckner Blvd.\nBronx, NY 10465",
+    "rides_raw": "135",
+    "website_raw": "stbenedictchurchny.org/\nnortheast-bronx-senior-\ncenter"
+  },
+  {
+    "entry_id": "OAC-FY2023-P069-R02",
+    "pdf_page": 69,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.65370814814816,
+      744.72,
+      327.9544422222222
+    ],
+    "program_address_raw_without_phone": "RAIN Middletown OAC\n3035 Middletown Road\nBronx, NY 10461",
+    "rides_raw": "129",
+    "website_raw": "raininc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P069-R03",
+    "pdf_page": 69,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      327.9544422222222,
+      744.72,
+      386.15444888888885
+    ],
+    "program_address_raw_without_phone": "RAIN Boston Road OAC\n2424 Boston Rd\nBronx, NY 10467",
+    "rides_raw": "108",
+    "website_raw": "raininc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P069-R04",
+    "pdf_page": 69,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      386.15444888888885,
+      744.72,
+      451.06571214285714
+    ],
+    "program_address_raw_without_phone": "Bronx House\n990 Pelham Parkway South\nBronx, NY 10461",
+    "rides_raw": "104",
+    "website_raw": "bronxhouse.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P069-R05",
+    "pdf_page": 69,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      451.06571214285714,
+      744.72,
+      514.6960066666667
+    ],
+    "program_address_raw_without_phone": "RAIN Eastchester Latin Soul\nCafé OAC\n1246 Burke Ave\nBronx, NY 10469",
+    "rides_raw": "65",
+    "website_raw": "raininc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P070-R01",
+    "pdf_page": 70,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      246.57444444444442
+    ],
+    "program_address_raw_without_phone": "RAIN Nereid OAC\n720 Nereid Avenue\nBronx NY 10466",
+    "rides_raw": "83",
+    "website_raw": "raininc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P070-R02",
+    "pdf_page": 70,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      246.57444444444442,
+      744.72,
+      305.6137014814815
+    ],
+    "program_address_raw_without_phone": "RAIN Boston Secor OAC\n3540 Bivona Street\nBronx, NY 10475",
+    "rides_raw": "46",
+    "website_raw": "raininc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P070-R03",
+    "pdf_page": 70,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      305.6137014814815,
+      744.72,
+      363.7194082352941
+    ],
+    "program_address_raw_without_phone": "RAIN Boston East OAC\n3450 Boston Road\nBronx, NY 10469",
+    "rides_raw": "31",
+    "website_raw": "raininc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P074-R01",
+    "pdf_page": 74,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      259.65370814814816
+    ],
+    "program_address_raw_without_phone": "Pete McGuinness Older Adult\nCenter\n715 Leonard St\nBrooklyn, NY 11222",
+    "rides_raw": "63",
+    "website_raw": "ccbq.org/senior-\ncenters/pete-\nmcguinness-senior-\ncenter/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P074-R02",
+    "pdf_page": 74,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.65370814814816,
+      744.72,
+      348.10428357142854
+    ],
+    "program_address_raw_without_phone": "Grace Agard Harewood\nNeighborhood Older Adult\nCenter\n966 Fulton St\nBrooklyn, NY 11238",
+    "rides_raw": "160",
+    "website_raw": "https://www.fortgreenec\nouncil.org/graceagard"
+  },
+  {
+    "entry_id": "OAC-FY2023-P074-R03",
+    "pdf_page": 74,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      348.10428357142854,
+      744.72,
+      411.825355
+    ],
+    "program_address_raw_without_phone": "Tompkins Park Older Adult\nCenter\n550 Greene Avenue\nBrooklyn, NY 11216",
+    "rides_raw": "2",
+    "website_raw": "http://wordnyc.org/\ncenters/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P074-R04",
+    "pdf_page": 74,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      411.825355,
+      744.72,
+      467.57643285714283
+    ],
+    "program_address_raw_without_phone": "Vandalia Older Adult Center\n47 Vandalia Avenue\nBrooklyn, NY 11239",
+    "rides_raw": "63",
+    "website_raw": "https://www.milldev.org\n/active-adult-\ncenters/vandalia-older-\nadult-center"
+  },
+  {
+    "entry_id": "OAC-FY2023-P074-R05",
+    "pdf_page": 74,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      467.57643285714283,
+      744.72,
+      531.2560066666666
+    ],
+    "program_address_raw_without_phone": "Penn Wortman Older Adult\nCenter\n895 Pennsylvania Avenue\nBrooklyn, NY 11207",
+    "rides_raw": "42",
+    "website_raw": "https://www.milldev.org\n/active-adult-\ncenters/penn-wortman-\nolder-adult-center"
+  },
+  {
+    "entry_id": "OAC-FY2023-P075-R01",
+    "pdf_page": 75,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      246.57444444444442
+    ],
+    "program_address_raw_without_phone": "Prospect Hill\n283 Prospect Ave\nBrooklyn, NY 11215",
+    "rides_raw": "42",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P075-R02",
+    "pdf_page": 75,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      246.57444444444442,
+      744.72,
+      301.0537014814815
+    ],
+    "program_address_raw_without_phone": "Albany Older Adult Center\n196 Albany Avenue\nBrooklyn, NY 11213",
+    "rides_raw": "52",
+    "website_raw": "https://www.fortgreene\ncouncil.org/albanynsc"
+  },
+  {
+    "entry_id": "OAC-FY2023-P075-R03",
+    "pdf_page": 75,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      301.0537014814815,
+      744.72,
+      354.6142835714286
+    ],
+    "program_address_raw_without_phone": "St. Gabriel’s Older Adult Center\n331 Hawthorne Street\nBrooklyn, NY 11225",
+    "rides_raw": "104",
+    "website_raw": "https://stgabrielschurch\nbrooklyn.org/ministries/\nolder-adult-center/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P075-R04",
+    "pdf_page": 75,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      354.6142835714286,
+      744.72,
+      408.71821214285717
+    ],
+    "program_address_raw_without_phone": "Shore Hill Older Adult Center\n9000 Shore Road\nBrooklyn, NY 11209",
+    "rides_raw": "20",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P075-R05",
+    "pdf_page": 75,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      408.71821214285717,
+      744.72,
+      465.62940823529414
+    ],
+    "program_address_raw_without_phone": "SBH Senior Division\n1963 McDonald Avenue\nBrooklyn, NY 11223",
+    "rides_raw": "104",
+    "website_raw": "https://sbhonline.org/div\nision/senior-services/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P076-R01",
+    "pdf_page": 76,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      259.65370814814816
+    ],
+    "program_address_raw_without_phone": "Agudath Israel of America Boro\nPark Senior Citizens Center\n1258 45th Street\nBrooklyn, NY 11219",
+    "rides_raw": "52",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P076-R02",
+    "pdf_page": 76,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.65370814814816,
+      744.72,
+      327.9544422222222
+    ],
+    "program_address_raw_without_phone": "CCNS Narrows Older Adult\nCenter\n930 53rd Street\nBrooklyn NY 11219",
+    "rides_raw": "104",
+    "website_raw": "https://www.ccbq.org/se\nnior-centers/narrows-\nsenior-center/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P076-R03",
+    "pdf_page": 76,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      327.9544422222222,
+      744.72,
+      386.15444888888885
+    ],
+    "program_address_raw_without_phone": "Boro Park YM-YWHA\n4912 14th Ave\nBrooklyn, NY 11219",
+    "rides_raw": "21",
+    "website_raw": "https://www.boroparky\n.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P076-R04",
+    "pdf_page": 76,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      386.15444888888885,
+      744.72,
+      455.2003748148148
+    ],
+    "program_address_raw_without_phone": "JCCGSI Coney Island Seaside\nInnovative Older Adults Center\n3001 W 37th St\nBrooklyn, NY 11224",
+    "rides_raw": "52",
+    "website_raw": "https://www.jccgci.org/\nour-services/senior-\nsupport-systems/senior-\ncenters/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P076-R05",
+    "pdf_page": 76,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      455.2003748148148,
+      744.72,
+      518.8960066666667
+    ],
+    "program_address_raw_without_phone": "JCCGCI Haber House Older\nAdult Center\n3024 W 24th St\nBrooklyn, NY 11224",
+    "rides_raw": "21",
+    "website_raw": "https://www.jccgci.org/o\nur-services/senior-\nsupport-systems/senior-\ncenters/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P077-R01",
+    "pdf_page": 77,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      259.65370814814816
+    ],
+    "program_address_raw_without_phone": "Council of Peoples Organization:\nHalal Older Adult Center\n1075-1077 Coney Island Avenue\nBrooklyn, NY 11230",
+    "rides_raw": "35",
+    "website_raw": "https://copo.org/senior-\ncenter/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P077-R02",
+    "pdf_page": 77,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.65370814814816,
+      744.72,
+      327.9544422222222
+    ],
+    "program_address_raw_without_phone": "Young Israel Senior Services of\nMidwood\n1694 Ocean Ave\nBrooklyn NY 11230",
+    "rides_raw": "100",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P077-R03",
+    "pdf_page": 77,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      327.9544422222222,
+      744.72,
+      391.66535500000003
+    ],
+    "program_address_raw_without_phone": "CCNS The Bay Older Adult\nCenter\n3643 Nostrand Avenue\nBrooklyn, NY 11229",
+    "rides_raw": "83",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P077-R04",
+    "pdf_page": 77,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      391.66535500000003,
+      744.72,
+      460.82370814814817
+    ],
+    "program_address_raw_without_phone": "CCNS Riverway Innovative\nOlder Adult Center\n230 Riverdale Ave\nBrooklyn, NY 11212",
+    "rides_raw": "104",
+    "website_raw": "https://www.ccbq.org/\nsenior-centers/riverway-\ninnovative-senior-\ncenter/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P077-R05",
+    "pdf_page": 77,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      460.82370814814817,
+      744.72,
+      524.4159866666666
+    ],
+    "program_address_raw_without_phone": "Remsen Sarita Jean Older Adult\nCenter\n3304 Clarendon Road\nBrooklyn, NY 11210",
+    "rides_raw": "52",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P078-R01",
+    "pdf_page": 78,
+    "source_row": 1,
+    "bbox": [
+      144.22,
+      187.56645161290325,
+      744.72,
+      259.53941882352945
+    ],
+    "program_address_raw_without_phone": "Bergen Basin Abe Stark Older\nAdult Center\n10315 Farragut Road\nBrooklyn, NY 11236",
+    "rides_raw": "63",
+    "website_raw": "https://www.milldev.org\n/active-adult-\ncenters/abe-stark-older-\nadult-center"
+  },
+  {
+    "entry_id": "OAC-FY2023-P082-R01",
+    "pdf_page": 82,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      173.76548193548385,
+      744.72,
+      255.01888888888885
+    ],
+    "program_address_raw_without_phone": "Chinese-American Planning\nCouncil: Open Door Senior\nCitizen Center\n168 Grand St.\nNew York, NY 10013",
+    "rides_raw": "31",
+    "website_raw": "https://www.cpc-\nnyc.org/programs/\nfamily-support/open-\ndoor-senior-center"
+  },
+  {
+    "entry_id": "OAC-FY2023-P082-R02",
+    "pdf_page": 82,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      255.01888888888885,
+      744.72,
+      323.37296740740743
+    ],
+    "program_address_raw_without_phone": "NYFSC Mott Street Older Adult\nCenter\n180 Mott St.\nNew York, NY 10012",
+    "rides_raw": "4",
+    "website_raw": "https://www.nyfsc.org/\nsupport-services/senior-\ncenters/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P082-R03",
+    "pdf_page": 82,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      323.37296740740743,
+      744.72,
+      394.25393285714284
+    ],
+    "program_address_raw_without_phone": "Chinatown Older Adult Center\n55 Chrystie St.\nNew York, NY 10012",
+    "rides_raw": "2",
+    "website_raw": "https://www.cpc-\nnyc.org/programs/\nfamily-\nsupport/chinatown-\nsenior-center"
+  },
+  {
+    "entry_id": "OAC-FY2023-P082-R04",
+    "pdf_page": 82,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      394.25393285714284,
+      744.72,
+      463.34940823529405
+    ],
+    "program_address_raw_without_phone": "NYFSC LaGuardia Older Adult\nCenter\n280 Cherry St.\nNew York, NY 10002",
+    "rides_raw": "4",
+    "website_raw": "https://www.nyfsc.org/\nsupport-services/senior-\ncenters/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P083-R01",
+    "pdf_page": 83,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      259.65370814814816
+    ],
+    "program_address_raw_without_phone": "VISIONS Center on Aging Older\nAdult Center\n135 West 23rd St.\nNew York, NY 10011",
+    "rides_raw": "1",
+    "website_raw": "https://seniorcenter.\nvisionsvcb.org/home"
+  },
+  {
+    "entry_id": "OAC-FY2023-P083-R02",
+    "pdf_page": 83,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.65370814814816,
+      744.72,
+      327.9544422222222
+    ],
+    "program_address_raw_without_phone": "Goddard Riverside LSNC Older\nAdult Center\n250 West 65th St.\nNew York, NY",
+    "rides_raw": "10",
+    "website_raw": "https://goddard.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P083-R03",
+    "pdf_page": 83,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      327.9544422222222,
+      744.72,
+      386.15444888888885
+    ],
+    "program_address_raw_without_phone": "Center at the Red Oak\n135 W 106th St.\nNew York, NY 10025",
+    "rides_raw": "5",
+    "website_raw": "https://www.wsfssh.org/\nsenior-center/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P083-R04",
+    "pdf_page": 83,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      386.15444888888885,
+      744.72,
+      455.2003748148148
+    ],
+    "program_address_raw_without_phone": "Stanley Isaacs NSC/Holmes Older\nAdult Center\n415 E 93rd St\nNew York, NY 10128",
+    "rides_raw": "3",
+    "website_raw": "https://isaacscenter.org//\nsenior-services/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P083-R05",
+    "pdf_page": 83,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      455.2003748148148,
+      744.72,
+      524.9901247058823
+    ],
+    "program_address_raw_without_phone": "Hamilton Grange Neighborhood\nOlder Adult Center\n420 West 145th St.\nNew York, NY 10032",
+    "rides_raw": "135",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P084-R01",
+    "pdf_page": 84,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      259.65370814814816
+    ],
+    "program_address_raw_without_phone": "CANAAN Senior Service Center\n1428 5th Avenue\nNew York, NY 10035",
+    "rides_raw": "42",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P084-R02",
+    "pdf_page": 84,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.65370814814816,
+      744.72,
+      327.9544422222222
+    ],
+    "program_address_raw_without_phone": "CBN Leonard Covello (ISC)\nSenior Program\n312 East 109th St\nNew York, NY 10029",
+    "rides_raw": "35",
+    "website_raw": "https://www.carterburd\nennetwork.org/covello"
+  },
+  {
+    "entry_id": "OAC-FY2023-P084-R03",
+    "pdf_page": 84,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      327.9544422222222,
+      744.72,
+      386.15444888888885
+    ],
+    "program_address_raw_without_phone": "COTHOA Luncheon Club\n2005 Amsterdam Avenue\nNew York, NY 10032",
+    "rides_raw": "52",
+    "website_raw": "https://cothoa.com/html/\ncenters.cfm"
+  },
+  {
+    "entry_id": "OAC-FY2023-P084-R04",
+    "pdf_page": 84,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      386.15444888888885,
+      744.72,
+      455.2003748148148
+    ],
+    "program_address_raw_without_phone": "COTHOA Polo Grounds Older\nAdult Center\n2965 Frederick Douglass Blvd.\nNew York, NY 10039",
+    "rides_raw": "52",
+    "website_raw": "https://cothoa.com/html/\ncenters.cfm"
+  },
+  {
+    "entry_id": "OAC-FY2023-P084-R05",
+    "pdf_page": 84,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      455.2003748148148,
+      744.72,
+      524.9901247058823
+    ],
+    "program_address_raw_without_phone": "COTHOA Ralph J. Rangel Social\nClub\n159-36 Harlem River Drive\nNew York, NY 10039",
+    "rides_raw": "16",
+    "website_raw": "https://cothoa.com/html/\ncenters.cfm"
+  },
+  {
+    "entry_id": "OAC-FY2023-P085-R01",
+    "pdf_page": 85,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      259.65370814814816
+    ],
+    "program_address_raw_without_phone": "COTHOA Mary McLeod\nBethune Center for Older Adults\n1970 Amsterdam Ave.\nNew York, NY 10032",
+    "rides_raw": "16",
+    "website_raw": "https://cothoa.com/html/\ncenters.cfm"
+  },
+  {
+    "entry_id": "OAC-FY2023-P085-R02",
+    "pdf_page": 85,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.65370814814816,
+      744.72,
+      327.9544422222222
+    ],
+    "program_address_raw_without_phone": "NYFSC Dyckman Older Adult\nCenter\n3754 10th Ave.\nNew York, NY 10034",
+    "rides_raw": "4",
+    "website_raw": "https://www.nyfsc.org/s\nupport-services/senior-\ncenters/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P085-R03",
+    "pdf_page": 85,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      327.9544422222222,
+      744.72,
+      394.55821214285714
+    ],
+    "program_address_raw_without_phone": "R.A.I.N. Inwood Older Adult\nCenter\n84 Vermilyea Avenue\nNew York, NY 10034",
+    "rides_raw": "109",
+    "website_raw": "https://www.raininc.org/\nlocations/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P085-R04",
+    "pdf_page": 85,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      394.55821214285714,
+      744.72,
+      471.05642642857146
+    ],
+    "program_address_raw_without_phone": "Washington Heights\nNeighborhood Older Adult\nCenter\n650 West 187th St.\nNew York, NY 10033",
+    "rides_raw": "52",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P085-R05",
+    "pdf_page": 85,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      471.05642642857146,
+      744.72,
+      539.0301247058824
+    ],
+    "program_address_raw_without_phone": "Center for Adults Living Well @\nthe Y\n54 Nagle Avenue\nNew York, NY 10040",
+    "rides_raw": "104",
+    "website_raw": "https://www.ywhi.org/ad\nults/calw/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P089-R01",
+    "pdf_page": 89,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.50312499999998,
+      744.72,
+      257.4071471428571
+    ],
+    "program_address_raw_without_phone": "CCNS Peter J. DellaMonica\nOlder Adult Center\n23-1131 Road\nLong Island City, NY 11106",
+    "rides_raw": "104",
+    "website_raw": "https://www.ccbq.org/ol\nder-adult-\ncenters/dellamonica-\nsteinway-older-adult-\ncenter/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P089-R02",
+    "pdf_page": 89,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      257.4071471428571,
+      744.72,
+      315.5729607407407
+    ],
+    "program_address_raw_without_phone": "Queensbridge Center\n10-25 41st Avenue\nLong Island City, NY 11101",
+    "rides_raw": "42",
+    "website_raw": "https://www.riissettleme\nnt.org/programs/senior-\nservices/programs/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P089-R03",
+    "pdf_page": 89,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      315.5729607407407,
+      744.72,
+      373.79444222222224
+    ],
+    "program_address_raw_without_phone": "Woodside Older Adult Center\n50-37 Newtown Road\nFlushing, NY 11377",
+    "rides_raw": "3",
+    "website_raw": "http://www.samaritanvil\nlage.org/people-we-\nserve/seniors"
+  },
+  {
+    "entry_id": "OAC-FY2023-P089-R04",
+    "pdf_page": 89,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      373.79444222222224,
+      744.72,
+      442.83925703703704
+    ],
+    "program_address_raw_without_phone": "Sunnyside Community Services\nOlder Adult Center\n43-39 39th Street\nLong Island City, NY 11104",
+    "rides_raw": "146",
+    "website_raw": "https://www.scsny.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P089-R05",
+    "pdf_page": 89,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      442.83925703703704,
+      744.72,
+      512.2959866666666
+    ],
+    "program_address_raw_without_phone": "Catherine Sheridan Older Adult\nCenter\n35-24 83rd Street\nFlushing, NY 11372",
+    "rides_raw": "104",
+    "website_raw": "https://www.ccbq.org/ol\nder-adult-\ncenters/catherine-\nsheridan-older-adult-\ncenter/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P090-R01",
+    "pdf_page": 90,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.503125,
+      744.72,
+      259.6544488888889
+    ],
+    "program_address_raw_without_phone": "Florence E. Smith Older Adult\nCenter\n102-19 34 Avenue\nFlushing, NY 11368",
+    "rides_raw": "42",
+    "website_raw": "https://www.fesscenter\n.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P090-R02",
+    "pdf_page": 90,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.6544488888889,
+      744.72,
+      314.1777014814815
+    ],
+    "program_address_raw_without_phone": "Queens Center for Gay Seniors\n37-06 77th Street\nFLUSHING, NY 11372",
+    "rides_raw": "73",
+    "website_raw": "https://www.qchnyc.org/\nqcgs"
+  },
+  {
+    "entry_id": "OAC-FY2023-P090-R03",
+    "pdf_page": 90,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      314.1777014814815,
+      744.72,
+      377.9842835714286
+    ],
+    "program_address_raw_without_phone": "Peter Cardella Older Adult\nCenter\n68-52 Fresh Pond Rd.\nRidgewood, NY 11385",
+    "rides_raw": "79",
+    "website_raw": "https://www.cardellasen\niors.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P090-R04",
+    "pdf_page": 90,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      377.9842835714286,
+      744.72,
+      446.9954792592593
+    ],
+    "program_address_raw_without_phone": "QHC Forest Hills Older Adult\nCenter\n108-25 62nd Drive\nFlushing, NY 11375",
+    "rides_raw": "104",
+    "website_raw": "https://www.qchnyc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P090-R05",
+    "pdf_page": 90,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      446.9954792592593,
+      744.72,
+      516.2654188235293
+    ],
+    "program_address_raw_without_phone": "Rego Park Older Adult Center\n97-30 Queens Blvd\nFlushing, NY 11374",
+    "rides_raw": "21",
+    "website_raw": "https://www.qchnyc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P091-R01",
+    "pdf_page": 91,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.503125,
+      744.72,
+      259.5628614285714
+    ],
+    "program_address_raw_without_phone": "Angelo Petromelis College Point\nOlder Adult Center\n13-28 123rd Street\nFlushing, NY 11356",
+    "rides_raw": "47",
+    "website_raw": "https://hanac.org/progra\nms-services/senior-\nprograms/senior-\ncenters/angelo-\npetromelis/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P091-R02",
+    "pdf_page": 91,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.5628614285714,
+      744.72,
+      314.1777014814815
+    ],
+    "program_address_raw_without_phone": "Korean Community Center\n37-06 111th Street\nFlushing, NY 11368",
+    "rides_raw": "52",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P091-R03",
+    "pdf_page": 91,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      314.1777014814815,
+      744.72,
+      372.2971407142857
+    ],
+    "program_address_raw_without_phone": "Bay Terrace Older Adult Center\n21200 23rd Avenue\nFlushing, NY 11360",
+    "rides_raw": "177",
+    "website_raw": "https://www.commonpoi\nntqueens.org/program/b\nay-terrace-older-adult-\ncenter/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P091-R04",
+    "pdf_page": 91,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      372.2971407142857,
+      744.72,
+      441.47556000000003
+    ],
+    "program_address_raw_without_phone": "QCH Pomonok Older Adult\nCenter\n67-09 Kissena Blvd\nFlushing, NY 11367",
+    "rides_raw": "63",
+    "website_raw": "https://www.qchnyc.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P091-R05",
+    "pdf_page": 91,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      441.47556000000003,
+      744.72,
+      507.02667333333335
+    ],
+    "program_address_raw_without_phone": "CCNS Woodhaven-Richmond\nHill Older Adult Center\n89-02 91st Street\nJAMAICA, NY 11421",
+    "rides_raw": "125",
+    "website_raw": "https://www.ccbq.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P092-R01",
+    "pdf_page": 92,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.503125,
+      744.72,
+      259.65370814814816
+    ],
+    "program_address_raw_without_phone": "CCNS Howard Beach Older\nAdult Center\n155-55 Cross Bay Blvd\nJamaica, NY 11414;.",
+    "rides_raw": "104",
+    "website_raw": "https://www.ccbq.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P092-R02",
+    "pdf_page": 92,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      259.65370814814816,
+      744.72,
+      336.02714071428574
+    ],
+    "program_address_raw_without_phone": "CCNS Bayside Older Adult\nCenter\n221-15 Horace Harding\nExpressway\nFlushing, NY 11364",
+    "rides_raw": "208",
+    "website_raw": "https://www.ccbq.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P092-R03",
+    "pdf_page": 92,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      336.02714071428574,
+      744.72,
+      394.2400044444444
+    ],
+    "program_address_raw_without_phone": "Sam Field Older Adult Center\n58-20 Little Neck Pkwy\nFlushing, NY 11362",
+    "rides_raw": "208",
+    "website_raw": "https://www.commonpoi\nntqueens.org/program/s\nam-field-senior-center/"
+  },
+  {
+    "entry_id": "OAC-FY2023-P092-R04",
+    "pdf_page": 92,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      394.2400044444444,
+      744.72,
+      463.3437014814815
+    ],
+    "program_address_raw_without_phone": "Allen AME Community\nTheodora G. Jackson Center\n92-47 165th St Jamaica NY 11433\nJamaica, NY 11433",
+    "rides_raw": "9",
+    "website_raw": "http://acsccny.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P092-R05",
+    "pdf_page": 92,
+    "source_row": 5,
+    "bbox": [
+      140.98,
+      463.3437014814815,
+      744.72,
+      526.9360066666667
+    ],
+    "program_address_raw_without_phone": "Allen AME Community Senior\nCitizens Centers - Linden Blvd\n166-01 Linden Blvd.\nQueens, NY 11434",
+    "rides_raw": "9",
+    "website_raw": "http://acsccny.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P093-R01",
+    "pdf_page": 93,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      198.56428357142858,
+      744.72,
+      262.2835692857143
+    ],
+    "program_address_raw_without_phone": "Rochdale Village Older Adult\nCenter\n169-65 137th Avenue\nJamaica, NY 11434",
+    "rides_raw": "70",
+    "website_raw": "https://rochdalevillage.c\nom/content/senior-\ncenter"
+  },
+  {
+    "entry_id": "OAC-FY2023-P093-R02",
+    "pdf_page": 93,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      262.2835692857143,
+      744.72,
+      330.5944488888889
+    ],
+    "program_address_raw_without_phone": "Eastern Queens Older Adult\nCenter\n80-45 Winchester Blvd Bldg. 4\nJamaica, NY 11427",
+    "rides_raw": "417",
+    "website_raw": "https://snapqueens.org/s\nenior-centers/eastern-\nqueens"
+  },
+  {
+    "entry_id": "OAC-FY2023-P093-R03",
+    "pdf_page": 93,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      330.5944488888889,
+      744.72,
+      388.79444222222224
+    ],
+    "program_address_raw_without_phone": "Brookville Older Adult Center\n133-33 Brookville Boulevard\nJamaica, NY 11422",
+    "rides_raw": "365",
+    "website_raw": "https://snapqueens.org/s\nenior-centers/brookville"
+  },
+  {
+    "entry_id": "OAC-FY2023-P093-R04",
+    "pdf_page": 93,
+    "source_row": 4,
+    "bbox": [
+      140.98,
+      388.79444222222224,
+      744.72,
+      457.76412470588235
+    ],
+    "program_address_raw_without_phone": "CCNS Seaside Older Adult\nCenter\n320 Beach 94th Street\nFar Rockaway, NY 11693",
+    "rides_raw": "104",
+    "website_raw": "https://www.ccbq.org"
+  },
+  {
+    "entry_id": "OAC-FY2023-P096-R01",
+    "pdf_page": 96,
+    "source_row": 1,
+    "bbox": [
+      140.98,
+      187.56645161290325,
+      744.72,
+      255.57444444444442
+    ],
+    "program_address_raw_without_phone": "Anderson Neighborhood Older\nAdult Center\n120 Anderson Avenue\nStaten Island, NY 10302",
+    "rides_raw": "161",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P096-R02",
+    "pdf_page": 96,
+    "source_row": 2,
+    "bbox": [
+      140.98,
+      255.57444444444442,
+      744.72,
+      323.85296074074074
+    ],
+    "program_address_raw_without_phone": "West Brighton Neighborhood\nOlder Adult Center\n230 Broadway\nStaten Island, NY 10310",
+    "rides_raw": "161",
+    "website_raw": "N/A"
+  },
+  {
+    "entry_id": "OAC-FY2023-P096-R03",
+    "pdf_page": 96,
+    "source_row": 3,
+    "bbox": [
+      140.98,
+      323.85296074074074,
+      744.72,
+      381.95940823529406
+    ],
+    "program_address_raw_without_phone": "Great Kills Older Adult Center\n11 Sampson Avenue\nStaten Island, NY 10308",
+    "rides_raw": "604",
+    "website_raw": "https://www.statenislan\ndfriendshipclubs.com"
+  }
+]

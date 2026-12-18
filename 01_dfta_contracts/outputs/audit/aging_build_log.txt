@@ -1,0 +1,144 @@
+{
+  "table_profiles": {
+    "aging_contracts": {
+      "row_count": 125,
+      "fields": [
+        "contract_id",
+        "provider_id",
+        "program_id",
+        "document_family",
+        "provider_name_raw",
+        "provider_name_normalized",
+        "government_party",
+        "contract_start",
+        "contract_end",
+        "term_source_page",
+        "appendix_start",
+        "appendix_end",
+        "term_conflict_flag",
+        "listed_renewal_start",
+        "listed_renewal_end",
+        "renewal_execution_status",
+        "current_service_status",
+        "payment_ceiling_usd",
+        "budget_table_total_usd",
+        "budget_annual_sum_usd",
+        "lower_labeled_budget_total_usd",
+        "budget_conflict_flag",
+        "budget_scope",
+        "currency",
+        "service_area_raw",
+        "service_area_page",
+        "transportation_plan_status",
+        "service_scope",
+        "observed_actual_trips",
+        "observed_wav_fleet_count",
+        "actual_operating_data_status",
+        "dollaride_named_contract_party",
+        "source_file",
+        "source_relative_path",
+        "source_sha256",
+        "pdf_page_count",
+        "verification_scope",
+        "dataset_as_of"
+      ]
+    },
+    "aging_providers": {
+      "row_count": 109,
+      "fields": [
+        "provider_id",
+        "provider_name_normalized",
+        "provider_names_raw",
+        "contract_document_count",
+        "entity_resolution_basis",
+        "legal_entity_verification"
+      ]
+    },
+    "aging_service_area_bridge": {
+      "row_count": 332,
+      "fields": [
+        "contract_id",
+        "borough",
+        "borough_code",
+        "community_district",
+        "borocd",
+        "geography_basis",
+        "service_area_raw",
+        "measure_allocation",
+        "source_file",
+        "pdf_page"
+      ]
+    },
+    "aging_annual_budgets": {
+      "row_count": 475,
+      "fields": [
+        "contract_id",
+        "fiscal_year",
+        "budget_usd",
+        "currency",
+        "measurement_basis",
+        "period_start",
+        "period_end",
+        "period_coverage",
+        "period_basis",
+        "term_conflict_flag",
+        "source_file",
+        "pdf_page"
+      ]
+    },
+    "aging_transportation_plans": {
+      "row_count": 502,
+      "fields": [
+        "contract_id",
+        "fiscal_year",
+        "service_code",
+        "service_label_raw",
+        "planned_units",
+        "raw_cell",
+        "value_status",
+        "unit_definition",
+        "service_components",
+        "measurement_basis",
+        "comparable_unit_group",
+        "period_coverage",
+        "source_file",
+        "pdf_page"
+      ]
+    },
+    "aging_evidence": {
+      "row_count": 864,
+      "fields": [
+        "evidence_id",
+        "contract_id",
+        "field_name",
+        "extracted_value",
+        "source_file",
+        "source_sha256",
+        "pdf_page",
+        "source_excerpt",
+        "verification_method"
+      ]
+    },
+    "aging_quality_issues": {
+      "row_count": 5,
+      "fields": [
+        "issue_id",
+        "contract_id",
+        "issue_code",
+        "severity",
+        "affected_fields",
+        "description",
+        "source_file",
+        "pdf_page"
+      ]
+    }
+  },
+  "family_counts": {
+    "TRANSPORTATION": 9,
+    "TRANSPORTATION_RENEWAL": 8,
+    "OAC": 94,
+    "OACN": 14
+  },
+  "issue_count": 5,
+  "provider_count": 109
+}

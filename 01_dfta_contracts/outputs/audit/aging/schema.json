@@ -1,0 +1,930 @@
+{
+  "tables": [
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "row_count": 125
+    },
+    {
+      "table": "aging_providers",
+      "grain": "One exactly normalized provider name group",
+      "primary_key": "provider_id",
+      "row_count": 109
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "row_count": 332
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "row_count": 475
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "row_count": 502
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "row_count": 864
+    },
+    {
+      "table": "aging_quality_issues",
+      "grain": "One documented inconsistency per contract and issue code",
+      "primary_key": "issue_id",
+      "row_count": 5
+    }
+  ],
+  "fields": [
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "contract_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "provider_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Stable name-group ID AGING_P_ plus first 16 SHA256 characters of normalized name. A name group may need further legal entity resolution."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "program_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "DFTA/NYC Aging program identifier. Repeated identifiers can span contract versions and are not a unique contract key."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "document_family",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "OAC, OACN, TRANSPORTATION, or TRANSPORTATION_RENEWAL based on the original document scope."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "provider_name_raw",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Provider organization name retained from Appendix C or the contract party clause."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "provider_name_normalized",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Uppercase provider name with punctuation removed and whitespace collapsed. No fuzzy merges."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "government_party",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Purchasing government party specified in the agreement."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "contract_start",
+      "storage_type": "date ISO-8601",
+      "blank_count": 0,
+      "definition": "ISO date of stated term start. OAC uses body Article II, dedicated originals use Appendix C, renewals use Article 2."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "contract_end",
+      "storage_type": "date ISO-8601",
+      "blank_count": 0,
+      "definition": "ISO date of stated term end using the same source basis as contract_start."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "term_source_page",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "One-based physical PDF page supporting contract_start and contract_end."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "appendix_start",
+      "storage_type": "date ISO-8601",
+      "blank_count": 8,
+      "definition": "ISO start date printed in Appendix C, retained alongside body date. Null for short renewals without Appendix C."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "appendix_end",
+      "storage_type": "date ISO-8601",
+      "blank_count": 8,
+      "definition": "ISO end date printed in Appendix C, retained alongside body date. Null for short renewals without Appendix C."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "term_conflict_flag",
+      "storage_type": "boolean",
+      "blank_count": 0,
+      "definition": "True when body term dates and Appendix C dates disagree. See aging_quality_issues."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "listed_renewal_start",
+      "storage_type": "date ISO-8601",
+      "blank_count": 8,
+      "definition": "ISO start date of possible renewal printed in the original contract."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "listed_renewal_end",
+      "storage_type": "date ISO-8601",
+      "blank_count": 8,
+      "definition": "ISO end date of possible renewal printed in the original contract."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "renewal_execution_status",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Execution of a later renewal is unverified from the supplied original contract."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "current_service_status",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Historical stated contract terms do not establish current operating status as of dataset date."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "payment_ceiling_usd",
+      "storage_type": "integer",
+      "blank_count": 8,
+      "definition": "Maximum whole-agreement payment stated in the body. USD. Blank when not separately extracted from the short renewal."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "budget_table_total_usd",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "Printed whole-agreement total in the annual budget table. USD."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "budget_annual_sum_usd",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "Calculated sum of annual budget columns. USD. Kept separately from printed total and body ceiling."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "lower_labeled_budget_total_usd",
+      "storage_type": "integer",
+      "blank_count": 117,
+      "definition": "Value printed as Contract Total Amount below the upper budget table in short renewals. USD."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "budget_conflict_flag",
+      "storage_type": "boolean",
+      "blank_count": 0,
+      "definition": "True when the printed budget representations disagree. No silent replacement of a source value."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "budget_scope",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Whole agreement across all covered services. OAC/OACN amounts cover multiple senior-service categories."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "currency",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "ISO currency code USD."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "service_area_raw",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Contract's printed service-area language, preserving named boroughs, districts and ranges."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "service_area_page",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "One-based physical PDF page of the service-area clause or Appendix C list."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "transportation_plan_status",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "OAC status positive_plan, explicit_zero, blank_cells, dash_cells, or no_transportation_row; dedicated contracts use dedicated_transportation_plan."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "service_scope",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Older adult center/network bundle or dedicated older-adult transportation program."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "observed_actual_trips",
+      "storage_type": "integer",
+      "blank_count": 125,
+      "definition": "Reserved nullable field. No actual completed-trip measure is supplied by this contract extraction."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "observed_wav_fleet_count",
+      "storage_type": "integer",
+      "blank_count": 125,
+      "definition": "Reserved nullable field. No measured wheelchair-accessible fleet count is supplied by this extraction."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "actual_operating_data_status",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Availability status for actual operational trip or fleet measures."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "dollaride_named_contract_party",
+      "storage_type": "boolean",
+      "blank_count": 0,
+      "definition": "Whether Dollaride is the named party in the reviewed agreement. False across these source contracts."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "source_file",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Original PDF basename, retained for exact source lookup."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "source_relative_path",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Path from project root to the original source PDF. Source files are kept untouched."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "source_sha256",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "SHA256 of the complete original PDF, compared with prior extraction inventory before reuse."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "pdf_page_count",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "Number of physical pages in source PDF."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "verification_scope",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Scope of source verification. Key-field checks do not imply a full legal review."
+    },
+    {
+      "table": "aging_contracts",
+      "grain": "One source contract PDF",
+      "primary_key": "contract_id",
+      "field": "dataset_as_of",
+      "storage_type": "date ISO-8601",
+      "blank_count": 0,
+      "definition": "ISO date of this extraction package and validation, not the original contract date."
+    },
+    {
+      "table": "aging_providers",
+      "grain": "One exactly normalized provider name group",
+      "primary_key": "provider_id",
+      "field": "provider_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Stable name-group ID AGING_P_ plus first 16 SHA256 characters of normalized name. A name group may need further legal entity resolution."
+    },
+    {
+      "table": "aging_providers",
+      "grain": "One exactly normalized provider name group",
+      "primary_key": "provider_id",
+      "field": "provider_name_normalized",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Uppercase provider name with punctuation removed and whitespace collapsed. No fuzzy merges."
+    },
+    {
+      "table": "aging_providers",
+      "grain": "One exactly normalized provider name group",
+      "primary_key": "provider_id",
+      "field": "provider_names_raw",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Distinct source names grouped under this exact normalization rule, separated by |."
+    },
+    {
+      "table": "aging_providers",
+      "grain": "One exactly normalized provider name group",
+      "primary_key": "provider_id",
+      "field": "contract_document_count",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "Number of source contract PDFs assigned to this normalized name group."
+    },
+    {
+      "table": "aging_providers",
+      "grain": "One exactly normalized provider name group",
+      "primary_key": "provider_id",
+      "field": "entity_resolution_basis",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Algorithm used for provider name grouping."
+    },
+    {
+      "table": "aging_providers",
+      "grain": "One exactly normalized provider name group",
+      "primary_key": "provider_id",
+      "field": "legal_entity_verification",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Indicates that normalized name grouping has not independently verified legal identity."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "contract_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "borough",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Standard NYC borough name. Citywide is kept separately with blank district and BoroCD."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "borough_code",
+      "storage_type": "integer",
+      "blank_count": 1,
+      "definition": "NYC code 1 Manhattan, 2 Bronx, 3 Brooklyn, 4 Queens, 5 Staten Island."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "community_district",
+      "storage_type": "integer",
+      "blank_count": 1,
+      "definition": "Numeric community district within its borough, within the 59 ordinary NYC districts."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "borocd",
+      "storage_type": "integer",
+      "blank_count": 1,
+      "definition": "NYC BoroCD join code, borough_code * 100 + community_district. Blank for unallocated citywide coverage."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "geography_basis",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Whether district was explicitly listed, expanded from an all-borough clause, or retained as unallocated citywide."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "service_area_raw",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Contract's printed service-area language, preserving named boroughs, districts and ranges."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "measure_allocation",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Contract measures stay at contract grain. They are not allocated to each linked district."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "source_file",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Original PDF basename, retained for exact source lookup."
+    },
+    {
+      "table": "aging_service_area_bridge",
+      "grain": "One contract and listed community district, or an unallocated citywide record",
+      "primary_key": "contract_id|borough|community_district",
+      "field": "pdf_page",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "One-based physical page of source PDF, not the footer's internal numbering."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "contract_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "fiscal_year",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "Ending year of NYC fiscal year, July 1 of prior calendar year through June 30. Numeric YYYY."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "budget_usd",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "Planned whole-agreement budget for this fiscal-year column. USD."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "currency",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "ISO currency code USD."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "measurement_basis",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "contract_budget or contract_plan. Both represent contractual planning quantities."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "period_start",
+      "storage_type": "date ISO-8601",
+      "blank_count": 0,
+      "definition": "Intersection of stated body contract term with NYC fiscal year start; ISO date."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "period_end",
+      "storage_type": "date ISO-8601",
+      "blank_count": 0,
+      "definition": "Intersection of stated body contract term with NYC fiscal year end; ISO date."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "period_coverage",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "full_fiscal_year or partial_fiscal_year. OAC FY2022 and FY2025 are partial contract-year columns."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "period_basis",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "How fiscal-year overlap dates were derived."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "term_conflict_flag",
+      "storage_type": "boolean",
+      "blank_count": 0,
+      "definition": "True when body term dates and Appendix C dates disagree. See aging_quality_issues."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "source_file",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Original PDF basename, retained for exact source lookup."
+    },
+    {
+      "table": "aging_annual_budgets",
+      "grain": "One contract and NYC fiscal year",
+      "primary_key": "contract_id|fiscal_year",
+      "field": "pdf_page",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "One-based physical page of source PDF, not the footer's internal numbering."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "contract_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "fiscal_year",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "Ending year of NYC fiscal year, July 1 of prior calendar year through June 30. Numeric YYYY."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "service_code",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "INDIVIDUAL_RIDES, GROUP_RIDES, TRAN_RENEWAL_UNDEFINED, or OAC_TRANSPORTATION_COMBINED. Keep their units separate."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "service_label_raw",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Transportation category label from the source plan. Footnote superscripts are removed from the readable label."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "planned_units",
+      "storage_type": "integer",
+      "blank_count": 121,
+      "definition": "Numeric plan value for the category and fiscal year. Blank when unavailable. Unit interpretation depends on service_code."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "raw_cell",
+      "storage_type": "text",
+      "blank_count": 77,
+      "definition": "Original cell representation retained where available. Blank, dash and numeric zero are distinguished through value_status."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "value_status",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "reported_positive, reported_zero, blank_cells, dash_cells, no_transportation_row, or service_row_not_listed."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "unit_definition",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Source-supported counting meaning. Older TRAN renewals refer to the original contract and leave the exact definition unresolved here."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "service_components",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Components included in the service category. OAC combines escort/assisted, individual and group transportation."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "measurement_basis",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "contract_budget or contract_plan. Both represent contractual planning quantities."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "comparable_unit_group",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Code for the counting definition. Aggregate only within a compatible group and comparable reporting period."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "period_coverage",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "full_fiscal_year or partial_fiscal_year. OAC FY2022 and FY2025 are partial contract-year columns."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "source_file",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Original PDF basename, retained for exact source lookup."
+    },
+    {
+      "table": "aging_transportation_plans",
+      "grain": "One contract, fiscal year and transportation service category",
+      "primary_key": "contract_id|fiscal_year|service_code",
+      "field": "pdf_page",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "One-based physical page of source PDF, not the footer's internal numbering."
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "field": "evidence_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Unique evidence-row ID. Rebuilt in deterministic source order."
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "field": "contract_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts."
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "field": "field_name",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Master or fact field, or tightly related field group, supported by the excerpt."
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "field": "extracted_value",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Value(s) supported by the excerpt. Multiple annual values use a | separator."
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "field": "source_file",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Original PDF basename, retained for exact source lookup."
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "field": "source_sha256",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "SHA256 of the complete original PDF, compared with prior extraction inventory before reuse."
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "field": "pdf_page",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "One-based physical page of source PDF, not the footer's internal numbering."
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "field": "source_excerpt",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Targeted original PDF text excerpt or explicit row-absence description. Personal contact fields are excluded."
+    },
+    {
+      "table": "aging_evidence",
+      "grain": "One extracted field or field group and source-page excerpt",
+      "primary_key": "evidence_id",
+      "field": "verification_method",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "How original PDF key-page or geometric cell checks were carried out."
+    },
+    {
+      "table": "aging_quality_issues",
+      "grain": "One documented inconsistency per contract and issue code",
+      "primary_key": "issue_id",
+      "field": "issue_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Stable combination of contract_id and issue code."
+    },
+    {
+      "table": "aging_quality_issues",
+      "grain": "One documented inconsistency per contract and issue code",
+      "primary_key": "issue_id",
+      "field": "contract_id",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts."
+    },
+    {
+      "table": "aging_quality_issues",
+      "grain": "One documented inconsistency per contract and issue code",
+      "primary_key": "issue_id",
+      "field": "issue_code",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "term_conflict, budget_conflict, or budget_ceiling_conflict."
+    },
+    {
+      "table": "aging_quality_issues",
+      "grain": "One documented inconsistency per contract and issue code",
+      "primary_key": "issue_id",
+      "field": "severity",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Data-quality review severity for the extracted fields."
+    },
+    {
+      "table": "aging_quality_issues",
+      "grain": "One documented inconsistency per contract and issue code",
+      "primary_key": "issue_id",
+      "field": "affected_fields",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Fields affected by the inconsistency, separated by |."
+    },
+    {
+      "table": "aging_quality_issues",
+      "grain": "One documented inconsistency per contract and issue code",
+      "primary_key": "issue_id",
+      "field": "description",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Concrete source discrepancy and treatment."
+    },
+    {
+      "table": "aging_quality_issues",
+      "grain": "One documented inconsistency per contract and issue code",
+      "primary_key": "issue_id",
+      "field": "source_file",
+      "storage_type": "text",
+      "blank_count": 0,
+      "definition": "Original PDF basename, retained for exact source lookup."
+    },
+    {
+      "table": "aging_quality_issues",
+      "grain": "One documented inconsistency per contract and issue code",
+      "primary_key": "issue_id",
+      "field": "pdf_page",
+      "storage_type": "integer",
+      "blank_count": 0,
+      "definition": "One-based physical page of source PDF, not the footer's internal numbering."
+    }
+  ],
+  "relations": [
+    "aging_contracts.provider_id -> aging_providers.provider_id",
+    "All other aging tables' contract_id -> aging_contracts.contract_id",
+    "aging_service_area_bridge.borocd -> standard NYC community district boundary BoroCD",
+    "Aggregate measures before the one-to-many service-area bridge. Do not sum duplicated joined amounts."
+  ],
+  "fiscal_year_convention": "NYC July-June fiscal year named by end year",
+  "csv_encoding": "UTF-8 with BOM",
+  "null_convention": "Empty numeric/date cells are null; status columns distinguish absence from explicit zero."
+}

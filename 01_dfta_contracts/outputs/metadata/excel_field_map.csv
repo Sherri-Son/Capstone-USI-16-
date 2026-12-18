@@ -1,0 +1,102 @@
+﻿table,sheet,field,excel_header,storage_type
+aging_contracts.csv,Aging Contracts,program_id,DFTA ID,text
+aging_contracts.csv,Aging Contracts,provider_name_raw,Contractor,text
+aging_contracts.csv,Aging Contracts,document_family,Contract Type,text
+aging_contracts.csv,Aging Contracts,principal_address,Principal Address,text
+aging_contracts.csv,Aging Contracts,service_area_raw,Community Districts Served,text
+aging_contracts.csv,Aging Contracts,contract_start,Term Begin,date
+aging_contracts.csv,Aging Contracts,contract_end,Term End,date
+aging_contracts.csv,Aging Contracts,service_scope,Service Scope,text
+aging_contracts.csv,Aging Contracts,term_conflict_flag,Term Conflict Flag,text
+aging_contracts.csv,Aging Contracts,current_service_status,Current Service Status,text
+aging_contracts.csv,Aging Contracts,contract_id,Contract ID,text
+aging_contracts.csv,Aging Contracts,provider_id,Provider ID,text
+aging_contracts.csv,Aging Contracts,government_party,Government Party,text
+aging_contracts.csv,Aging Contracts,address_verification_status,Address Verification Status,text
+aging_contracts.csv,Aging Contracts,listed_renewal_start,Listed Renewal Start,date
+aging_contracts.csv,Aging Contracts,listed_renewal_end,Listed Renewal End,date
+aging_contracts.csv,Aging Contracts,renewal_execution_status,Renewal Execution Status,text
+aging_contracts.csv,Aging Contracts,transportation_plan_status,Transportation Plan Status,text
+aging_contracts.csv,Aging Contracts,source_file,Source File,text
+aging_contracts.csv,Aging Contracts,term_source_page,Term Source Page,integer
+aging_contracts.csv,Aging Contracts,source_summary_file,Source Summary File,text
+transportation_budgets.csv,Transport Budgets,provider_name_raw,Contractor,text
+transportation_budgets.csv,Transport Budgets,document_family,Contract Type,text
+transportation_budgets.csv,Transport Budgets,fiscal_year,Fiscal Year,integer
+transportation_budgets.csv,Transport Budgets,budget_usd,Budget USD,integer
+transportation_budgets.csv,Transport Budgets,period_start,Period Start,date
+transportation_budgets.csv,Transport Budgets,period_end,Period End,date
+transportation_budgets.csv,Transport Budgets,period_coverage,Period Coverage,text
+transportation_budgets.csv,Transport Budgets,contract_id,Contract ID,text
+transportation_budgets.csv,Transport Budgets,currency,Currency,text
+transportation_budgets.csv,Transport Budgets,measurement_basis,Measurement Basis,text
+transportation_budgets.csv,Transport Budgets,term_conflict_flag,Term Conflict Flag,text
+transportation_budgets.csv,Transport Budgets,source_file,Source File,text
+transportation_budgets.csv,Transport Budgets,pdf_page,Source PDF Page,integer
+aging_transportation_plans.csv,Aging Service Plans,contract_id,Contract ID,text
+aging_transportation_plans.csv,Aging Service Plans,fiscal_year,Fiscal Year,integer
+aging_transportation_plans.csv,Aging Service Plans,service_code,Service Code,text
+aging_transportation_plans.csv,Aging Service Plans,planned_units,Planned Units,integer
+aging_transportation_plans.csv,Aging Service Plans,value_status,Value Status,text
+aging_transportation_plans.csv,Aging Service Plans,unit_type,Unit Type,text
+aging_transportation_plans.csv,Aging Service Plans,comparable_unit_group,Comparable Unit Group,text
+aging_transportation_plans.csv,Aging Service Plans,measurement_basis,Measurement Basis,text
+aging_transportation_plans.csv,Aging Service Plans,period_coverage,Period Coverage,text
+aging_transportation_plans.csv,Aging Service Plans,source_file,Source File,text
+aging_transportation_plans.csv,Aging Service Plans,pdf_page,Source PDF Page,integer
+aging_service_areas.csv,Aging Service Areas,contract_id,Contract ID,text
+aging_service_areas.csv,Aging Service Areas,borough,Borough,text
+aging_service_areas.csv,Aging Service Areas,community_district,Community District,text
+aging_service_areas.csv,Aging Service Areas,borocd,BoroCD,text
+aging_service_areas.csv,Aging Service Areas,geography_basis,Geography Basis,text
+aging_service_areas.csv,Aging Service Areas,measure_allocation,Measure Allocation,text
+aging_service_areas.csv,Aging Service Areas,service_area_id,Service Area ID,text
+aging_service_areas.csv,Aging Service Areas,source_file,Source File,text
+aging_service_areas.csv,Aging Service Areas,pdf_page,Source PDF Page,integer
+annual_service_by_program.csv,Annual Service Volumes,program_label_raw,Program Label Raw,text
+annual_service_by_program.csv,Annual Service Volumes,program_type,Program Type,text
+annual_service_by_program.csv,Annual Service Volumes,fy2023_units,FY2023 Units,integer
+annual_service_by_program.csv,Annual Service Volumes,fy2024_units,FY2024 Units,integer
+annual_service_by_program.csv,Annual Service Volumes,fy2025_units,FY2025 Units,integer
+annual_service_by_program.csv,Annual Service Volumes,fy2026_units,FY2026 Units,integer
+annual_service_by_program.csv,Annual Service Volumes,program_id,Program ID,text
+annual_service_by_program.csv,Annual Service Volumes,fy2023_status,FY2023 Status,text
+annual_service_by_program.csv,Annual Service Volumes,fy2024_status,FY2024 Status,text
+annual_service_by_program.csv,Annual Service Volumes,fy2025_status,FY2025 Status,text
+annual_service_by_program.csv,Annual Service Volumes,fy2026_status,FY2026 Status,text
+annual_service_by_program.csv,Annual Service Volumes,fy2026_scope,FY2026 Scope,text
+annual_service_by_program.csv,Annual Service Volumes,unit_type,Unit Type,text
+annual_service_by_program.csv,Annual Service Volumes,provider_geography_link,Provider Geography Link,text
+annual_service_by_program.csv,Annual Service Volumes,source_file,Source File,text
+annual_service_by_program.csv,Annual Service Volumes,source_sheet,Source Sheet,text
+oac_transport_directory.csv,OAC Transport Directory,program_name,Program Name,text
+oac_transport_directory.csv,OAC Transport Directory,borough,Borough,text
+oac_transport_directory.csv,OAC Transport Directory,community_district_raw,Community District Raw,integer
+oac_transport_directory.csv,OAC Transport Directory,borocd,BoroCD,text
+oac_transport_directory.csv,OAC Transport Directory,street_address,Street Address,text
+oac_transport_directory.csv,OAC Transport Directory,city,City,text
+oac_transport_directory.csv,OAC Transport Directory,state,State,text
+oac_transport_directory.csv,OAC Transport Directory,zip_code,ZIP Code,text
+oac_transport_directory.csv,OAC Transport Directory,directory_average_one_way_rides_per_week,Directory Average One Way Rides per Week,integer
+oac_transport_directory.csv,OAC Transport Directory,fiscal_year,Fiscal Year,integer
+oac_transport_directory.csv,OAC Transport Directory,days_hours_raw,Days Hours Raw,text
+oac_transport_directory.csv,OAC Transport Directory,service_purpose_raw,Service Purpose Raw,text
+oac_transport_directory.csv,OAC Transport Directory,website,Website,text
+oac_transport_directory.csv,OAC Transport Directory,rides_status,Rides Status,text
+oac_transport_directory.csv,OAC Transport Directory,entry_id,Entry ID,text
+oac_transport_directory.csv,OAC Transport Directory,source_file,Source File,text
+oac_transport_directory.csv,OAC Transport Directory,pdf_page,Source PDF Page,integer
+oac_transport_directory.csv,OAC Transport Directory,source_row,Source Row,integer
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,zip_code,ZIP Code,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,borocd,BoroCD,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,borough,Borough,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,community_district,Community District,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,source_document_year,Source Document Year,integer
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,source_asterisk,Source Asterisk,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,postal_validation_status,Postal Validation Status,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,full_zip_containment_verified,Full ZIP Containment Verified,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,districts_per_zip_in_this_source,Districts Per ZIP In This Source,integer
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,relationship_basis,Relationship Basis,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,crosswalk_id,Crosswalk ID,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,source_document,Source Document,text
+zip_cd_crosswalk.csv,ZIP CD Crosswalk,source_pdf_page,Source Pdf Page,integer

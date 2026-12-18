@@ -1,0 +1,382 @@
+﻿contract_id,borough,borough_code,community_district,borocd,geography_basis,service_area_raw,measure_allocation,source_file,pdf_page
+AGING_C_da31bd213ac16faa,Bronx,2,1,201,explicit_contract_cd,Bronx CDs 1-8,contract_wide_values_not_allocated_to_district,106_MID-BRONX__788055.pdf,105
+AGING_C_da31bd213ac16faa,Bronx,2,2,202,explicit_contract_cd,Bronx CDs 1-8,contract_wide_values_not_allocated_to_district,106_MID-BRONX__788055.pdf,105
+AGING_C_da31bd213ac16faa,Bronx,2,3,203,explicit_contract_cd,Bronx CDs 1-8,contract_wide_values_not_allocated_to_district,106_MID-BRONX__788055.pdf,105
+AGING_C_da31bd213ac16faa,Bronx,2,4,204,explicit_contract_cd,Bronx CDs 1-8,contract_wide_values_not_allocated_to_district,106_MID-BRONX__788055.pdf,105
+AGING_C_da31bd213ac16faa,Bronx,2,5,205,explicit_contract_cd,Bronx CDs 1-8,contract_wide_values_not_allocated_to_district,106_MID-BRONX__788055.pdf,105
+AGING_C_da31bd213ac16faa,Bronx,2,6,206,explicit_contract_cd,Bronx CDs 1-8,contract_wide_values_not_allocated_to_district,106_MID-BRONX__788055.pdf,105
+AGING_C_da31bd213ac16faa,Bronx,2,7,207,explicit_contract_cd,Bronx CDs 1-8,contract_wide_values_not_allocated_to_district,106_MID-BRONX__788055.pdf,105
+AGING_C_da31bd213ac16faa,Bronx,2,8,208,explicit_contract_cd,Bronx CDs 1-8,contract_wide_values_not_allocated_to_district,106_MID-BRONX__788055.pdf,105
+AGING_C_fc32351b03324221,Bronx,2,1,201,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, 07, and 08 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf,2
+AGING_C_fc32351b03324221,Bronx,2,2,202,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, 07, and 08 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf,2
+AGING_C_fc32351b03324221,Bronx,2,3,203,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, 07, and 08 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf,2
+AGING_C_fc32351b03324221,Bronx,2,4,204,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, 07, and 08 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf,2
+AGING_C_fc32351b03324221,Bronx,2,5,205,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, 07, and 08 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf,2
+AGING_C_fc32351b03324221,Bronx,2,6,206,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, 07, and 08 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf,2
+AGING_C_fc32351b03324221,Bronx,2,7,207,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, 07, and 08 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf,2
+AGING_C_fc32351b03324221,Bronx,2,8,208,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, 07, and 08 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,106_MID_BRONX_SENIOR_CITIZENS_COUNCIL_1058256.pdf,2
+AGING_C_0a6dd94704c74474,Bronx,2,9,209,explicit_contract_cd,Bronx CDs 9-12,contract_wide_values_not_allocated_to_district,196_RAIN_1223925.pdf,105
+AGING_C_0a6dd94704c74474,Bronx,2,10,210,explicit_contract_cd,Bronx CDs 9-12,contract_wide_values_not_allocated_to_district,196_RAIN_1223925.pdf,105
+AGING_C_0a6dd94704c74474,Bronx,2,11,211,explicit_contract_cd,Bronx CDs 9-12,contract_wide_values_not_allocated_to_district,196_RAIN_1223925.pdf,105
+AGING_C_0a6dd94704c74474,Bronx,2,12,212,explicit_contract_cd,Bronx CDs 9-12,contract_wide_values_not_allocated_to_district,196_RAIN_1223925.pdf,105
+AGING_C_af14a4f29476d416,Bronx,2,9,209,explicit_contract_cd,"community districts 09, 10, 11, and 12 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf,2
+AGING_C_af14a4f29476d416,Bronx,2,10,210,explicit_contract_cd,"community districts 09, 10, 11, and 12 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf,2
+AGING_C_af14a4f29476d416,Bronx,2,11,211,explicit_contract_cd,"community districts 09, 10, 11, and 12 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf,2
+AGING_C_af14a4f29476d416,Bronx,2,12,212,explicit_contract_cd,"community districts 09, 10, 11, and 12 in the Borough of the Bronx",contract_wide_values_not_allocated_to_district,196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,1,301,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,2,302,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,3,303,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,4,304,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,5,305,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,6,306,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,7,307,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,8,308,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,9,309,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,10,310,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,11,311,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,12,312,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,13,313,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,14,314,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,15,315,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,16,316,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,17,317,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_a06f8c580c188161,Brooklyn,3,18,318,boroughwide_clause_expanded_to_cd_membership,in the Borough of Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_1801896.pdf,2
+AGING_C_908b2cdd593a540d,Brooklyn,3,1,301,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,2,302,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,3,303,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,4,304,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,5,305,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,6,306,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,7,307,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,8,308,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,9,309,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,10,310,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,11,311,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,12,312,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,13,313,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,14,314,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,15,315,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,16,316,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,17,317,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_908b2cdd593a540d,Brooklyn,3,18,318,boroughwide_clause_expanded_to_cd_membership,All Brooklyn,contract_wide_values_not_allocated_to_district,246_JCC_OF_GREATER_CONEY_ISLAND_2960343.pdf,105
+AGING_C_5c625fd576ed089a,Manhattan,1,9,109,explicit_contract_cd,"community districts 09, 10, 11, and 12 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,309_ARC_XVI_FORT_WASHINGTON_1155054.pdf,2
+AGING_C_5c625fd576ed089a,Manhattan,1,10,110,explicit_contract_cd,"community districts 09, 10, 11, and 12 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,309_ARC_XVI_FORT_WASHINGTON_1155054.pdf,2
+AGING_C_5c625fd576ed089a,Manhattan,1,11,111,explicit_contract_cd,"community districts 09, 10, 11, and 12 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,309_ARC_XVI_FORT_WASHINGTON_1155054.pdf,2
+AGING_C_5c625fd576ed089a,Manhattan,1,12,112,explicit_contract_cd,"community districts 09, 10, 11, and 12 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,309_ARC_XVI_FORT_WASHINGTON_1155054.pdf,2
+AGING_C_e24794f1bf44412c,Manhattan,1,9,109,explicit_contract_cd,Manhattan CDs 9-12,contract_wide_values_not_allocated_to_district,309_ARC_XVI_FT_WASHINGTON_1351167.pdf,105
+AGING_C_e24794f1bf44412c,Manhattan,1,10,110,explicit_contract_cd,Manhattan CDs 9-12,contract_wide_values_not_allocated_to_district,309_ARC_XVI_FT_WASHINGTON_1351167.pdf,105
+AGING_C_e24794f1bf44412c,Manhattan,1,11,111,explicit_contract_cd,Manhattan CDs 9-12,contract_wide_values_not_allocated_to_district,309_ARC_XVI_FT_WASHINGTON_1351167.pdf,105
+AGING_C_e24794f1bf44412c,Manhattan,1,12,112,explicit_contract_cd,Manhattan CDs 9-12,contract_wide_values_not_allocated_to_district,309_ARC_XVI_FT_WASHINGTON_1351167.pdf,105
+AGING_C_466eb2ea77b6ea54,Manhattan,1,1,101,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 07, and 08 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,367_NEW_YORK_FOUNDATION_1539298.pdf,2
+AGING_C_466eb2ea77b6ea54,Manhattan,1,2,102,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 07, and 08 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,367_NEW_YORK_FOUNDATION_1539298.pdf,2
+AGING_C_466eb2ea77b6ea54,Manhattan,1,3,103,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 07, and 08 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,367_NEW_YORK_FOUNDATION_1539298.pdf,2
+AGING_C_466eb2ea77b6ea54,Manhattan,1,4,104,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 07, and 08 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,367_NEW_YORK_FOUNDATION_1539298.pdf,2
+AGING_C_466eb2ea77b6ea54,Manhattan,1,5,105,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 07, and 08 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,367_NEW_YORK_FOUNDATION_1539298.pdf,2
+AGING_C_466eb2ea77b6ea54,Manhattan,1,7,107,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 07, and 08 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,367_NEW_YORK_FOUNDATION_1539298.pdf,2
+AGING_C_466eb2ea77b6ea54,Manhattan,1,8,108,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 07, and 08 in the Borough of Manhattan",contract_wide_values_not_allocated_to_district,367_NEW_YORK_FOUNDATION_1539298.pdf,2
+AGING_C_a8c3912854dda5e3,Manhattan,1,1,101,explicit_contract_cd,Manhattan CDs 1-8,contract_wide_values_not_allocated_to_district,367_NY_FOUNDATION_1891218.pdf,105
+AGING_C_a8c3912854dda5e3,Manhattan,1,2,102,explicit_contract_cd,Manhattan CDs 1-8,contract_wide_values_not_allocated_to_district,367_NY_FOUNDATION_1891218.pdf,105
+AGING_C_a8c3912854dda5e3,Manhattan,1,3,103,explicit_contract_cd,Manhattan CDs 1-8,contract_wide_values_not_allocated_to_district,367_NY_FOUNDATION_1891218.pdf,105
+AGING_C_a8c3912854dda5e3,Manhattan,1,4,104,explicit_contract_cd,Manhattan CDs 1-8,contract_wide_values_not_allocated_to_district,367_NY_FOUNDATION_1891218.pdf,105
+AGING_C_a8c3912854dda5e3,Manhattan,1,5,105,explicit_contract_cd,Manhattan CDs 1-8,contract_wide_values_not_allocated_to_district,367_NY_FOUNDATION_1891218.pdf,105
+AGING_C_a8c3912854dda5e3,Manhattan,1,6,106,explicit_contract_cd,Manhattan CDs 1-8,contract_wide_values_not_allocated_to_district,367_NY_FOUNDATION_1891218.pdf,105
+AGING_C_a8c3912854dda5e3,Manhattan,1,7,107,explicit_contract_cd,Manhattan CDs 1-8,contract_wide_values_not_allocated_to_district,367_NY_FOUNDATION_1891218.pdf,105
+AGING_C_a8c3912854dda5e3,Manhattan,1,8,108,explicit_contract_cd,Manhattan CDs 1-8,contract_wide_values_not_allocated_to_district,367_NY_FOUNDATION_1891218.pdf,105
+AGING_C_3c336f72ab63b0da,Queens,4,1,401,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, and 07 in the Boroughs of Queens",contract_wide_values_not_allocated_to_district,446_HANAC_1154890.pdf,2
+AGING_C_3c336f72ab63b0da,Queens,4,2,402,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, and 07 in the Boroughs of Queens",contract_wide_values_not_allocated_to_district,446_HANAC_1154890.pdf,2
+AGING_C_3c336f72ab63b0da,Queens,4,3,403,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, and 07 in the Boroughs of Queens",contract_wide_values_not_allocated_to_district,446_HANAC_1154890.pdf,2
+AGING_C_3c336f72ab63b0da,Queens,4,4,404,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, and 07 in the Boroughs of Queens",contract_wide_values_not_allocated_to_district,446_HANAC_1154890.pdf,2
+AGING_C_3c336f72ab63b0da,Queens,4,5,405,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, and 07 in the Boroughs of Queens",contract_wide_values_not_allocated_to_district,446_HANAC_1154890.pdf,2
+AGING_C_3c336f72ab63b0da,Queens,4,6,406,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, and 07 in the Boroughs of Queens",contract_wide_values_not_allocated_to_district,446_HANAC_1154890.pdf,2
+AGING_C_3c336f72ab63b0da,Queens,4,7,407,explicit_contract_cd,"community districts 01, 02, 03, 04, 05, 06, and 07 in the Boroughs of Queens",contract_wide_values_not_allocated_to_district,446_HANAC_1154890.pdf,2
+AGING_C_2ef402655ec16c03,Queens,4,1,401,explicit_contract_cd,Queens CDs 1-7,contract_wide_values_not_allocated_to_district,446_HANAC_1954323.pdf,105
+AGING_C_2ef402655ec16c03,Queens,4,2,402,explicit_contract_cd,Queens CDs 1-7,contract_wide_values_not_allocated_to_district,446_HANAC_1954323.pdf,105
+AGING_C_2ef402655ec16c03,Queens,4,3,403,explicit_contract_cd,Queens CDs 1-7,contract_wide_values_not_allocated_to_district,446_HANAC_1954323.pdf,105
+AGING_C_2ef402655ec16c03,Queens,4,4,404,explicit_contract_cd,Queens CDs 1-7,contract_wide_values_not_allocated_to_district,446_HANAC_1954323.pdf,105
+AGING_C_2ef402655ec16c03,Queens,4,5,405,explicit_contract_cd,Queens CDs 1-7,contract_wide_values_not_allocated_to_district,446_HANAC_1954323.pdf,105
+AGING_C_2ef402655ec16c03,Queens,4,6,406,explicit_contract_cd,Queens CDs 1-7,contract_wide_values_not_allocated_to_district,446_HANAC_1954323.pdf,105
+AGING_C_2ef402655ec16c03,Queens,4,7,407,explicit_contract_cd,Queens CDs 1-7,contract_wide_values_not_allocated_to_district,446_HANAC_1954323.pdf,105
+AGING_C_6ab1ad94d7bc46bc,Queens,4,8,408,explicit_contract_cd,"community districts 08, 09, 10, 11, 12, 13, and 14 in the Borough(s) of Queens",contract_wide_values_not_allocated_to_district,44Z_ALLEN_AME_CHURCH_1154196.pdf,2
+AGING_C_6ab1ad94d7bc46bc,Queens,4,9,409,explicit_contract_cd,"community districts 08, 09, 10, 11, 12, 13, and 14 in the Borough(s) of Queens",contract_wide_values_not_allocated_to_district,44Z_ALLEN_AME_CHURCH_1154196.pdf,2
+AGING_C_6ab1ad94d7bc46bc,Queens,4,10,410,explicit_contract_cd,"community districts 08, 09, 10, 11, 12, 13, and 14 in the Borough(s) of Queens",contract_wide_values_not_allocated_to_district,44Z_ALLEN_AME_CHURCH_1154196.pdf,2
+AGING_C_6ab1ad94d7bc46bc,Queens,4,11,411,explicit_contract_cd,"community districts 08, 09, 10, 11, 12, 13, and 14 in the Borough(s) of Queens",contract_wide_values_not_allocated_to_district,44Z_ALLEN_AME_CHURCH_1154196.pdf,2
+AGING_C_6ab1ad94d7bc46bc,Queens,4,12,412,explicit_contract_cd,"community districts 08, 09, 10, 11, 12, 13, and 14 in the Borough(s) of Queens",contract_wide_values_not_allocated_to_district,44Z_ALLEN_AME_CHURCH_1154196.pdf,2
+AGING_C_6ab1ad94d7bc46bc,Queens,4,13,413,explicit_contract_cd,"community districts 08, 09, 10, 11, 12, 13, and 14 in the Borough(s) of Queens",contract_wide_values_not_allocated_to_district,44Z_ALLEN_AME_CHURCH_1154196.pdf,2
+AGING_C_6ab1ad94d7bc46bc,Queens,4,14,414,explicit_contract_cd,"community districts 08, 09, 10, 11, 12, 13, and 14 in the Borough(s) of Queens",contract_wide_values_not_allocated_to_district,44Z_ALLEN_AME_CHURCH_1154196.pdf,2
+AGING_C_ddffaf601d7e8d99,Queens,4,8,408,explicit_contract_cd,Queens CDs 8-14,contract_wide_values_not_allocated_to_district,499_CATHAY_EXPRESS_1146732.pdf,105
+AGING_C_ddffaf601d7e8d99,Queens,4,9,409,explicit_contract_cd,Queens CDs 8-14,contract_wide_values_not_allocated_to_district,499_CATHAY_EXPRESS_1146732.pdf,105
+AGING_C_ddffaf601d7e8d99,Queens,4,10,410,explicit_contract_cd,Queens CDs 8-14,contract_wide_values_not_allocated_to_district,499_CATHAY_EXPRESS_1146732.pdf,105
+AGING_C_ddffaf601d7e8d99,Queens,4,11,411,explicit_contract_cd,Queens CDs 8-14,contract_wide_values_not_allocated_to_district,499_CATHAY_EXPRESS_1146732.pdf,105
+AGING_C_ddffaf601d7e8d99,Queens,4,12,412,explicit_contract_cd,Queens CDs 8-14,contract_wide_values_not_allocated_to_district,499_CATHAY_EXPRESS_1146732.pdf,105
+AGING_C_ddffaf601d7e8d99,Queens,4,13,413,explicit_contract_cd,Queens CDs 8-14,contract_wide_values_not_allocated_to_district,499_CATHAY_EXPRESS_1146732.pdf,105
+AGING_C_ddffaf601d7e8d99,Queens,4,14,414,explicit_contract_cd,Queens CDs 8-14,contract_wide_values_not_allocated_to_district,499_CATHAY_EXPRESS_1146732.pdf,105
+AGING_C_96d94cc3f741c98d,Staten Island,5,1,501,explicit_contract_cd,Staten Island CDs 1-3,contract_wide_values_not_allocated_to_district,538_CASC_1353273.pdf,99
+AGING_C_96d94cc3f741c98d,Staten Island,5,2,502,explicit_contract_cd,Staten Island CDs 1-3,contract_wide_values_not_allocated_to_district,538_CASC_1353273.pdf,99
+AGING_C_96d94cc3f741c98d,Staten Island,5,3,503,explicit_contract_cd,Staten Island CDs 1-3,contract_wide_values_not_allocated_to_district,538_CASC_1353273.pdf,99
+AGING_C_86e6b74263bf521c,Staten Island,5,1,501,explicit_contract_cd,"community districts 01, 02, and 03 in the Borough of Staten Island",contract_wide_values_not_allocated_to_district,538_COMMUNITY_AGENCY_FOR_SENIOR_CITIZENS_1747074.pdf,2
+AGING_C_86e6b74263bf521c,Staten Island,5,2,502,explicit_contract_cd,"community districts 01, 02, and 03 in the Borough of Staten Island",contract_wide_values_not_allocated_to_district,538_COMMUNITY_AGENCY_FOR_SENIOR_CITIZENS_1747074.pdf,2
+AGING_C_86e6b74263bf521c,Staten Island,5,3,503,explicit_contract_cd,"community districts 01, 02, and 03 in the Borough of Staten Island",contract_wide_values_not_allocated_to_district,538_COMMUNITY_AGENCY_FOR_SENIOR_CITIZENS_1747074.pdf,2
+AGING_C_311e984761398f44,Citywide,,,,citywide_clause_kept_unallocated,Citywide,contract_wide_values_not_allocated_to_district,614_FEJOST_1566393.pdf,99
+AGING_C_aa97f3cc7090e32b,Manhattan,1,12,112,explicit_appendix_cd,"Brooklyn CD12, Brooklyn CD14, Manhattan CD12",contract_wide_values_not_allocated_to_district,C01_AGUDATH_ISRAEL_OF_AMERICA_7493700.pdf,98
+AGING_C_aa97f3cc7090e32b,Brooklyn,3,12,312,explicit_appendix_cd,"Brooklyn CD12, Brooklyn CD14, Manhattan CD12",contract_wide_values_not_allocated_to_district,C01_AGUDATH_ISRAEL_OF_AMERICA_7493700.pdf,98
+AGING_C_aa97f3cc7090e32b,Brooklyn,3,14,314,explicit_appendix_cd,"Brooklyn CD12, Brooklyn CD14, Manhattan CD12",contract_wide_values_not_allocated_to_district,C01_AGUDATH_ISRAEL_OF_AMERICA_7493700.pdf,98
+AGING_C_548972accb1a39cf,Queens,4,12,412,explicit_appendix_cd,Queens CD12,contract_wide_values_not_allocated_to_district,C02_ALLEN_AME_CHURCH_7463388.pdf,97
+AGING_C_d3118a0e9d73f599,Queens,4,13,413,explicit_appendix_cd,Queens CD13,contract_wide_values_not_allocated_to_district,C03_ALPHA_PHI_ALPHA_2262903.pdf,98
+AGING_C_5aa4eee9d90f5259,Brooklyn,3,12,312,explicit_appendix_cd,Brooklyn CD12,contract_wide_values_not_allocated_to_district,C04_AMICO_2606916.pdf,98
+AGING_C_859e38d475465015,Manhattan,1,10,110,explicit_appendix_cd,"Manhattan CD10, Manhattan CD12",contract_wide_values_not_allocated_to_district,C05_ARC_XVI_FORT_WASHINGTON_7764669.pdf,97
+AGING_C_859e38d475465015,Manhattan,1,12,112,explicit_appendix_cd,"Manhattan CD10, Manhattan CD12",contract_wide_values_not_allocated_to_district,C05_ARC_XVI_FORT_WASHINGTON_7764669.pdf,97
+AGING_C_ccda59ff5b88e3fa,Manhattan,1,7,107,explicit_appendix_cd,Manhattan CD7,contract_wide_values_not_allocated_to_district,C06_ASSOCIATION_OF_BLACK_SOCIAL_WORKERS_2166561.pdf,97
+AGING_C_1a15e03f1e454e61,Bronx,2,7,207,explicit_appendix_cd,Bronx CD7,contract_wide_values_not_allocated_to_district,C07_BEDFORD_PARK_MULTI-SERVICE_CENTER_1879377.pdf,97
+AGING_C_9dbefd26af8d6bcc,Brooklyn,3,1,301,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD5, Brooklyn CD18",contract_wide_values_not_allocated_to_district,C08_BERGEN_BASIN_13514697.pdf,98
+AGING_C_9dbefd26af8d6bcc,Brooklyn,3,5,305,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD5, Brooklyn CD18",contract_wide_values_not_allocated_to_district,C08_BERGEN_BASIN_13514697.pdf,98
+AGING_C_9dbefd26af8d6bcc,Brooklyn,3,18,318,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD5, Brooklyn CD18",contract_wide_values_not_allocated_to_district,C08_BERGEN_BASIN_13514697.pdf,98
+AGING_C_11cd739b265ed75b,Manhattan,1,3,103,explicit_appendix_cd,Manhattan CD3,contract_wide_values_not_allocated_to_district,C09_BOWERY_RESIDENTS_COMMITTEE_2188760.pdf,97
+AGING_C_15d3ad36c2c560c4,Bronx,2,11,211,explicit_appendix_cd,Bronx CD11,contract_wide_values_not_allocated_to_district,C10_BRONX_HOUSE_1905000.pdf,98
+AGING_C_ae45adf5287b3297,Bronx,2,1,201,explicit_appendix_cd,"Bronx CD1, Bronx CD4, Bronx CD5, Bronx CD9",contract_wide_values_not_allocated_to_district,C11_BRONXWORKS_12397056.pdf,97
+AGING_C_ae45adf5287b3297,Bronx,2,4,204,explicit_appendix_cd,"Bronx CD1, Bronx CD4, Bronx CD5, Bronx CD9",contract_wide_values_not_allocated_to_district,C11_BRONXWORKS_12397056.pdf,97
+AGING_C_ae45adf5287b3297,Bronx,2,5,205,explicit_appendix_cd,"Bronx CD1, Bronx CD4, Bronx CD5, Bronx CD9",contract_wide_values_not_allocated_to_district,C11_BRONXWORKS_12397056.pdf,97
+AGING_C_ae45adf5287b3297,Bronx,2,9,209,explicit_appendix_cd,"Bronx CD1, Bronx CD4, Bronx CD5, Bronx CD9",contract_wide_values_not_allocated_to_district,C11_BRONXWORKS_12397056.pdf,97
+AGING_C_7f88935a0f5dbd43,Brooklyn,3,7,307,explicit_appendix_cd,"Brooklyn CD7, Brooklyn CD10, Brooklyn CD11",contract_wide_values_not_allocated_to_district,C12_BROOKLYN_CHINESE-AMERICAN_ASSOCIATION_5331000.pdf,97
+AGING_C_7f88935a0f5dbd43,Brooklyn,3,10,310,explicit_appendix_cd,"Brooklyn CD7, Brooklyn CD10, Brooklyn CD11",contract_wide_values_not_allocated_to_district,C12_BROOKLYN_CHINESE-AMERICAN_ASSOCIATION_5331000.pdf,97
+AGING_C_7f88935a0f5dbd43,Brooklyn,3,11,311,explicit_appendix_cd,"Brooklyn CD7, Brooklyn CD10, Brooklyn CD11",contract_wide_values_not_allocated_to_district,C12_BROOKLYN_CHINESE-AMERICAN_ASSOCIATION_5331000.pdf,97
+AGING_C_e3b2ef03418042c4,Brooklyn,3,15,315,explicit_appendix_cd,Brooklyn CD15,contract_wide_values_not_allocated_to_district,C13_BROOKLYN_SECTION_NATIONAL_COUNCIL_3193389.pdf,97
+AGING_C_2b65a57950dbe7a4,Manhattan,1,8,108,explicit_appendix_cd,"Manhattan CD8, Manhattan CD11",contract_wide_values_not_allocated_to_district,C16_CARTER_BURDEN_NETWORK_10531416.pdf,97
+AGING_C_2b65a57950dbe7a4,Manhattan,1,11,111,explicit_appendix_cd,"Manhattan CD8, Manhattan CD11",contract_wide_values_not_allocated_to_district,C16_CARTER_BURDEN_NETWORK_10531416.pdf,97
+AGING_C_398d3c5cdd3c4ba6,Brooklyn,3,1,301,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Brooklyn,3,2,302,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Brooklyn,3,3,303,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Brooklyn,3,8,308,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Brooklyn,3,11,311,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Brooklyn,3,12,312,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Brooklyn,3,15,315,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Brooklyn,3,16,316,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Brooklyn,3,18,318,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Queens,4,1,401,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Queens,4,3,403,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Queens,4,9,409,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Queens,4,10,410,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Queens,4,11,411,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Queens,4,12,412,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_398d3c5cdd3c4ba6,Queens,4,14,414,explicit_appendix_cd,"Brooklyn CD1, Brooklyn CD2, Brooklyn CD3, Brooklyn CD8, Brooklyn CD11,
+Brooklyn CD12 , Brooklyn CD15 , Brooklyn CD16 , Brooklyn CD18, Queens CD1, Queens CD3,
+Queens CD9, Queens CD10, Queens CD11, Queens CD12, Queens CD14",contract_wide_values_not_allocated_to_district,C17_CCNS_42718810.pdf,98
+AGING_C_4c2896b324e147df,Staten Island,5,1,501,explicit_appendix_cd,Staten Island CD1,contract_wide_values_not_allocated_to_district,C18_CATHOLIC_CHARITIES_OF_STATEN_ISLAND_3648000.pdf,97
+AGING_C_bde7960bb2c2d018,Manhattan,1,10,110,explicit_appendix_cd,"Manhattan CD10, Manhattan CD11",contract_wide_values_not_allocated_to_district,C19_CENTRAL_HARLEM_SCC_6369851.pdf,98
+AGING_C_bde7960bb2c2d018,Manhattan,1,11,111,explicit_appendix_cd,"Manhattan CD10, Manhattan CD11",contract_wide_values_not_allocated_to_district,C19_CENTRAL_HARLEM_SCC_6369851.pdf,98
+AGING_C_a5fa18425eb8ecd8,Bronx,2,7,207,explicit_appendix_cd,"Bronx CD7, Bronx CD8",contract_wide_values_not_allocated_to_district,C20_CHILD_DEVELOPMENT_CENTER_4375425 (1).pdf,97
+AGING_C_a5fa18425eb8ecd8,Bronx,2,8,208,explicit_appendix_cd,"Bronx CD7, Bronx CD8",contract_wide_values_not_allocated_to_district,C20_CHILD_DEVELOPMENT_CENTER_4375425 (1).pdf,97
+AGING_C_7d9853081048ab11,Manhattan,1,2,102,explicit_appendix_cd,"Brooklyn CD7, Manhattan CD2, Manhattan CD3, Queens CD7",contract_wide_values_not_allocated_to_district,C21_CHINESE-AMERICAN_PLANNING_COUNCIL_17483905.pdf,98
+AGING_C_7d9853081048ab11,Manhattan,1,3,103,explicit_appendix_cd,"Brooklyn CD7, Manhattan CD2, Manhattan CD3, Queens CD7",contract_wide_values_not_allocated_to_district,C21_CHINESE-AMERICAN_PLANNING_COUNCIL_17483905.pdf,98
+AGING_C_7d9853081048ab11,Brooklyn,3,7,307,explicit_appendix_cd,"Brooklyn CD7, Manhattan CD2, Manhattan CD3, Queens CD7",contract_wide_values_not_allocated_to_district,C21_CHINESE-AMERICAN_PLANNING_COUNCIL_17483905.pdf,98
+AGING_C_7d9853081048ab11,Queens,4,7,407,explicit_appendix_cd,"Brooklyn CD7, Manhattan CD2, Manhattan CD3, Queens CD7",contract_wide_values_not_allocated_to_district,C21_CHINESE-AMERICAN_PLANNING_COUNCIL_17483905.pdf,98
+AGING_C_c539465da8f49f52,Staten Island,5,1,501,explicit_appendix_cd,Staten Island CD1,contract_wide_values_not_allocated_to_district,C22_CASC_5480002.pdf,97
+AGING_C_0f703a9432baef02,Brooklyn,3,1,301,explicit_appendix_cd,Brooklyn CD1,contract_wide_values_not_allocated_to_district,C23_CONGREGATION_YETEV_LEV_DSATMAR_2114550.pdf,97
+AGING_C_dfcbd6cd4ce6389a,Manhattan,1,9,109,explicit_appendix_cd,Manhattan CD9,contract_wide_values_not_allocated_to_district,C24_CONVENT_AVENUE_BAPTIST_CHURCH_2188098.pdf,97
+AGING_C_cb581701f069ba82,Queens,4,3,403,explicit_appendix_cd,Queens CD3,contract_wide_values_not_allocated_to_district,C25_CORONA_CONGREGATIONAL_CHURCH_2208750.pdf,97
+AGING_C_5cea9af71890ad4a,Manhattan,1,12,112,explicit_appendix_cd,Manhattan CD12,contract_wide_values_not_allocated_to_district,C26_COTHOA_LUNCHEON_CLUB_5834547.pdf,97
+AGING_C_ea757883a02a765c,Brooklyn,3,14,314,explicit_appendix_cd,Brooklyn CD14,contract_wide_values_not_allocated_to_district,C27_COUNCIL_OF_PEOPLES_ORG_2874375.pdf,98
+AGING_C_4351c2f1785071d8,Brooklyn,3,5,305,explicit_appendix_cd,Brooklyn CD5,contract_wide_values_not_allocated_to_district,C28_CYPRESS_HILLS-FULTON_STREET_2565840.pdf,98
+AGING_C_b05b2fc38b309bc0,Brooklyn,3,14,314,explicit_appendix_cd,Brooklyn CD14,contract_wide_values_not_allocated_to_district,C29_DORCHESTER_SENIOR_CITIZENS_1905000.pdf,97
+AGING_C_5e89102d1237a186,Manhattan,1,11,111,explicit_appendix_cd,Manhattan CD11,contract_wide_values_not_allocated_to_district,C30_EAST_HARLEM_COUNCIL_2051334.pdf,97
+AGING_C_4e0fb68473bf21df,Bronx,2,1,201,explicit_appendix_cd,Bronx CD1,contract_wide_values_not_allocated_to_district,C31_EAST_SIDE_HOUSE_4936805.pdf,97
+AGING_C_4f2baae523326948,Brooklyn,3,11,311,explicit_appendix_cd,Brooklyn CD11,contract_wide_values_not_allocated_to_district,C32_EDITH_AND_CARL_MARKS_2211705.pdf,97
+AGING_C_d86afa80c9a642b3,Manhattan,1,4,104,explicit_appendix_cd,"Manhattan CD4, Manhattan CD5, Manhattan CD7",contract_wide_values_not_allocated_to_district,C33_FIND_AID_FOR_THE_AGED_12267757.pdf,97
+AGING_C_d86afa80c9a642b3,Manhattan,1,5,105,explicit_appendix_cd,"Manhattan CD4, Manhattan CD5, Manhattan CD7",contract_wide_values_not_allocated_to_district,C33_FIND_AID_FOR_THE_AGED_12267757.pdf,97
+AGING_C_d86afa80c9a642b3,Manhattan,1,7,107,explicit_appendix_cd,"Manhattan CD4, Manhattan CD5, Manhattan CD7",contract_wide_values_not_allocated_to_district,C33_FIND_AID_FOR_THE_AGED_12267757.pdf,97
+AGING_C_84e970f7e9632af8,Manhattan,1,10,110,explicit_appendix_cd,Manhattan CD10,contract_wide_values_not_allocated_to_district,C34_FOOD_BANK_FOR_NYC_1763034.pdf,97
+AGING_C_c46097075b8e7729,Brooklyn,3,2,302,explicit_appendix_cd,"BK CD2, BK CD3, BK CD5, BK CD8, BK CD9, BK CD17, BK CD14",contract_wide_values_not_allocated_to_district,C35_FORT_GREENE_COUNCIL_26231859.pdf,97
+AGING_C_c46097075b8e7729,Brooklyn,3,3,303,explicit_appendix_cd,"BK CD2, BK CD3, BK CD5, BK CD8, BK CD9, BK CD17, BK CD14",contract_wide_values_not_allocated_to_district,C35_FORT_GREENE_COUNCIL_26231859.pdf,97
+AGING_C_c46097075b8e7729,Brooklyn,3,5,305,explicit_appendix_cd,"BK CD2, BK CD3, BK CD5, BK CD8, BK CD9, BK CD17, BK CD14",contract_wide_values_not_allocated_to_district,C35_FORT_GREENE_COUNCIL_26231859.pdf,97
+AGING_C_c46097075b8e7729,Brooklyn,3,8,308,explicit_appendix_cd,"BK CD2, BK CD3, BK CD5, BK CD8, BK CD9, BK CD17, BK CD14",contract_wide_values_not_allocated_to_district,C35_FORT_GREENE_COUNCIL_26231859.pdf,97
+AGING_C_c46097075b8e7729,Brooklyn,3,9,309,explicit_appendix_cd,"BK CD2, BK CD3, BK CD5, BK CD8, BK CD9, BK CD17, BK CD14",contract_wide_values_not_allocated_to_district,C35_FORT_GREENE_COUNCIL_26231859.pdf,97
+AGING_C_c46097075b8e7729,Brooklyn,3,14,314,explicit_appendix_cd,"BK CD2, BK CD3, BK CD5, BK CD8, BK CD9, BK CD17, BK CD14",contract_wide_values_not_allocated_to_district,C35_FORT_GREENE_COUNCIL_26231859.pdf,97
+AGING_C_c46097075b8e7729,Brooklyn,3,17,317,explicit_appendix_cd,"BK CD2, BK CD3, BK CD5, BK CD8, BK CD9, BK CD17, BK CD14",contract_wide_values_not_allocated_to_district,C35_FORT_GREENE_COUNCIL_26231859.pdf,97
+AGING_C_4e3febb2456bf3b4,Manhattan,1,7,107,explicit_appendix_cd,Manhattan CD7,contract_wide_values_not_allocated_to_district,C36_GODDARD-RIVERSIDE_4205913.pdf,97
+AGING_C_c4db6dd08747936e,Manhattan,1,3,103,explicit_appendix_cd,Manhattan CD3,contract_wide_values_not_allocated_to_district,C37_GRAND_STREET_SETTLEMENT_3350550.pdf,97
+AGING_C_857a9d031ae7bf90,Manhattan,1,1,101,explicit_appendix_cd,Manhattan CD1,contract_wide_values_not_allocated_to_district,C38_HAMILTON_MADISON_HOUSE_6141232.pdf,97
+AGING_C_f461fd8a096e5d09,Queens,4,1,401,explicit_appendix_cd,"Queens CD1, Queens CD7",contract_wide_values_not_allocated_to_district,C39_HANAC_8440124.pdf,98
+AGING_C_f461fd8a096e5d09,Queens,4,7,407,explicit_appendix_cd,"Queens CD1, Queens CD7",contract_wide_values_not_allocated_to_district,C39_HANAC_8440124.pdf,98
+AGING_C_ed6c3cdcf54e9e83,Brooklyn,3,6,306,explicit_appendix_cd,Brooklyn CD6,contract_wide_values_not_allocated_to_district,C40_HEIGHTS_AND_HILLS_1839118.pdf,98
+AGING_C_389ba4f44ee52059,Manhattan,1,3,103,explicit_appendix_cd,Manhattan CD3,contract_wide_values_not_allocated_to_district,C41_HENRY_STREET_SETTLEMENT_2696794.pdf,98
+AGING_C_ceb7d1ed4790f1d7,Brooklyn,3,11,311,explicit_appendix_cd,Brooklyn CD11,contract_wide_values_not_allocated_to_district,C42_HOMECREST_COMMUNITY_2057517.pdf,97
+AGING_C_9ba57d08a9f4f06e,Bronx,2,4,204,explicit_appendix_cd,Bronx CD4,contract_wide_values_not_allocated_to_district,C43_HOPE_OF_ISRAEL_1891908.pdf,97
+AGING_C_3e2f1cb99df4b898,Queens,4,8,408,explicit_appendix_cd,Queens CD8,contract_wide_values_not_allocated_to_district,C44_INDIA_HOME_1824000.pdf,97
+AGING_C_f1051168549b67cb,Queens,4,4,404,explicit_appendix_cd,Queens CD4,contract_wide_values_not_allocated_to_district,C45_ITALIAN_SENIOR_CITIZENS_CENTER_2667696.pdf,97
+AGING_C_8a2f20aaa5ed39f2,Queens,4,1,401,explicit_appendix_cd,Queens CD1,contract_wide_values_not_allocated_to_district,C46_JACOB_A_RIIS_1449129.pdf,97
+AGING_C_eeb0b41beab958a8,Brooklyn,3,12,312,explicit_appendix_cd,"Brooklyn CD12, Brooklyn CD13, Brooklyn CD14, Brooklyn CD15",contract_wide_values_not_allocated_to_district,C47_JCC_OF_GREATER_CONEY_ISLAND_24062528.pdf,97
+AGING_C_eeb0b41beab958a8,Brooklyn,3,13,313,explicit_appendix_cd,"Brooklyn CD12, Brooklyn CD13, Brooklyn CD14, Brooklyn CD15",contract_wide_values_not_allocated_to_district,C47_JCC_OF_GREATER_CONEY_ISLAND_24062528.pdf,97
+AGING_C_eeb0b41beab958a8,Brooklyn,3,14,314,explicit_appendix_cd,"Brooklyn CD12, Brooklyn CD13, Brooklyn CD14, Brooklyn CD15",contract_wide_values_not_allocated_to_district,C47_JCC_OF_GREATER_CONEY_ISLAND_24062528.pdf,97
+AGING_C_eeb0b41beab958a8,Brooklyn,3,15,315,explicit_appendix_cd,"Brooklyn CD12, Brooklyn CD13, Brooklyn CD14, Brooklyn CD15",contract_wide_values_not_allocated_to_district,C47_JCC_OF_GREATER_CONEY_ISLAND_24062528.pdf,97
+AGING_C_b2aa1939898744a0,Bronx,2,9,209,explicit_appendix_cd,Bronx CD9,contract_wide_values_not_allocated_to_district,C48_KIPS_BAY_BOYS_AND_GIRLS_CLUB_1817604.pdf,97
+AGING_C_22da5c6f7690463a,Queens,4,3,403,explicit_appendix_cd,"Queens CD3, Queens CD7",contract_wide_values_not_allocated_to_district,C49_KOREAN_COMMUNITY_SERVICES_7785000.pdf,98
+AGING_C_22da5c6f7690463a,Queens,4,7,407,explicit_appendix_cd,"Queens CD3, Queens CD7",contract_wide_values_not_allocated_to_district,C49_KOREAN_COMMUNITY_SERVICES_7785000.pdf,98
+AGING_C_c88d963b216b53ea,Bronx,2,4,204,explicit_appendix_cd,Bronx CD4,contract_wide_values_not_allocated_to_district,C50_MID_BRONX_2635300.pdf,97
+AGING_C_6c7e770cb05d1f96,Manhattan,1,2,102,explicit_appendix_cd,"Manhattan CD2, Manhattan CD3, Manhattan CD12",contract_wide_values_not_allocated_to_district,C51_NY_FOUNDATION_6647295.pdf,98
+AGING_C_6c7e770cb05d1f96,Manhattan,1,3,103,explicit_appendix_cd,"Manhattan CD2, Manhattan CD3, Manhattan CD12",contract_wide_values_not_allocated_to_district,C51_NY_FOUNDATION_6647295.pdf,98
+AGING_C_6c7e770cb05d1f96,Manhattan,1,12,112,explicit_appendix_cd,"Manhattan CD2, Manhattan CD3, Manhattan CD12",contract_wide_values_not_allocated_to_district,C51_NY_FOUNDATION_6647295.pdf,98
+AGING_C_dd792fc6d892dff4,Bronx,2,10,210,explicit_appendix_cd,Bronx CD10,contract_wide_values_not_allocated_to_district,C52_NORTHEAST_BRONX_2292954.pdf,98
+AGING_C_301f462b538a238e,Queens,4,14,414,explicit_appendix_cd,Queens CD14,contract_wide_values_not_allocated_to_district,C53_OCEAN_BAY_COMMUNITY_1674000.pdf,97
+AGING_C_d0b581048533bf07,Queens,4,5,405,explicit_appendix_cd,Queens CD5,contract_wide_values_not_allocated_to_district,C54_PETER_CARDELLA_3465675.pdf,98
+AGING_C_6ed8e1fb241fdfe7,Manhattan,1,3,103,explicit_appendix_cd,"Brooklyn CD1, Manhattan CD3",contract_wide_values_not_allocated_to_district,C55_POLISH_AND_SLAVIC_CENTER_5012490.pdf,97
+AGING_C_6ed8e1fb241fdfe7,Brooklyn,3,1,301,explicit_appendix_cd,"Brooklyn CD1, Manhattan CD3",contract_wide_values_not_allocated_to_district,C55_POLISH_AND_SLAVIC_CENTER_5012490.pdf,97
+AGING_C_5a3c223e4f0cb30d,Queens,4,3,403,explicit_appendix_cd,"Queens CD3, Queens CD6, Queens CD8, Queens CD9",contract_wide_values_not_allocated_to_district,C56_QUEENS_COMMUNITY_HOUSE_11318663.pdf,97
+AGING_C_5a3c223e4f0cb30d,Queens,4,6,406,explicit_appendix_cd,"Queens CD3, Queens CD6, Queens CD8, Queens CD9",contract_wide_values_not_allocated_to_district,C56_QUEENS_COMMUNITY_HOUSE_11318663.pdf,97
+AGING_C_5a3c223e4f0cb30d,Queens,4,8,408,explicit_appendix_cd,"Queens CD3, Queens CD6, Queens CD8, Queens CD9",contract_wide_values_not_allocated_to_district,C56_QUEENS_COMMUNITY_HOUSE_11318663.pdf,97
+AGING_C_5a3c223e4f0cb30d,Queens,4,9,409,explicit_appendix_cd,"Queens CD3, Queens CD6, Queens CD8, Queens CD9",contract_wide_values_not_allocated_to_district,C56_QUEENS_COMMUNITY_HOUSE_11318663.pdf,97
+AGING_C_3635d670959fbcc7,Queens,4,5,405,explicit_appendix_cd,Queens CD5,contract_wide_values_not_allocated_to_district,C57_RABBI_ISRAEL_MEYER_HACOHEN_1905000.pdf,97
+AGING_C_2a5d2c35d4b3b5bc,Manhattan,1,12,112,explicit_appendix_cd,"BX CD6, BX CD9, BX CD10, BX CD11, BX CD12, MN CD12",contract_wide_values_not_allocated_to_district,C58_RAIN_22849964.pdf,97
+AGING_C_2a5d2c35d4b3b5bc,Bronx,2,6,206,explicit_appendix_cd,"BX CD6, BX CD9, BX CD10, BX CD11, BX CD12, MN CD12",contract_wide_values_not_allocated_to_district,C58_RAIN_22849964.pdf,97
+AGING_C_2a5d2c35d4b3b5bc,Bronx,2,9,209,explicit_appendix_cd,"BX CD6, BX CD9, BX CD10, BX CD11, BX CD12, MN CD12",contract_wide_values_not_allocated_to_district,C58_RAIN_22849964.pdf,97
+AGING_C_2a5d2c35d4b3b5bc,Bronx,2,10,210,explicit_appendix_cd,"BX CD6, BX CD9, BX CD10, BX CD11, BX CD12, MN CD12",contract_wide_values_not_allocated_to_district,C58_RAIN_22849964.pdf,97
+AGING_C_2a5d2c35d4b3b5bc,Bronx,2,11,211,explicit_appendix_cd,"BX CD6, BX CD9, BX CD10, BX CD11, BX CD12, MN CD12",contract_wide_values_not_allocated_to_district,C58_RAIN_22849964.pdf,97
+AGING_C_2a5d2c35d4b3b5bc,Bronx,2,12,212,explicit_appendix_cd,"BX CD6, BX CD9, BX CD10, BX CD11, BX CD12, MN CD12",contract_wide_values_not_allocated_to_district,C58_RAIN_22849964.pdf,97
+AGING_C_7cac3a3699b09aad,Queens,4,5,405,explicit_appendix_cd,Queens CD5,contract_wide_values_not_allocated_to_district,C59_RIDGEWOOD_OLDER_ADULT_CENTER_1868844.pdf,97
+AGING_C_2c776c72b03edda2,Bronx,2,8,208,explicit_appendix_cd,Bronx CD8,contract_wide_values_not_allocated_to_district,C61_RIVERDALE_SENIOR_SERVICES_3323499.pdf,97
+AGING_C_674f384ed9b58316,Manhattan,1,12,112,explicit_appendix_cd,Manhattan CD12,contract_wide_values_not_allocated_to_district,C62_RIVERSTONE_SENIOR_LIFE_2466000.pdf,97
+AGING_C_b5ffb6a7915270bf,Queens,4,12,412,explicit_appendix_cd,Queens CD12,contract_wide_values_not_allocated_to_district,C63_ROCHDALE_VILLAGE_1841400.pdf,98
+AGING_C_c211bd98ce2de9c1,Queens,4,1,401,explicit_appendix_cd,Queens CD1,contract_wide_values_not_allocated_to_district,C64_SAMARITAN_DAYTOP_VILLAGE_1674000.pdf,97
+AGING_C_d0df30cf7f76c5c6,Queens,4,7,407,explicit_appendix_cd,"Queens CD7, Queens CD11",contract_wide_values_not_allocated_to_district,C65_SAMUEL_FIELD_3741977.pdf,97
+AGING_C_d0df30cf7f76c5c6,Queens,4,11,411,explicit_appendix_cd,"Queens CD7, Queens CD11",contract_wide_values_not_allocated_to_district,C65_SAMUEL_FIELD_3741977.pdf,97
+AGING_C_19f1d0a1ffa0fb0c,Brooklyn,3,11,311,explicit_appendix_cd,Brooklyn CD11,contract_wide_values_not_allocated_to_district,C66_SBH_COMMUNITY_1870503.pdf,98
+AGING_C_d830c22efcf39b0b,Bronx,2,2,202,explicit_appendix_cd,Bronx CD 2,contract_wide_values_not_allocated_to_district,C67_SEBCO_DEVELOPMENT_2461215.pdf,97
+AGING_C_ed47e551b90493db,Brooklyn,3,11,311,explicit_appendix_cd,"Brooklyn CD11, Brooklyn CD15",contract_wide_values_not_allocated_to_district,C68_SEPHARDIC_MULTI_SERVICES_4263495.pdf,98
+AGING_C_ed47e551b90493db,Brooklyn,3,15,315,explicit_appendix_cd,"Brooklyn CD11, Brooklyn CD15",contract_wide_values_not_allocated_to_district,C68_SEPHARDIC_MULTI_SERVICES_4263495.pdf,98
+AGING_C_c13c7d7ba4229b0f,Manhattan,1,5,105,explicit_appendix_cd,"Bronx CD5, Brooklyn CD2, Manhattan CD5, Manhattan CD10",contract_wide_values_not_allocated_to_district,C69_SAGE_8714418.pdf,97
+AGING_C_c13c7d7ba4229b0f,Manhattan,1,10,110,explicit_appendix_cd,"Bronx CD5, Brooklyn CD2, Manhattan CD5, Manhattan CD10",contract_wide_values_not_allocated_to_district,C69_SAGE_8714418.pdf,97
+AGING_C_c13c7d7ba4229b0f,Bronx,2,5,205,explicit_appendix_cd,"Bronx CD5, Brooklyn CD2, Manhattan CD5, Manhattan CD10",contract_wide_values_not_allocated_to_district,C69_SAGE_8714418.pdf,97
+AGING_C_c13c7d7ba4229b0f,Brooklyn,3,2,302,explicit_appendix_cd,"Bronx CD5, Brooklyn CD2, Manhattan CD5, Manhattan CD10",contract_wide_values_not_allocated_to_district,C69_SAGE_8714418.pdf,97
+AGING_C_c666228884c0b562,Queens,4,13,413,explicit_appendix_cd,Queens CD13,contract_wide_values_not_allocated_to_district,C70_SNAP_7665399.pdf,97
+AGING_C_3419919987377a8e,Brooklyn,3,1,301,explicit_appendix_cd,Brooklyn CD1,contract_wide_values_not_allocated_to_district,C71_SOUTHSIDE_UNITED_HOUSING_1788186.pdf,98
+AGING_C_9303389065bf2cfc,Brooklyn,3,2,302,explicit_appendix_cd,"Brooklyn CD2, Brooklyn CD6, Queens CD1, Queens CD4",contract_wide_values_not_allocated_to_district,C72_RAICES_10575605.pdf,97
+AGING_C_9303389065bf2cfc,Brooklyn,3,6,306,explicit_appendix_cd,"Brooklyn CD2, Brooklyn CD6, Queens CD1, Queens CD4",contract_wide_values_not_allocated_to_district,C72_RAICES_10575605.pdf,97
+AGING_C_9303389065bf2cfc,Queens,4,1,401,explicit_appendix_cd,"Brooklyn CD2, Brooklyn CD6, Queens CD1, Queens CD4",contract_wide_values_not_allocated_to_district,C72_RAICES_10575605.pdf,97
+AGING_C_9303389065bf2cfc,Queens,4,4,404,explicit_appendix_cd,"Brooklyn CD2, Brooklyn CD6, Queens CD1, Queens CD4",contract_wide_values_not_allocated_to_district,C72_RAICES_10575605.pdf,97
+AGING_C_47aebd132b43b6ef,Brooklyn,3,9,309,explicit_appendix_cd,Brooklyn CD9,contract_wide_values_not_allocated_to_district,C73_ST_GABRIELS_EPISCOPAL_1674000.pdf,98
+AGING_C_e8c2ca21df093efa,Brooklyn,3,7,307,explicit_appendix_cd,Brooklyn CD7,contract_wide_values_not_allocated_to_district,C74_ST_JOHN_ST_MATTHEW_EMANUEL_1904175.pdf,98
+AGING_C_ee69ef7deefec8d9,Brooklyn,3,1,301,explicit_appendix_cd,Brooklyn CD1,contract_wide_values_not_allocated_to_district,C75_ST_NICKS_ALLIANCE_2730450.pdf,97
+AGING_C_b9a4c5d676f7dd0a,Manhattan,1,8,108,explicit_appendix_cd,Manhattan CD8,contract_wide_values_not_allocated_to_district,C76_STANLEY_M_ISAACS_2320456.pdf,98
+AGING_C_5a513897c6038462,Staten Island,5,2,502,explicit_appendix_cd,"Staten Island CD2, Staten Island CD3",contract_wide_values_not_allocated_to_district,C77_STATEN_ISLAND_COMM_SVCS_FRIENDSHIP_CLUBS_11256504.pdf,97
+AGING_C_5a513897c6038462,Staten Island,5,3,503,explicit_appendix_cd,"Staten Island CD2, Staten Island CD3",contract_wide_values_not_allocated_to_district,C77_STATEN_ISLAND_COMM_SVCS_FRIENDSHIP_CLUBS_11256504.pdf,97
+AGING_C_20aca6953d96a137,Manhattan,1,6,106,explicit_appendix_cd,Manhattan CD6,contract_wide_values_not_allocated_to_district,C78_STEIN_SENIOR_CENTER_2454954.pdf,97
+AGING_C_8fc2113b08bf8b99,Queens,4,2,402,explicit_appendix_cd,Queens CD2,contract_wide_values_not_allocated_to_district,C79_SUNNYSIDE_COMMUNITY_4065435.pdf,97
+AGING_C_f4c274d5c2f2fcc2,Brooklyn,3,7,307,explicit_appendix_cd,"Brooklyn CD7, Brooklyn CD10",contract_wide_values_not_allocated_to_district,C80_SUNSET_PARK_HEALTH_COUNCIL_4287237.pdf,97
+AGING_C_f4c274d5c2f2fcc2,Brooklyn,3,10,310,explicit_appendix_cd,"Brooklyn CD7, Brooklyn CD10",contract_wide_values_not_allocated_to_district,C80_SUNSET_PARK_HEALTH_COUNCIL_4287237.pdf,97
+AGING_C_0127d5af40b81cf5,Manhattan,1,3,103,explicit_appendix_cd,Manhattan CD3,contract_wide_values_not_allocated_to_district,C81_EDUCATIONAL_ALLIANCE_10279340.pdf,98
+AGING_C_278e2a5a4077eed8,Manhattan,1,4,104,explicit_appendix_cd,Manhattan CD4,contract_wide_values_not_allocated_to_district,C82_HUDSON_GUILD_3308876.pdf,97
+AGING_C_6a57fb36b1960691,Manhattan,1,7,107,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_6a57fb36b1960691,Bronx,2,8,208,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_6a57fb36b1960691,Bronx,2,10,210,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_6a57fb36b1960691,Bronx,2,12,212,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_6a57fb36b1960691,Brooklyn,3,1,301,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_6a57fb36b1960691,Brooklyn,3,5,305,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_6a57fb36b1960691,Brooklyn,3,13,313,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_6a57fb36b1960691,Brooklyn,3,15,315,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_6a57fb36b1960691,Brooklyn,3,18,318,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_6a57fb36b1960691,Queens,4,8,408,explicit_appendix_cd,"Bronx CD8, Bronx CD10, Bronx CD12, Brooklyn CD1, Brooklyn CD5, Brooklyn
+CD13, Brooklyn CD15 , Brooklyn CD18, Manhattan CD7, Queens CD8",contract_wide_values_not_allocated_to_district,C83_JASA_21651323.pdf,97
+AGING_C_21648c2a45e34fd4,Bronx,2,1,201,explicit_appendix_cd,"Bronx CD 1, Bronx CD6",contract_wide_values_not_allocated_to_district,C84_NSHOPP_4476311.pdf,97
+AGING_C_21648c2a45e34fd4,Bronx,2,6,206,explicit_appendix_cd,"Bronx CD 1, Bronx CD6",contract_wide_values_not_allocated_to_district,C84_NSHOPP_4476311.pdf,97
+AGING_C_afd6558ad89562e6,Manhattan,1,3,103,explicit_appendix_cd,Manhattan CD3,contract_wide_values_not_allocated_to_district,C85_UJC_OF_THE_EAST_SIDE_4286250.pdf,97
+AGING_C_3694b25efecaa79a,Brooklyn,3,7,307,explicit_appendix_cd,Brooklyn CD7,contract_wide_values_not_allocated_to_district,C86_UNITED_SENIOR_CITIZENS_OF_SUNSET_PARK_2659800.pdf,98
+AGING_C_3b7d029819394b64,Manhattan,1,3,103,explicit_appendix_cd,Manhattan CD3,contract_wide_values_not_allocated_to_district,C87_UNIVERSITY_SETTLEMENT_4061227.pdf,97
+AGING_C_5d3abc060b3e415c,Manhattan,1,4,104,explicit_appendix_cd,Manhattan CD4,contract_wide_values_not_allocated_to_district,C88_VISIONS_2952750.pdf,97
+AGING_C_3edc9b1c5b2cda86,Manhattan,1,12,112,explicit_appendix_cd,Manhattan CD12,contract_wide_values_not_allocated_to_district,C89_WASHINGTON_HEIGHTS_COMMUNITY_3055646.pdf,97
+AGING_C_7347fb7a9c11a22d,Brooklyn,3,3,303,explicit_appendix_cd,"Brooklyn CD3, Brooklyn CD16",contract_wide_values_not_allocated_to_district,C90_WAYSIDE_8684681.pdf,97
+AGING_C_7347fb7a9c11a22d,Brooklyn,3,16,316,explicit_appendix_cd,"Brooklyn CD3, Brooklyn CD16",contract_wide_values_not_allocated_to_district,C90_WAYSIDE_8684681.pdf,97
+AGING_C_c1e0426cb1b20084,Manhattan,1,7,107,explicit_appendix_cd,"Bronx CD1, Manhattan CD7",contract_wide_values_not_allocated_to_district,C91_WEST_SIDE_FEDERATION_5209467.pdf,97
+AGING_C_c1e0426cb1b20084,Bronx,2,1,201,explicit_appendix_cd,"Bronx CD1, Manhattan CD7",contract_wide_values_not_allocated_to_district,C91_WEST_SIDE_FEDERATION_5209467.pdf,97
+AGING_C_3edffdecdd32cb53,Bronx,2,3,203,explicit_appendix_cd,Bronx CD3,contract_wide_values_not_allocated_to_district,C92_WILLIAM_HODSON_1955154.pdf,98
+AGING_C_2f1a44785ee832aa,Bronx,2,9,209,explicit_appendix_cd,"Bronx CD9, Brooklyn CD14",contract_wide_values_not_allocated_to_district,C93_YMCA_OF_GREATER_NEW_YORK_3579000.pdf,97
+AGING_C_2f1a44785ee832aa,Brooklyn,3,14,314,explicit_appendix_cd,"Bronx CD9, Brooklyn CD14",contract_wide_values_not_allocated_to_district,C93_YMCA_OF_GREATER_NEW_YORK_3579000.pdf,97
+AGING_C_a3d139d31c3418e0,Brooklyn,3,14,314,explicit_appendix_cd,"Brooklyn CD14, Queens CD6, Queens CD8, Queens CD14",contract_wide_values_not_allocated_to_district,C94_YOUNG_ISRAEL_PROGRAMS_7505223.pdf,98
+AGING_C_a3d139d31c3418e0,Queens,4,6,406,explicit_appendix_cd,"Brooklyn CD14, Queens CD6, Queens CD8, Queens CD14",contract_wide_values_not_allocated_to_district,C94_YOUNG_ISRAEL_PROGRAMS_7505223.pdf,98
+AGING_C_a3d139d31c3418e0,Queens,4,8,408,explicit_appendix_cd,"Brooklyn CD14, Queens CD6, Queens CD8, Queens CD14",contract_wide_values_not_allocated_to_district,C94_YOUNG_ISRAEL_PROGRAMS_7505223.pdf,98
+AGING_C_a3d139d31c3418e0,Queens,4,14,414,explicit_appendix_cd,"Brooklyn CD14, Queens CD6, Queens CD8, Queens CD14",contract_wide_values_not_allocated_to_district,C94_YOUNG_ISRAEL_PROGRAMS_7505223.pdf,98
+AGING_C_9eeaa3409c600e6b,Manhattan,1,12,112,explicit_appendix_cd,Manhattan CD12,contract_wide_values_not_allocated_to_district,C95_YMYWHA_WASHINGTON_HEIGHTS_INWOOD_3188187.pdf,97
+AGING_C_92b47d9348f62321,Brooklyn,3,12,312,explicit_appendix_cd,Brooklyn CD12,contract_wide_values_not_allocated_to_district,C96_YMYWHA_OF_BORO_PARK_1507245.pdf,97
+AGING_C_d1225005e313a4bf,Bronx,2,8,208,explicit_appendix_cd,Bronx CD8,contract_wide_values_not_allocated_to_district,C97_YMYWHA_OF_THE_BRONX_2286000.pdf,98
+AGING_C_460cd5bc8ee2a738,Brooklyn,3,6,306,explicit_appendix_cd,"Brooklyn CD6, CD11",contract_wide_values_not_allocated_to_district,W11_AMICO_2210703.pdf,97
+AGING_C_460cd5bc8ee2a738,Brooklyn,3,11,311,explicit_appendix_cd,"Brooklyn CD6, CD11",contract_wide_values_not_allocated_to_district,W11_AMICO_2210703.pdf,97
+AGING_C_b320f6d85ccde461,Brooklyn,3,10,310,explicit_appendix_cd,Brooklyn CD10,contract_wide_values_not_allocated_to_district,W12_BAY_RIDGE_CENTER_7029608.pdf,97
+AGING_C_8d580ce636f08d61,Queens,4,3,403,explicit_appendix_cd,Queens CD3,contract_wide_values_not_allocated_to_district,W13_ELMCOR_3452625.pdf,98
+AGING_C_e5e16dd17443ce30,Manhattan,1,4,104,explicit_appendix_cd,"Manhattan CD4, CD5",contract_wide_values_not_allocated_to_district,W14_ENCORE_5217600.pdf,97
+AGING_C_e5e16dd17443ce30,Manhattan,1,5,105,explicit_appendix_cd,"Manhattan CD4, CD5",contract_wide_values_not_allocated_to_district,W14_ENCORE_5217600.pdf,97
+AGING_C_edcdd8dd3e9a9141,Manhattan,1,1,101,explicit_appendix_cd,"Manhattan CD1, CD2",contract_wide_values_not_allocated_to_district,W15_GREENWICH_HOUSE_9882233.pdf,97
+AGING_C_edcdd8dd3e9a9141,Manhattan,1,2,102,explicit_appendix_cd,"Manhattan CD1, CD2",contract_wide_values_not_allocated_to_district,W15_GREENWICH_HOUSE_9882233.pdf,97
+AGING_C_87128583c63cbc97,Manhattan,1,11,111,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD9, Manhattan CD11, Queens CD4",contract_wide_values_not_allocated_to_district,W16_IPRHE_16298964.pdf,97
+AGING_C_87128583c63cbc97,Bronx,2,1,201,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD9, Manhattan CD11, Queens CD4",contract_wide_values_not_allocated_to_district,W16_IPRHE_16298964.pdf,97
+AGING_C_87128583c63cbc97,Bronx,2,3,203,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD9, Manhattan CD11, Queens CD4",contract_wide_values_not_allocated_to_district,W16_IPRHE_16298964.pdf,97
+AGING_C_87128583c63cbc97,Bronx,2,9,209,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD9, Manhattan CD11, Queens CD4",contract_wide_values_not_allocated_to_district,W16_IPRHE_16298964.pdf,97
+AGING_C_87128583c63cbc97,Queens,4,4,404,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD9, Manhattan CD11, Queens CD4",contract_wide_values_not_allocated_to_district,W16_IPRHE_16298964.pdf,97
+AGING_C_71ec9f4a2736c57f,Staten Island,5,1,501,explicit_appendix_cd,"Staten Island CD1, CD2, CD3",contract_wide_values_not_allocated_to_district,W17_JCC_OF_STATEN_ISLAND_9433875.pdf,98
+AGING_C_71ec9f4a2736c57f,Staten Island,5,2,502,explicit_appendix_cd,"Staten Island CD1, CD2, CD3",contract_wide_values_not_allocated_to_district,W17_JCC_OF_STATEN_ISLAND_9433875.pdf,98
+AGING_C_71ec9f4a2736c57f,Staten Island,5,3,503,explicit_appendix_cd,"Staten Island CD1, CD2, CD3",contract_wide_values_not_allocated_to_district,W17_JCC_OF_STATEN_ISLAND_9433875.pdf,98
+AGING_C_c321c37686e14aa5,Manhattan,1,6,106,explicit_appendix_cd,"Manhattan CD6, CD8",contract_wide_values_not_allocated_to_district,W18_LENOX_HILL_10658448.pdf,97
+AGING_C_c321c37686e14aa5,Manhattan,1,8,108,explicit_appendix_cd,"Manhattan CD6, CD8",contract_wide_values_not_allocated_to_district,W18_LENOX_HILL_10658448.pdf,97
+AGING_C_233ce804b346c754,Manhattan,1,9,109,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD4, Bronx CD10, Bronx CD11, Manhattan
+CD9, Manhattan CD10",contract_wide_values_not_allocated_to_district,W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf,97
+AGING_C_233ce804b346c754,Manhattan,1,10,110,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD4, Bronx CD10, Bronx CD11, Manhattan
+CD9, Manhattan CD10",contract_wide_values_not_allocated_to_district,W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf,97
+AGING_C_233ce804b346c754,Bronx,2,1,201,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD4, Bronx CD10, Bronx CD11, Manhattan
+CD9, Manhattan CD10",contract_wide_values_not_allocated_to_district,W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf,97
+AGING_C_233ce804b346c754,Bronx,2,3,203,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD4, Bronx CD10, Bronx CD11, Manhattan
+CD9, Manhattan CD10",contract_wide_values_not_allocated_to_district,W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf,97
+AGING_C_233ce804b346c754,Bronx,2,4,204,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD4, Bronx CD10, Bronx CD11, Manhattan
+CD9, Manhattan CD10",contract_wide_values_not_allocated_to_district,W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf,97
+AGING_C_233ce804b346c754,Bronx,2,10,210,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD4, Bronx CD10, Bronx CD11, Manhattan
+CD9, Manhattan CD10",contract_wide_values_not_allocated_to_district,W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf,97
+AGING_C_233ce804b346c754,Bronx,2,11,211,explicit_appendix_cd,"Bronx CD1, Bronx CD3, Bronx CD4, Bronx CD10, Bronx CD11, Manhattan
+CD9, Manhattan CD10",contract_wide_values_not_allocated_to_district,W19_PRESBYTERIAN_SENIOR_SERVICES_17378882.pdf,97
+AGING_C_f44261fad66857f9,Brooklyn,3,1,301,explicit_appendix_cd,"Queens CD2, Brooklyn CD1, CD3, CD4, CD16",contract_wide_values_not_allocated_to_district,W20_RISEBORO_22496092.pdf,97
+AGING_C_f44261fad66857f9,Brooklyn,3,3,303,explicit_appendix_cd,"Queens CD2, Brooklyn CD1, CD3, CD4, CD16",contract_wide_values_not_allocated_to_district,W20_RISEBORO_22496092.pdf,97
+AGING_C_f44261fad66857f9,Brooklyn,3,4,304,explicit_appendix_cd,"Queens CD2, Brooklyn CD1, CD3, CD4, CD16",contract_wide_values_not_allocated_to_district,W20_RISEBORO_22496092.pdf,97
+AGING_C_f44261fad66857f9,Brooklyn,3,16,316,explicit_appendix_cd,"Queens CD2, Brooklyn CD1, CD3, CD4, CD16",contract_wide_values_not_allocated_to_district,W20_RISEBORO_22496092.pdf,97
+AGING_C_f44261fad66857f9,Queens,4,2,402,explicit_appendix_cd,"Queens CD2, Brooklyn CD1, CD3, CD4, CD16",contract_wide_values_not_allocated_to_district,W20_RISEBORO_22496092.pdf,97
+AGING_C_87fab67dd57be4fd,Queens,4,5,405,explicit_appendix_cd,"Queens CD5, CD6, CD7",contract_wide_values_not_allocated_to_district,W21_SELFHELP_17952666.pdf,97
+AGING_C_87fab67dd57be4fd,Queens,4,6,406,explicit_appendix_cd,"Queens CD5, CD6, CD7",contract_wide_values_not_allocated_to_district,W21_SELFHELP_17952666.pdf,97
+AGING_C_87fab67dd57be4fd,Queens,4,7,407,explicit_appendix_cd,"Queens CD5, CD6, CD7",contract_wide_values_not_allocated_to_district,W21_SELFHELP_17952666.pdf,97
+AGING_C_ce8f7d0e72bdbead,Bronx,2,10,210,explicit_appendix_cd,"Bronx CD10, Queens CD14",contract_wide_values_not_allocated_to_district,W22_JASA_10507693.pdf,97
+AGING_C_ce8f7d0e72bdbead,Queens,4,14,414,explicit_appendix_cd,"Bronx CD10, Queens CD14",contract_wide_values_not_allocated_to_district,W22_JASA_10507693.pdf,97
+AGING_C_609f195419cfc7b8,Bronx,2,2,202,explicit_appendix_cd,"Bronx CD2, CD3, CD9",contract_wide_values_not_allocated_to_district,W23_NSHOPP_6298251.pdf,97
+AGING_C_609f195419cfc7b8,Bronx,2,3,203,explicit_appendix_cd,"Bronx CD2, CD3, CD9",contract_wide_values_not_allocated_to_district,W23_NSHOPP_6298251.pdf,97
+AGING_C_609f195419cfc7b8,Bronx,2,9,209,explicit_appendix_cd,"Bronx CD2, CD3, CD9",contract_wide_values_not_allocated_to_district,W23_NSHOPP_6298251.pdf,97
+AGING_C_0f8a13bde00e7e94,Manhattan,1,11,111,explicit_appendix_cd,Manhattan CD11,contract_wide_values_not_allocated_to_district,W24_UNION_SETTLEMENT_6361426.pdf,97

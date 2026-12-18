@@ -1,0 +1,145 @@
+1 C06 dash_cells [None, None, None, None] page 97 
+2 C03 explicit_zero [0, 0, 0, 0] page 98 
+3 C27 positive_plan [700, 1200, 1200, 500] page 98 
+4 W14 explicit_zero [0, 0, 0, 0] page 97 
+5 C18 positive_plan [3521, 6500, 6500, 2979] page 97 
+6 C66 blank_cells [None, None, None, None] page 98 
+7 W24 positive_plan [3250, 6000, 6000, 2750] page 97 
+8 C29 explicit_zero [0, 0, 0, 0] page 97 
+9 C11 positive_plan [1354, 2500, 2500, 1146] page 97 
+10 C20 explicit_zero [0, 0, 0, 0] page 97 
+11 C05 explicit_zero [0, 0, 0, 0] page 97 
+12 C30 blank_cells [None, None, None, None] page 97 
+13 C21 positive_plan [992, 1700, 1700, 708] page 98 
+14 C31 explicit_zero [0, 0, 0, 0] page 97 
+15 C35 positive_plan [2167, 4000, 4000, 1833] page 97 
+16 C39 positive_plan [1780, 3052, 3052, 1272] page 98 
+17 C40 explicit_zero [0, 0, 0, 0] page 98 
+18 C41 explicit_zero [0, 0, 0, 0] page 98 
+19 C43 dash_cells [None, None, None, None] page 97 
+20 C84 explicit_zero [0, 0, 0, 0] page 97 
+21 W23 explicit_zero [0, 0, 0, 0] page 97 
+22 C56 positive_plan [7963, 14700, 14700, 6738] page 97 
+23 C58 positive_plan [15605, 28810, 28810, 13205] page 97 
+24 C61 positive_plan [6040, 11150, 11150, 5110] page 97 
+25 C88 positive_plan [28, 52, 52, 24] page 97 
+26 C59 blank_cells [None, None, None, None] page 97 
+27 C47 positive_plan [1354, 2500, 2500, 1146] page 97 
+28 C87 dash_cells [None, None, None, None] page 97 
+29 C97 positive_plan [1823, 3125, 3125, 1302] page 98 
+30 C78 explicit_zero [0, 0, 0, 0] page 97 
+31 C13 blank_cells [None, None, None, None] page 97 
+32 C08 positive_plan [4667, 8000, 8000, 3333] page 98 
+33 C51 positive_plan [438, 750, 750, 313] page 98 
+34 C70 positive_plan [8667, 16000, 16000, 7333] page 97 
+35 C17 positive_plan [28708, 53000, 53000, 24292] page 99 
+36 C55 blank_cells [None, None, None, None] page 97 
+37 W18 positive_plan [3250, 6000, 6000, 2750] page 97 
+38 W19 positive_plan [2817, 5200, 5200, 2383] page 98 
+39 C36 positive_plan [271, 500, 500, 229] page 97 
+40 C63 positive_plan [1960, 3360, 3360, 1400] page 98 
+41 C68 explicit_zero [0, 0, 0, 0] page 98 
+42 C10 positive_plan [2917, 5000, 5000, 2083] page 98 
+43 C89 positive_plan [1354, 2500, 2500, 1146] page 97 
+44 C74 positive_plan [1167, 2000, 2000, 833] page 98 
+45 W12 positive_plan [5855, 10810, 10810, 4955] page 97 
+46 C85 dash_cells [None, None, None, None] page 97 
+47 C94 positive_plan [2800, 4800, 4800, 2000] page 98 
+48 C01 positive_plan [3791, 6499, 6499, 2708] page 98 
+49 C02 positive_plan [244, 450, 450, 206] page 97 
+50 C04 explicit_zero [0, 0, 0, 0] page 98 
+51 C07 explicit_zero [0, 0, 0, 0] page 97 
+52 C09 blank_cells [None, None, None, None] page 97 
+53 C12 blank_cells [None, None, None, None] page 97 
+54 C16 positive_plan [921, 1700, 1700, 779] page 97 
+55 C19 dash_cells [None, None, None, None] page 98 
+56 C22 blank_cells [None, None, None, None] page 97 
+57 C23 blank_cells [None, None, None, None] page 97 
+58 C24 positive_plan [3250, 6000, 6000, 2750] page 97 
+59 C25 positive_plan [542, 1000, 1000, 458] page 97 
+60 C26 positive_plan [1760, 3250, 3250, 1490] page 97 
+61 C28 blank_cells [None, None, None, None] page 98 
+62 C32 explicit_zero [0, 0, 0, 0] page 97 
+63 C33 dash_cells [None, None, None, None] page 97 
+64 C34 blank_cells [None, None, None, None] page 97 
+65 C37 positive_plan [271, 500, 500, 229] page 97 
+66 C38 explicit_zero [0, 0, 0, 0] page 97 
+67 C42 explicit_zero [0, 0, 0, 0] page 97 
+68 C44 explicit_zero [0, 0, 0, 0] page 97 
+69 C45 blank_cells [None, None, None, None] page 97 
+70 C46 positive_plan [542, 1000, 1000, 458] page 97 
+71 C48 dash_cells [None, None, None, None] page 97 
+72 C49 positive_plan [1458, 2500, 2500, 1042] page 98 
+73 C50 explicit_zero [0, 0, 0, 0] page 97 
+74 C52 positive_plan [3792, 6500, 6500, 2708] page 98 
+75 C53 dash_cells [None, None, None, None] page 97 
+76 C54 positive_plan [2217, 3800, 3800, 1583] page 98 
+77 C57 dash_cells [None, None, None, None] page 97 
+78 C62 blank_cells [None, None, None, None] page 97 
+79 C64 positive_plan [68, 125, 125, 57] page 97 
+80 C65 positive_plan [10021, 18500, 18500, 8479] page 97 
+81 C67 positive_plan [832, 1536, 1536, 704] page 97 
+82 C69 no_transportation_row [None, None, None, None] page 97 
+83 C71 explicit_zero [0, 0, 0, 0] page 98 
+84 C72 explicit_zero [0, 0, 0, 0] page 97 
+85 C73 positive_plan [2917, 5000, 5000, 2083] page 98 
+86 C75 blank_cells [None, None, None, None] page 97 
+87 C76 positive_plan [88, 150, 150, 63] page 98 
+88 C77 positive_plan [10833, 20000, 20000, 9167] page 97 
+89 C79 positive_plan [1083, 2000, 2000, 917] page 97 
+90 C80 positive_plan [515, 950, 950, 435] page 97 
+91 C81 dash_cells [None, None, None, None] page 98 
+92 C82 dash_cells [None, None, None, None] page 97 
+93 C83 no_transportation_row [None, None, None, None] page 97 
+94 C86 blank_cells [None, None, None, None] page 98 
+95 C90 positive_plan [54, 100, 100, 46] page 97 
+96 C91 positive_plan [135, 250, 250, 115] page 97 
+97 C92 positive_plan [758, 1300, 1300, 542] page 98 
+98 C93 explicit_zero [0, 0, 0, 0] page 97 
+99 C95 positive_plan [2708, 5000, 5000, 2292] page 97 
+100 C96 positive_plan [542, 1000, 1000, 458] page 97 
+101 W11 explicit_zero [0, 0, 0, 0] page 97 
+102 W13 explicit_zero [0, 0, 0, 0] page 98 
+103 W15 explicit_zero [0, 0, 0, 0] page 97 
+104 W16 explicit_zero [0, 0, 0, 0] page 97 
+105 W17 positive_plan [14000, 24000, 24000, 10000] page 98 
+106 W20 positive_plan [9208, 17000, 17000, 7792] page 97 
+107 W21 explicit_zero [0, 0, 0, 0] page 97 
+108 W22 positive_plan [7028, 12975, 12975, 5947] page 97 
+COUNTS Counter({'positive_plan': 53, 'explicit_zero': 27, 'blank_cells': 15, 'dash_cells': 11, 'no_transportation_row': 2})
+
+{
+  "cohort": "Nine supplied original Transportation contracts, FY2024-FY2026",
+  "contract_count": 9,
+  "annual_budget_usd": 4745143,
+  "three_year_budget_usd": 14235429,
+  "annual_individual_rides": 72201,
+  "annual_group_rides_listed": 17546,
+  "contracts_with_group_row": 6,
+  "contracts_without_group_row": [
+    "106",
+    "538",
+    "614"
+  ],
+  "raw_group_passenger_units_available": false,
+  "no_dollaride_named_counterparty_files": 17,
+  "not_actual_volume": true,
+  "no_mixing_with_FY22_23": true,
+  "old_budget_conflicts": [
+    {
+      "source_file": "196_REGIONAL_AID_FOR_INTERIM_NEEDS_831358.pdf",
+      "page": 3,
+      "note": "Upper fiscal-year table total 831358 differs from lower Contract Total Amount 813358. Both values retained; lower value is 18000 less."
+    },
+    {
+      "source_file": "367_NEW_YORK_FOUNDATION_1539298.pdf",
+      "page": 3,
+      "note": "Upper fiscal-year table total 1539298 differs from lower Contract Total Amount 769649. Both values retained; lower value is annual amount."
+    },
+    {
+      "source_file": "44Z_ALLEN_AME_CHURCH_1154196.pdf",
+      "page": 3,
+      "note": "Upper fiscal-year table total 1154196 differs from lower Contract Total Amount 577098. Both values retained; lower value is annual amount."
+    }
+  ]
+}

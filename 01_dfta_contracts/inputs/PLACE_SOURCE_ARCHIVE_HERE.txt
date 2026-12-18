@@ -1,0 +1,5 @@
+Place FOIL Request-20261105T022416Z-1-001.zip in this folder.
+Obtain it from the team's original shared materials. It is not included here.
+The notebook uses only 127 PDFs and 2 Excel files under Department of Aging.
+Do not unzip it manually. The program checks each required member's SHA-256.
+Alternatively, change ARCHIVE in the notebook or set the FOIL_ARCHIVE environment variable.

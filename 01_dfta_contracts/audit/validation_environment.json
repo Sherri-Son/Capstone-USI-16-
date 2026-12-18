@@ -1,0 +1,16 @@
+{
+  "openpyxl": "3.1.5",
+  "pdfplumber": "0.11.9",
+  "pypdf": "6.21.4",
+  "pypdfium2": "5.13.0",
+  "nbformat": "5.11.1",
+  "nbclient": "0.11.0",
+  "ipykernel": "7.4.0",
+  "nbconvert": "7.17.2",
+  "python": "3.12.14",
+  "notebook_execution": "8 of 8 code cells, fresh kernel, no errors",
+  "original_scripts_sha256_verified": 18,
+  "original_user_workbook_unchanged": true,
+  "visual_check": "Rendered HTML inspected at 1440x1000: introduction, comparison table, example, and limitations; no page-level horizontal overflow.",
+  "scope": "Python kernel execution verified. JupyterLab GUI was not launched; saved notebook/HTML were inspected."
+}

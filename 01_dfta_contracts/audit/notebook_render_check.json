@@ -1,0 +1,18 @@
+{
+  "title": "Notebook",
+  "headings": [
+    "1. Setup and paths¶",
+    "2. Validate the original source revisions¶",
+    "3. Extract and normalize contract records¶",
+    "4. Reuse and supplement the sponsor's summary¶",
+    "5. Read annual service values and RFP reference tables¶",
+    "6. Select the seven project tables and export¶",
+    "7. Compare every output cell with the supplied workbook¶",
+    "8. Read a small, traceable example¶",
+    "What can be reused, and what cannot?¶"
+  ],
+  "bodyScrollWidth": 1440,
+  "viewport": 1440,
+  "pageHeight": 4185,
+  "tables": 2
+}

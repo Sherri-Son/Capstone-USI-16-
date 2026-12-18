@@ -1,0 +1,59 @@
+{
+  "core_tables": [
+    {
+      "file": "aging_contracts.csv",
+      "records": 125,
+      "fields": 21,
+      "source_file": "aging_contracts.csv"
+    },
+    {
+      "file": "aging_transportation_plans.csv",
+      "records": 502,
+      "fields": 11,
+      "source_file": "aging_transportation_plans.csv"
+    },
+    {
+      "file": "aging_service_areas.csv",
+      "records": 332,
+      "fields": 9,
+      "source_file": "aging_service_areas.csv"
+    },
+    {
+      "file": "annual_service_by_program.csv",
+      "records": 134,
+      "fields": 16,
+      "source_file": "annual_service_by_program.csv"
+    },
+    {
+      "file": "oac_transport_directory.csv",
+      "records": 80,
+      "fields": 18,
+      "source_file": "oac_transport_directory.csv"
+    },
+    {
+      "file": "zip_cd_crosswalk.csv",
+      "records": 274,
+      "fields": 13,
+      "source_file": "zip_cd_crosswalk.csv"
+    },
+    {
+      "file": "transportation_budgets.csv",
+      "records": 43,
+      "fields": 13,
+      "source_file": "aging_annual_budgets.csv",
+      "filter": "Contract document_family in TRANSPORTATION or TRANSPORTATION_RENEWAL"
+    }
+  ],
+  "selection_rule": "Keep variables that identify historical service providers, documented coverage, transportation service targets, reported annual service volumes, historical program locations or transport-specific funding.",
+  "excluded_from_main": {
+    "CTP payments": "Accounting lines lack trip counts and origins/destinations; no defensible spatial or per-trip denominator.",
+    "CTG fares and maps": "Historical car-service pricing, largely sedan service; not current AAR/NEMT/WAV operating prices or verified service geography.",
+    "DOH events and general contract terms": "Workflow/background rather than analysis observations.",
+    "Historical RFP priority/statistics/procurement": "Context only; no current neighborhood demand or supply measurement.",
+    "OAC/OACN budgets": "432 rows fund multiple services and cannot isolate transportation spending."
+  },
+  "derived_fields": {
+    "oac_transport_directory.borocd": "Borough code (Manhattan 1, Bronx 2, Brooklyn 3, Queens 4, Staten Island 5) plus the two-digit reported service Community District. Service association, not geocoded address location."
+  },
+  "source_integrity": "Full CSV extraction and source lineage retained in csv and metadata; analysis selection does not alter original files."
+}

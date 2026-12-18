@@ -1,0 +1,194 @@
+{
+  "purpose": "Regenerate measured inputs from original Aging PDFs and the supplied summary workbook",
+  "source_dir": "C:\\Users\\wmdgod\\Desktop\\2026fall\\capstone\\Dollaride_Dataset_Code_2026-11-18\\outputs\\work\\sources\\aging-20261020\\Department of Aging",
+  "cache_dir": "C:\\Users\\wmdgod\\Desktop\\2026fall\\capstone\\Dollaride_Dataset_Code_2026-11-18\\outputs\\work\\regenerated_inputs",
+  "page_manifest": "C:\\Users\\wmdgod\\Desktop\\2026fall\\capstone\\Dollaride_Dataset_Code_2026-11-18\\reviewed_inputs\\page_manifest.json",
+  "page_manifest_use": "SHA-256-checked page locations only; no old measured values loaded",
+  "document_families": {
+    "Transportation contract": 9,
+    "Transportation renewal contract": 8,
+    "OAC contract": 94,
+    "RFP reference (not an awarded contract)": 2,
+    "OACN network contract": 14
+  },
+  "oac_transportation_statuses": {
+    "dash_cells": 11,
+    "explicit_zero": 27,
+    "positive_plan": 53,
+    "blank_cells": 15,
+    "no_transportation_row": 2
+  },
+  "manual_rules": {
+    "renewal_units_FY22_FY23_printed_total": {
+      "106": [
+        28500,
+        28500,
+        57000
+      ],
+      "196": [
+        21500,
+        21500,
+        43000
+      ],
+      "246": [
+        40000,
+        50000,
+        null
+      ],
+      "309": [
+        31000,
+        31000,
+        62000
+      ],
+      "367": [
+        40500,
+        40500,
+        81000
+      ],
+      "446": [
+        32000,
+        32000,
+        64000
+      ],
+      "44Z": [
+        23500,
+        23500,
+        47000
+      ],
+      "538": [
+        52560,
+        52560,
+        105120
+      ]
+    },
+    "renewal_lower_labeled_budget_totals": {
+      "106": 1058256,
+      "196": 813358,
+      "246": 1801896,
+      "309": 1155054,
+      "367": 769649,
+      "446": 1154890,
+      "44Z": 577098,
+      "538": 1747074
+    },
+    "renewal_borough_and_district_lists": {
+      "106": [
+        "Bronx",
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "196": [
+        "Bronx",
+        [
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      "246": [
+        "Brooklyn",
+        []
+      ],
+      "309": [
+        "Manhattan",
+        [
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      "367": [
+        "Manhattan",
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ]
+      ],
+      "446": [
+        "Queens",
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "44Z": [
+        "Queens",
+        [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "538": [
+        "Staten Island",
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    "renewal_rules_source_pages": "Physical page 2 (service area/term) and page 3 (FY table); historical reviewed transcriptions, not newly inferred values",
+    "W19_transportation_table_page": 98,
+    "fixed_source_collection": "127 PDFs: 108 OAC/OACN, 9 FY2024-2026 transportation agreements, 8 FY2022-2023 renewals, 2 RFP references; 121 summary detail rows",
+    "source_specific_term_constants": {
+      "older_renewal_term": [
+        "2021-07-01",
+        "2023-06-30"
+      ],
+      "new_transportation_term": [
+        "2023-07-01",
+        "2026-06-30"
+      ],
+      "new_transportation_listed_renewal": [
+        "2026-07-01",
+        "2029-06-30"
+      ],
+      "OAC_plan_fiscal_year_columns": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "verification": "Original new-agreement dates are asserted in PDF text; build_aging independently verifies printed renewal dates and units. Listed renewal dates do not prove execution."
+    },
+    "curated_interpretations": "Original script embeds reviewed English summaries of service/eligibility/WAV provisions and constants age 60+, 249 minimum service days, group minimum 5. These are collection-specific interpretations with source-page references, not model-generated conclusions on this rerun. Group rides times 5 is a derived planning minimum, not observed passengers.",
+    "rules_scope": "Only the supplied fixed collection; preserve unresolved unit definitions and source conflicts"
+  },
+  "summary_provenance": "DFTA Contracts sheet: row 3 A:U headers; 121 source-file-bearing detail rows; source row retained. Four earlier renewal PDFs are absent from this summary.",
+  "limitations": [
+    "No OCR",
+    "OAC blank/dash/missing rows are not zeros",
+    "Contract plans are historical planned service, not observed rides or current fleet supply",
+    "No new visual review is claimed",
+    "Renewal manual values remain explicit; downstream build_aging independently rechecks their printed plan values"
+  ],
+  "original_script_sha256": {
+    "oac": "5bc3168c255e66f5dfd00a537abd934aac548a9abbb82d6e33c4727825789434",
+    "transport": "554a33d1b6c42764beb3b36dedcd6bf3fea26cf76c693a9e8cd6c84a3dd70f80"
+  }
+}

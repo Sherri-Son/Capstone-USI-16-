@@ -1,0 +1,51 @@
+[
+  {
+    "table": "aging_contracts.csv",
+    "sheet_name": "Aging Contracts",
+    "rows": 125,
+    "columns": 21,
+    "sha256": "bdd9d6cddfe48cd5a69c699478e8032ed68c8d355b966d056eaba52b6eadca12"
+  },
+  {
+    "table": "transportation_budgets.csv",
+    "sheet_name": "Transport Budgets",
+    "rows": 43,
+    "columns": 13,
+    "sha256": "5bb6b64d146e5fe864076b3741d461d9defd5f07860d6c83d0629b73053ebbfb"
+  },
+  {
+    "table": "aging_transportation_plans.csv",
+    "sheet_name": "Aging Service Plans",
+    "rows": 502,
+    "columns": 11,
+    "sha256": "5820a48b3dd4fc5454e03fa4c2d5cbfeaf1a13092b3520d1f2b5a7e5cc88fc34"
+  },
+  {
+    "table": "aging_service_areas.csv",
+    "sheet_name": "Aging Service Areas",
+    "rows": 332,
+    "columns": 9,
+    "sha256": "89db983eec7fb453ca2a7ae4721eaa557915c1b8c30f967fcb9aee3c499f9de5"
+  },
+  {
+    "table": "annual_service_by_program.csv",
+    "sheet_name": "Annual Service Volumes",
+    "rows": 134,
+    "columns": 16,
+    "sha256": "35a339963eb1382b0080f4ad35ebb446ade1d96eef79d9620d76d778950be736"
+  },
+  {
+    "table": "oac_transport_directory.csv",
+    "sheet_name": "OAC Transport Directory",
+    "rows": 80,
+    "columns": 18,
+    "sha256": "9cc498b0baef861135197bd3dfad2b27d90e3e41cacabe1b3bb94b2a177d53fe"
+  },
+  {
+    "table": "zip_cd_crosswalk.csv",
+    "sheet_name": "ZIP CD Crosswalk",
+    "rows": 274,
+    "columns": 13,
+    "sha256": "987034e46125b87c42a7293e085ea9e5ebf211e9583cf3cb0a10eff5373d5981"
+  }
+]

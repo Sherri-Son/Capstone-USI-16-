@@ -1,0 +1,239 @@
+﻿entry_id,fiscal_year,borough,community_district_raw,program_name,street_address,city,state,zip_code,directory_average_one_way_rides_per_week,rides_status,days_hours_raw,service_purpose_raw,website,source_file,pdf_page,source_row
+OAC-FY2023-P068-R01,2023,Bronx,2,SEBCO Older Adult Center,"887 Southern Blvd,",Bronx,NY,10459,32,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",sebcodevelopment.org,Transportation_RFP_2023.pdf,68,1
+OAC-FY2023-P068-R02,2023,Bronx,3,William Hodson Community Center,1320 Webster Ave.,Bronx,NY,10456,27,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM",Social Services,,Transportation_RFP_2023.pdf,68,2
+OAC-FY2023-P068-R03,2023,Bronx,5,BronxWorks Morris,80 East 181st St,Bronx,NY,10453,46,reported_in_directory,"Mon-Fri:
+8:00AM-6:00PM","Medical & Social
+Services",bronxworks.org,Transportation_RFP_2023.pdf,68,3
+OAC-FY2023-P068-R04,2023,Bronx,6,RAIN Mt. Carmel OAC,2405 Southern Boulevard,Bronx,NY,10462,32,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",raininc.org,Transportation_RFP_2023.pdf,68,4
+OAC-FY2023-P068-R05,2023,Bronx,8,Riverdale Y: New Beginnings,5625 Arlington Ave,Bronx,NY,10471,65,reported_in_directory,"Mon: 5:30AM-8:00PM
+Tues: 7:00AM-9:00PM
+Wed: 5:30AM-8:00PM
+Thur: 7:00AM-9:00PM
+Fri: 7:00AM-4:00PM
+Sat: CLOSED
+Sun: 8:00AM-5:00PM","Medical & Social
+Services",riverdaley.org,Transportation_RFP_2023.pdf,68,5
+OAC-FY2023-P069-R01,2023,Bronx,10,Northeast Bronx Older Adult Center,2968 Bruckner Blvd.,Bronx,NY,10465,135,reported_in_directory,"Mon-Fri:
+9:00AM-4:00PM","Medical & Social
+Services",stbenedictchurchny.org/northeast-bronx-senior-center,Transportation_RFP_2023.pdf,69,1
+OAC-FY2023-P069-R02,2023,Bronx,10,RAIN Middletown OAC,3035 Middletown Road,Bronx,NY,10461,129,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",raininc.org,Transportation_RFP_2023.pdf,69,2
+OAC-FY2023-P069-R03,2023,Bronx,11,RAIN Boston Road OAC,2424 Boston Rd,Bronx,NY,10467,108,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",raininc.org,Transportation_RFP_2023.pdf,69,3
+OAC-FY2023-P069-R04,2023,Bronx,11,Bronx House,990 Pelham Parkway South,Bronx,NY,10461,104,reported_in_directory,"Mon-Fri:
+8:00AM-10:00PM
+Sat-Sun:
+9:00AM-5:00PM",Social Services,bronxhouse.org,Transportation_RFP_2023.pdf,69,4
+OAC-FY2023-P069-R05,2023,Bronx,11,RAIN Eastchester Latin Soul Café OAC,1246 Burke Ave,Bronx,NY,10469,65,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",raininc.org,Transportation_RFP_2023.pdf,69,5
+OAC-FY2023-P070-R01,2023,Bronx,12,RAIN Nereid OAC,720 Nereid Avenue,Bronx,NY,10466,83,reported_in_directory,"Mon-Fri:
+9:00AM-4:00PM","Medical & Social
+Services",raininc.org,Transportation_RFP_2023.pdf,70,1
+OAC-FY2023-P070-R02,2023,Bronx,12,RAIN Boston Secor OAC,3540 Bivona Street,Bronx,NY,10475,46,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",raininc.org,Transportation_RFP_2023.pdf,70,2
+OAC-FY2023-P070-R03,2023,Bronx,12,RAIN Boston East OAC,3450 Boston Road,Bronx,NY,10469,31,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",raininc.org,Transportation_RFP_2023.pdf,70,3
+OAC-FY2023-P074-R01,2023,Brooklyn,1,Pete McGuinness Older Adult Center,715 Leonard St,Brooklyn,NY,11222,63,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",ccbq.org/senior-centers/pete-mcguinness-senior-center/,Transportation_RFP_2023.pdf,74,1
+OAC-FY2023-P074-R02,2023,Brooklyn,2,Grace Agard Harewood Neighborhood Older Adult Center,966 Fulton St,Brooklyn,NY,11238,160,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://www.fortgreenecouncil.org/graceagard,Transportation_RFP_2023.pdf,74,2
+OAC-FY2023-P074-R03,2023,Brooklyn,3,Tompkins Park Older Adult Center,550 Greene Avenue,Brooklyn,NY,11216,2,reported_in_directory,"Mon-Fri:
+9:00AM-3:00PM",Social Services,http://wordnyc.org/centers/,Transportation_RFP_2023.pdf,74,3
+OAC-FY2023-P074-R04,2023,Brooklyn,5,Vandalia Older Adult Center,47 Vandalia Avenue,Brooklyn,NY,11239,63,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.milldev.org/active-adult-centers/vandalia-older-adult-center,Transportation_RFP_2023.pdf,74,4
+OAC-FY2023-P074-R05,2023,Brooklyn,5,Penn Wortman Older Adult Center,895 Pennsylvania Avenue,Brooklyn,NY,11207,42,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.milldev.org/active-adult-centers/penn-wortman-older-adult-center,Transportation_RFP_2023.pdf,74,5
+OAC-FY2023-P075-R01,2023,Brooklyn,7,Prospect Hill,283 Prospect Ave,Brooklyn,NY,11215,42,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,75,1
+OAC-FY2023-P075-R02,2023,Brooklyn,8,Albany Older Adult Center,196 Albany Avenue,Brooklyn,NY,11213,52,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://www.fortgreenecouncil.org/albanynsc,Transportation_RFP_2023.pdf,75,2
+OAC-FY2023-P075-R03,2023,Brooklyn,9,St. Gabriel’s Older Adult Center,331 Hawthorne Street,Brooklyn,NY,11225,104,reported_in_directory,"Mon-Fri:
+10:00AM-2:00PM",Social Services,https://stgabrielschurchbrooklyn.org/ministries/older-adult-center/,Transportation_RFP_2023.pdf,75,3
+OAC-FY2023-P075-R04,2023,Brooklyn,10,Shore Hill Older Adult Center,9000 Shore Road,Brooklyn,NY,11209,20,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,75,4
+OAC-FY2023-P075-R05,2023,Brooklyn,11,SBH Senior Division,1963 McDonald Avenue,Brooklyn,NY,11223,104,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://sbhonline.org/division/senior-services/,Transportation_RFP_2023.pdf,75,5
+OAC-FY2023-P076-R01,2023,Brooklyn,12,Agudath Israel of America Boro Park Senior Citizens Center,1258 45th Street,Brooklyn,NY,11219,52,reported_in_directory,"Mon-Fri:
+9:00AM-4:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,76,1
+OAC-FY2023-P076-R02,2023,Brooklyn,12,CCNS Narrows Older Adult Center,930 53rd Street,Brooklyn,NY,11219,104,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.ccbq.org/senior-centers/narrows-senior-center/,Transportation_RFP_2023.pdf,76,2
+OAC-FY2023-P076-R03,2023,Brooklyn,12,Boro Park YM-YWHA,4912 14th Ave,Brooklyn,NY,11219,21,reported_in_directory,"Mon-Fri:
+9:00AM-4:30PM",Medical Services,https://www.boroparky.org,Transportation_RFP_2023.pdf,76,3
+OAC-FY2023-P076-R04,2023,Brooklyn,13,JCCGSI Coney Island Seaside Innovative Older Adults Center,3001 W 37th St,Brooklyn,NY,11224,52,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM","Medical & Social
+Services",https://www.jccgci.org/our-services/senior-support-systems/senior-centers/,Transportation_RFP_2023.pdf,76,4
+OAC-FY2023-P076-R05,2023,Brooklyn,13,JCCGCI Haber House Older Adult Center,3024 W 24th St,Brooklyn,NY,11224,21,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM","Medical & Social
+Services",https://www.jccgci.org/our-services/senior-support-systems/senior-centers/,Transportation_RFP_2023.pdf,76,5
+OAC-FY2023-P077-R01,2023,Brooklyn,14,Council of Peoples Organization: Halal Older Adult Center,1075-1077 Coney Island Avenue,Brooklyn,NY,11230,35,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://copo.org/senior-center/,Transportation_RFP_2023.pdf,77,1
+OAC-FY2023-P077-R02,2023,Brooklyn,14,Young Israel Senior Services of Midwood,1694 Ocean Ave,Brooklyn,NY,11230,100,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,77,2
+OAC-FY2023-P077-R03,2023,Brooklyn,15,CCNS The Bay Older Adult Center,3643 Nostrand Avenue,Brooklyn,NY,11229,83,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,77,3
+OAC-FY2023-P077-R04,2023,Brooklyn,16,CCNS Riverway Innovative Older Adult Center,230 Riverdale Ave,Brooklyn,NY,11212,104,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://www.ccbq.org/senior-centers/riverway-innovative-senior-center/,Transportation_RFP_2023.pdf,77,4
+OAC-FY2023-P077-R05,2023,Brooklyn,17,Remsen Sarita Jean Older Adult Center,3304 Clarendon Road,Brooklyn,NY,11210,52,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,77,5
+OAC-FY2023-P078-R01,2023,Brooklyn,18,Bergen Basin Abe Stark Older Adult Center,10315 Farragut Road,Brooklyn,NY,11236,63,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.milldev.org/active-adult-centers/abe-stark-older-adult-center,Transportation_RFP_2023.pdf,78,1
+OAC-FY2023-P082-R01,2023,Manhattan,2,Chinese-American Planning Council: Open Door Senior Citizen Center,168 Grand St.,New York,NY,10013,31,reported_in_directory,"Mon-Fri:
+8:30AM-5:00PM","Medical & Social
+Services",https://www.cpc-nyc.org/programs/family-support/open-door-senior-center,Transportation_RFP_2023.pdf,82,1
+OAC-FY2023-P082-R02,2023,Manhattan,2,NYFSC Mott Street Older Adult Center,180 Mott St.,New York,NY,10012,4,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM",Social Services,https://www.nyfsc.org/support-services/senior-centers/,Transportation_RFP_2023.pdf,82,2
+OAC-FY2023-P082-R03,2023,Manhattan,3,Chinatown Older Adult Center,55 Chrystie St.,New York,NY,10012,2,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://www.cpc-nyc.org/programs/family-support/chinatown-senior-center,Transportation_RFP_2023.pdf,82,3
+OAC-FY2023-P082-R04,2023,Manhattan,3,NYFSC LaGuardia Older Adult Center,280 Cherry St.,New York,NY,10002,4,reported_in_directory,"Mon-Fri:
+8:00AM-4:30PM","Medical & Social
+Services",https://www.nyfsc.org/support-services/senior-centers/,Transportation_RFP_2023.pdf,82,4
+OAC-FY2023-P083-R01,2023,Manhattan,4,VISIONS Center on Aging Older Adult Center,135 West 23rd St.,New York,NY,10011,1,reported_in_directory,"Mon-Fri:
+9:00AM-8:00PM",Medical Services,https://seniorcenter.visionsvcb.org/home,Transportation_RFP_2023.pdf,83,1
+OAC-FY2023-P083-R02,2023,Manhattan,7,Goddard Riverside LSNC Older Adult Center,250 West 65th St.,New York,NY,,10,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://goddard.org,Transportation_RFP_2023.pdf,83,2
+OAC-FY2023-P083-R03,2023,Manhattan,7,Center at the Red Oak,135 W 106th St.,New York,NY,10025,5,reported_in_directory,"Mon-Fri:
+8:30AM-4:00PM","Medical & Social
+Services",https://www.wsfssh.org/senior-center/,Transportation_RFP_2023.pdf,83,3
+OAC-FY2023-P083-R04,2023,Manhattan,8,Stanley Isaacs NSC/Holmes Older Adult Center,415 E 93rd St,New York,NY,10128,3,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM",Social Services,https://isaacscenter.org//senior-services/,Transportation_RFP_2023.pdf,83,4
+OAC-FY2023-P083-R05,2023,Manhattan,9,Hamilton Grange Neighborhood Older Adult Center,420 West 145th St.,New York,NY,10032,135,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,83,5
+OAC-FY2023-P084-R01,2023,Manhattan,10,CANAAN Senior Service Center,1428 5th Avenue,New York,NY,10035,42,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,84,1
+OAC-FY2023-P084-R02,2023,Manhattan,11,CBN Leonard Covello (ISC) Senior Program,312 East 109th St,New York,NY,10029,35,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://www.carterburdennetwork.org/covello,Transportation_RFP_2023.pdf,84,2
+OAC-FY2023-P084-R03,2023,Manhattan,12,COTHOA Luncheon Club,2005 Amsterdam Avenue,New York,NY,10032,52,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://cothoa.com/html/centers.cfm,Transportation_RFP_2023.pdf,84,3
+OAC-FY2023-P084-R04,2023,Manhattan,12,COTHOA Polo Grounds Older Adult Center,2965 Frederick Douglass Blvd.,New York,NY,10039,52,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://cothoa.com/html/centers.cfm,Transportation_RFP_2023.pdf,84,4
+OAC-FY2023-P084-R05,2023,Manhattan,12,COTHOA Ralph J. Rangel Social Club,159-36 Harlem River Drive,New York,NY,10039,16,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://cothoa.com/html/centers.cfm,Transportation_RFP_2023.pdf,84,5
+OAC-FY2023-P085-R01,2023,Manhattan,12,COTHOA Mary McLeod Bethune Center for Older Adults,1970 Amsterdam Ave.,New York,NY,10032,16,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://cothoa.com/html/centers.cfm,Transportation_RFP_2023.pdf,85,1
+OAC-FY2023-P085-R02,2023,Manhattan,12,NYFSC Dyckman Older Adult Center,3754 10th Ave.,New York,NY,10034,4,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM","Medical & Social
+Services",https://www.nyfsc.org/support-services/senior-centers/,Transportation_RFP_2023.pdf,85,2
+OAC-FY2023-P085-R03,2023,Manhattan,12,R.A.I.N. Inwood Older Adult Center,84 Vermilyea Avenue,New York,NY,10034,109,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.raininc.org/locations/,Transportation_RFP_2023.pdf,85,3
+OAC-FY2023-P085-R04,2023,Manhattan,12,Washington Heights Neighborhood Older Adult Center,650 West 187th St.,New York,NY,10033,52,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,85,4
+OAC-FY2023-P085-R05,2023,Manhattan,12,Center for Adults Living Well @ the Y,54 Nagle Avenue,New York,NY,10040,104,reported_in_directory,"Mon-Fri:
+9:00AM-5:30PM","Medical & Social
+Services",https://www.ywhi.org/adults/calw/,Transportation_RFP_2023.pdf,85,5
+OAC-FY2023-P089-R01,2023,Queens,1,CCNS Peter J. DellaMonica Older Adult Center,23-1131 Road,Long Island City,NY,11106,104,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.ccbq.org/older-adult-centers/dellamonica-steinway-older-adult-center/,Transportation_RFP_2023.pdf,89,1
+OAC-FY2023-P089-R02,2023,Queens,1,Queensbridge Center,10-25 41st Avenue,Long Island City,NY,11101,42,reported_in_directory,"Mon-Fri:
+8:00AM-3:00PM","Medical & Social
+Services",https://www.riissettlement.org/programs/senior-services/programs/,Transportation_RFP_2023.pdf,89,2
+OAC-FY2023-P089-R03,2023,Queens,1,Woodside Older Adult Center,50-37 Newtown Road,Flushing,NY,11377,3,reported_in_directory,"Mon-Fri:
+7:45AM-3:45PM",Social Services,http://www.samaritanvillage.org/people-we-serve/seniors,Transportation_RFP_2023.pdf,89,3
+OAC-FY2023-P089-R04,2023,Queens,2,Sunnyside Community Services Older Adult Center,43-39 39th Street,Long Island City,NY,11104,146,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM","Medical & Social
+Services",https://www.scsny.org,Transportation_RFP_2023.pdf,89,4
+OAC-FY2023-P089-R05,2023,Queens,3,Catherine Sheridan Older Adult Center,35-24 83rd Street,Flushing,NY,11372,104,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM","Medical & Social
+Services",https://www.ccbq.org/older-adult-centers/catherine-sheridan-older-adult-center/,Transportation_RFP_2023.pdf,89,5
+OAC-FY2023-P090-R01,2023,Queens,3,Florence E. Smith Older Adult Center,102-19 34 Avenue,Flushing,NY,11368,42,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.fesscenter.org,Transportation_RFP_2023.pdf,90,1
+OAC-FY2023-P090-R02,2023,Queens,3,Queens Center for Gay Seniors,37-06 77th Street,FLUSHING,NY,11372,73,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://www.qchnyc.org/qcgs,Transportation_RFP_2023.pdf,90,2
+OAC-FY2023-P090-R03,2023,Queens,5,Peter Cardella Older Adult Center,68-52 Fresh Pond Rd.,Ridgewood,NY,11385,79,reported_in_directory,"Mon-Fri:
+9:00AM-4:00PM","Medical & Social
+Services",https://www.cardellaseniors.org,Transportation_RFP_2023.pdf,90,3
+OAC-FY2023-P090-R04,2023,Queens,6,QHC Forest Hills Older Adult Center,108-25 62nd Drive,Flushing,NY,11375,104,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.qchnyc.org,Transportation_RFP_2023.pdf,90,4
+OAC-FY2023-P090-R05,2023,Queens,6,Rego Park Older Adult Center,97-30 Queens Blvd,Flushing,NY,11374,21,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.qchnyc.org,Transportation_RFP_2023.pdf,90,5
+OAC-FY2023-P091-R01,2023,Queens,7,Angelo Petromelis College Point Older Adult Center,13-28 123rd Street,Flushing,NY,11356,47,reported_in_directory,"Mon-Fri:
+8:00AM-3:00PM","Medical & Social
+Services",https://hanac.org/programs-services/senior-programs/senior-centers/angelo-petromelis/,Transportation_RFP_2023.pdf,91,1
+OAC-FY2023-P091-R02,2023,Queens,7,Korean Community Center,37-06 111th Street,Flushing,NY,11368,52,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,91,2
+OAC-FY2023-P091-R03,2023,Queens,7,Bay Terrace Older Adult Center,21200 23rd Avenue,Flushing,NY,11360,177,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://www.commonpointqueens.org/program/bay-terrace-older-adult-center/,Transportation_RFP_2023.pdf,91,3
+OAC-FY2023-P091-R04,2023,Queens,8,QCH Pomonok Older Adult Center,67-09 Kissena Blvd,Flushing,NY,11367,63,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.qchnyc.org,Transportation_RFP_2023.pdf,91,4
+OAC-FY2023-P091-R05,2023,Queens,9,CCNS Woodhaven-Richmond Hill Older Adult Center,89-02 91st Street,JAMAICA,NY,11421,125,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.ccbq.org,Transportation_RFP_2023.pdf,91,5
+OAC-FY2023-P092-R01,2023,Queens,10,CCNS Howard Beach Older Adult Center,155-55 Cross Bay Blvd,Jamaica,NY,11414,104,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.ccbq.org,Transportation_RFP_2023.pdf,92,1
+OAC-FY2023-P092-R02,2023,Queens,11,CCNS Bayside Older Adult Center,221-15 Horace Harding Expressway,Flushing,NY,11364,208,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.ccbq.org,Transportation_RFP_2023.pdf,92,2
+OAC-FY2023-P092-R03,2023,Queens,11,Sam Field Older Adult Center,58-20 Little Neck Pkwy,Flushing,NY,11362,208,reported_in_directory,"Mon-Fri:
+9:00AM-4:00PM","Medical & Social
+Services",https://www.commonpointqueens.org/program/sam-field-senior-center/,Transportation_RFP_2023.pdf,92,3
+OAC-FY2023-P092-R04,2023,Queens,12,Allen AME Community Theodora G. Jackson Center,92-47 165th St Jamaica NY 11433,Jamaica,NY,11433,9,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",http://acsccny.org,Transportation_RFP_2023.pdf,92,4
+OAC-FY2023-P092-R05,2023,Queens,12,Allen AME Community Senior Citizens Centers - Linden Blvd,166-01 Linden Blvd.,Queens,NY,11434,9,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",http://acsccny.org,Transportation_RFP_2023.pdf,92,5
+OAC-FY2023-P093-R01,2023,Queens,12,Rochdale Village Older Adult Center,169-65 137th Avenue,Jamaica,NY,11434,70,reported_in_directory,"Mon-Fri:
+9:00AM-5:00PM","Medical & Social
+Services",https://rochdalevillage.com/content/senior-center,Transportation_RFP_2023.pdf,93,1
+OAC-FY2023-P093-R02,2023,Queens,13,Eastern Queens Older Adult Center,80-45 Winchester Blvd Bldg. 4,Jamaica,NY,11427,417,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM","Medical & Social
+Services",https://snapqueens.org/senior-centers/eastern-queens,Transportation_RFP_2023.pdf,93,2
+OAC-FY2023-P093-R03,2023,Queens,13,Brookville Older Adult Center,133-33 Brookville Boulevard,Jamaica,NY,11422,365,reported_in_directory,"Mon-Fri:
+8:30AM-4:30PM","Medical & Social
+Services",https://snapqueens.org/senior-centers/brookville,Transportation_RFP_2023.pdf,93,3
+OAC-FY2023-P093-R04,2023,Queens,14,CCNS Seaside Older Adult Center,320 Beach 94th Street,Far Rockaway,NY,11693,104,reported_in_directory,"Mon-Fri: 8:00AM-
+4:00PM","Medical & Social
+Services",https://www.ccbq.org,Transportation_RFP_2023.pdf,93,4
+OAC-FY2023-P096-R01,2023,Staten Island,1,Anderson Neighborhood Older Adult Center,120 Anderson Avenue,Staten Island,NY,10302,161,reported_in_directory,"Mon-Fri:
+7:00AM-3:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,96,1
+OAC-FY2023-P096-R02,2023,Staten Island,2,West Brighton Neighborhood Older Adult Center,230 Broadway,Staten Island,NY,10310,161,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",,Transportation_RFP_2023.pdf,96,2
+OAC-FY2023-P096-R03,2023,Staten Island,3,Great Kills Older Adult Center,11 Sampson Avenue,Staten Island,NY,10308,604,reported_in_directory,"Mon-Fri:
+8:00AM-4:00PM","Medical & Social
+Services",https://www.statenislandfriendshipclubs.com,Transportation_RFP_2023.pdf,96,3

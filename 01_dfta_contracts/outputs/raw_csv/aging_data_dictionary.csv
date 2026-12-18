@@ -1,0 +1,98 @@
+﻿table,grain,primary_key,field,storage_type,blank_count,definition
+aging_contracts,One source contract PDF,contract_id,contract_id,text,0,Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts.
+aging_contracts,One source contract PDF,contract_id,provider_id,text,0,Stable name-group ID AGING_P_ plus first 16 SHA256 characters of normalized name. A name group may need further legal entity resolution.
+aging_contracts,One source contract PDF,contract_id,program_id,text,0,DFTA/NYC Aging program identifier. Repeated identifiers can span contract versions and are not a unique contract key.
+aging_contracts,One source contract PDF,contract_id,document_family,text,0,"OAC, OACN, TRANSPORTATION, or TRANSPORTATION_RENEWAL based on the original document scope."
+aging_contracts,One source contract PDF,contract_id,provider_name_raw,text,0,Provider organization name retained from Appendix C or the contract party clause.
+aging_contracts,One source contract PDF,contract_id,provider_name_normalized,text,0,Uppercase provider name with punctuation removed and whitespace collapsed. No fuzzy merges.
+aging_contracts,One source contract PDF,contract_id,government_party,text,0,Purchasing government party specified in the agreement.
+aging_contracts,One source contract PDF,contract_id,contract_start,date ISO-8601,0,"ISO date of stated term start. OAC uses body Article II, dedicated originals use Appendix C, renewals use Article 2."
+aging_contracts,One source contract PDF,contract_id,contract_end,date ISO-8601,0,ISO date of stated term end using the same source basis as contract_start.
+aging_contracts,One source contract PDF,contract_id,term_source_page,integer,0,One-based physical PDF page supporting contract_start and contract_end.
+aging_contracts,One source contract PDF,contract_id,appendix_start,date ISO-8601,8,"ISO start date printed in Appendix C, retained alongside body date. Null for short renewals without Appendix C."
+aging_contracts,One source contract PDF,contract_id,appendix_end,date ISO-8601,8,"ISO end date printed in Appendix C, retained alongside body date. Null for short renewals without Appendix C."
+aging_contracts,One source contract PDF,contract_id,term_conflict_flag,boolean,0,True when body term dates and Appendix C dates disagree. See aging_quality_issues.
+aging_contracts,One source contract PDF,contract_id,listed_renewal_start,date ISO-8601,8,ISO start date of possible renewal printed in the original contract.
+aging_contracts,One source contract PDF,contract_id,listed_renewal_end,date ISO-8601,8,ISO end date of possible renewal printed in the original contract.
+aging_contracts,One source contract PDF,contract_id,renewal_execution_status,text,0,Execution of a later renewal is unverified from the supplied original contract.
+aging_contracts,One source contract PDF,contract_id,current_service_status,text,0,Historical stated contract terms do not establish current operating status as of dataset date.
+aging_contracts,One source contract PDF,contract_id,payment_ceiling_usd,integer,8,Maximum whole-agreement payment stated in the body. USD. Blank when not separately extracted from the short renewal.
+aging_contracts,One source contract PDF,contract_id,budget_table_total_usd,integer,0,Printed whole-agreement total in the annual budget table. USD.
+aging_contracts,One source contract PDF,contract_id,budget_annual_sum_usd,integer,0,Calculated sum of annual budget columns. USD. Kept separately from printed total and body ceiling.
+aging_contracts,One source contract PDF,contract_id,lower_labeled_budget_total_usd,integer,117,Value printed as Contract Total Amount below the upper budget table in short renewals. USD.
+aging_contracts,One source contract PDF,contract_id,budget_conflict_flag,boolean,0,True when the printed budget representations disagree. No silent replacement of a source value.
+aging_contracts,One source contract PDF,contract_id,budget_scope,text,0,Whole agreement across all covered services. OAC/OACN amounts cover multiple senior-service categories.
+aging_contracts,One source contract PDF,contract_id,currency,text,0,ISO currency code USD.
+aging_contracts,One source contract PDF,contract_id,service_area_raw,text,0,"Contract's printed service-area language, preserving named boroughs, districts and ranges."
+aging_contracts,One source contract PDF,contract_id,service_area_page,integer,0,One-based physical PDF page of the service-area clause or Appendix C list.
+aging_contracts,One source contract PDF,contract_id,transportation_plan_status,text,0,"OAC status positive_plan, explicit_zero, blank_cells, dash_cells, or no_transportation_row; dedicated contracts use dedicated_transportation_plan."
+aging_contracts,One source contract PDF,contract_id,service_scope,text,0,Older adult center/network bundle or dedicated older-adult transportation program.
+aging_contracts,One source contract PDF,contract_id,observed_actual_trips,integer,125,Reserved nullable field. No actual completed-trip measure is supplied by this contract extraction.
+aging_contracts,One source contract PDF,contract_id,observed_wav_fleet_count,integer,125,Reserved nullable field. No measured wheelchair-accessible fleet count is supplied by this extraction.
+aging_contracts,One source contract PDF,contract_id,actual_operating_data_status,text,0,Availability status for actual operational trip or fleet measures.
+aging_contracts,One source contract PDF,contract_id,dollaride_named_contract_party,boolean,0,Whether Dollaride is the named party in the reviewed agreement. False across these source contracts.
+aging_contracts,One source contract PDF,contract_id,source_file,text,0,"Original PDF basename, retained for exact source lookup."
+aging_contracts,One source contract PDF,contract_id,source_relative_path,text,0,Path from project root to the original source PDF. Source files are kept untouched.
+aging_contracts,One source contract PDF,contract_id,source_sha256,text,0,"SHA256 of the complete original PDF, compared with prior extraction inventory before reuse."
+aging_contracts,One source contract PDF,contract_id,pdf_page_count,integer,0,Number of physical pages in source PDF.
+aging_contracts,One source contract PDF,contract_id,verification_scope,text,0,Scope of source verification. Key-field checks do not imply a full legal review.
+aging_contracts,One source contract PDF,contract_id,dataset_as_of,date ISO-8601,0,"ISO date of this extraction package and validation, not the original contract date."
+aging_providers,One exactly normalized provider name group,provider_id,provider_id,text,0,Stable name-group ID AGING_P_ plus first 16 SHA256 characters of normalized name. A name group may need further legal entity resolution.
+aging_providers,One exactly normalized provider name group,provider_id,provider_name_normalized,text,0,Uppercase provider name with punctuation removed and whitespace collapsed. No fuzzy merges.
+aging_providers,One exactly normalized provider name group,provider_id,provider_names_raw,text,0,"Distinct source names grouped under this exact normalization rule, separated by |."
+aging_providers,One exactly normalized provider name group,provider_id,contract_document_count,integer,0,Number of source contract PDFs assigned to this normalized name group.
+aging_providers,One exactly normalized provider name group,provider_id,entity_resolution_basis,text,0,Algorithm used for provider name grouping.
+aging_providers,One exactly normalized provider name group,provider_id,legal_entity_verification,text,0,Indicates that normalized name grouping has not independently verified legal identity.
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,contract_id,text,0,Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts.
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,borough,text,0,Standard NYC borough name. Citywide is kept separately with blank district and BoroCD.
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,borough_code,integer,1,"NYC code 1 Manhattan, 2 Bronx, 3 Brooklyn, 4 Queens, 5 Staten Island."
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,community_district,integer,1,"Numeric community district within its borough, within the 59 ordinary NYC districts."
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,borocd,integer,1,"NYC BoroCD join code, borough_code * 100 + community_district. Blank for unallocated citywide coverage."
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,geography_basis,text,0,"Whether district was explicitly listed, expanded from an all-borough clause, or retained as unallocated citywide."
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,service_area_raw,text,0,"Contract's printed service-area language, preserving named boroughs, districts and ranges."
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,measure_allocation,text,0,Contract measures stay at contract grain. They are not allocated to each linked district.
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,source_file,text,0,"Original PDF basename, retained for exact source lookup."
+aging_service_area_bridge,"One contract and listed community district, or an unallocated citywide record",contract_id|borough|community_district,pdf_page,integer,0,"One-based physical page of source PDF, not the footer's internal numbering."
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,contract_id,text,0,Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts.
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,fiscal_year,integer,0,"Ending year of NYC fiscal year, July 1 of prior calendar year through June 30. Numeric YYYY."
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,budget_usd,integer,0,Planned whole-agreement budget for this fiscal-year column. USD.
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,currency,text,0,ISO currency code USD.
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,measurement_basis,text,0,contract_budget or contract_plan. Both represent contractual planning quantities.
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,period_start,date ISO-8601,0,Intersection of stated body contract term with NYC fiscal year start; ISO date.
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,period_end,date ISO-8601,0,Intersection of stated body contract term with NYC fiscal year end; ISO date.
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,period_coverage,text,0,full_fiscal_year or partial_fiscal_year. OAC FY2022 and FY2025 are partial contract-year columns.
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,period_basis,text,0,How fiscal-year overlap dates were derived.
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,term_conflict_flag,boolean,0,True when body term dates and Appendix C dates disagree. See aging_quality_issues.
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,source_file,text,0,"Original PDF basename, retained for exact source lookup."
+aging_annual_budgets,One contract and NYC fiscal year,contract_id|fiscal_year,pdf_page,integer,0,"One-based physical page of source PDF, not the footer's internal numbering."
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,contract_id,text,0,Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts.
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,fiscal_year,integer,0,"Ending year of NYC fiscal year, July 1 of prior calendar year through June 30. Numeric YYYY."
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,service_code,text,0,"INDIVIDUAL_RIDES, GROUP_RIDES, TRAN_RENEWAL_UNDEFINED, or OAC_TRANSPORTATION_COMBINED. Keep their units separate."
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,service_label_raw,text,0,Transportation category label from the source plan. Footnote superscripts are removed from the readable label.
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,planned_units,integer,121,Numeric plan value for the category and fiscal year. Blank when unavailable. Unit interpretation depends on service_code.
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,raw_cell,text,77,"Original cell representation retained where available. Blank, dash and numeric zero are distinguished through value_status."
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,value_status,text,0,"reported_positive, reported_zero, blank_cells, dash_cells, no_transportation_row, or service_row_not_listed."
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,unit_definition,text,0,Source-supported counting meaning. Older TRAN renewals refer to the original contract and leave the exact definition unresolved here.
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,service_components,text,0,"Components included in the service category. OAC combines escort/assisted, individual and group transportation."
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,measurement_basis,text,0,contract_budget or contract_plan. Both represent contractual planning quantities.
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,comparable_unit_group,text,0,Code for the counting definition. Aggregate only within a compatible group and comparable reporting period.
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,period_coverage,text,0,full_fiscal_year or partial_fiscal_year. OAC FY2022 and FY2025 are partial contract-year columns.
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,source_file,text,0,"Original PDF basename, retained for exact source lookup."
+aging_transportation_plans,"One contract, fiscal year and transportation service category",contract_id|fiscal_year|service_code,pdf_page,integer,0,"One-based physical page of source PDF, not the footer's internal numbering."
+aging_evidence,One extracted field or field group and source-page excerpt,evidence_id,evidence_id,text,0,Unique evidence-row ID. Rebuilt in deterministic source order.
+aging_evidence,One extracted field or field group and source-page excerpt,evidence_id,contract_id,text,0,Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts.
+aging_evidence,One extracted field or field group and source-page excerpt,evidence_id,field_name,text,0,"Master or fact field, or tightly related field group, supported by the excerpt."
+aging_evidence,One extracted field or field group and source-page excerpt,evidence_id,extracted_value,text,0,Value(s) supported by the excerpt. Multiple annual values use a | separator.
+aging_evidence,One extracted field or field group and source-page excerpt,evidence_id,source_file,text,0,"Original PDF basename, retained for exact source lookup."
+aging_evidence,One extracted field or field group and source-page excerpt,evidence_id,source_sha256,text,0,"SHA256 of the complete original PDF, compared with prior extraction inventory before reuse."
+aging_evidence,One extracted field or field group and source-page excerpt,evidence_id,pdf_page,integer,0,"One-based physical page of source PDF, not the footer's internal numbering."
+aging_evidence,One extracted field or field group and source-page excerpt,evidence_id,source_excerpt,text,0,Targeted original PDF text excerpt or explicit row-absence description. Personal contact fields are excluded.
+aging_evidence,One extracted field or field group and source-page excerpt,evidence_id,verification_method,text,0,How original PDF key-page or geometric cell checks were carried out.
+aging_quality_issues,One documented inconsistency per contract and issue code,issue_id,issue_id,text,0,Stable combination of contract_id and issue code.
+aging_quality_issues,One documented inconsistency per contract and issue code,issue_id,contract_id,text,0,Stable document ID AGING_C_ plus first 16 source SHA256 characters. Distinct PDFs with the same program ID remain distinct contracts.
+aging_quality_issues,One documented inconsistency per contract and issue code,issue_id,issue_code,text,0,"term_conflict, budget_conflict, or budget_ceiling_conflict."
+aging_quality_issues,One documented inconsistency per contract and issue code,issue_id,severity,text,0,Data-quality review severity for the extracted fields.
+aging_quality_issues,One documented inconsistency per contract and issue code,issue_id,affected_fields,text,0,"Fields affected by the inconsistency, separated by |."
+aging_quality_issues,One documented inconsistency per contract and issue code,issue_id,description,text,0,Concrete source discrepancy and treatment.
+aging_quality_issues,One documented inconsistency per contract and issue code,issue_id,source_file,text,0,"Original PDF basename, retained for exact source lookup."
+aging_quality_issues,One documented inconsistency per contract and issue code,issue_id,pdf_page,integer,0,"One-based physical page of source PDF, not the footer's internal numbering."

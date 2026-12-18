@@ -1,0 +1,52 @@
+{
+  "comparison_passed": true,
+  "cells_compared_including_headers": 18941,
+  "sheets": [
+    {
+      "sheet": "Aging Contracts",
+      "data_rows": 125,
+      "columns": 21,
+      "different_cells": 0
+    },
+    {
+      "sheet": "Transport Budgets",
+      "data_rows": 43,
+      "columns": 13,
+      "different_cells": 0
+    },
+    {
+      "sheet": "Aging Service Plans",
+      "data_rows": 502,
+      "columns": 11,
+      "different_cells": 0
+    },
+    {
+      "sheet": "Aging Service Areas",
+      "data_rows": 332,
+      "columns": 9,
+      "different_cells": 0
+    },
+    {
+      "sheet": "Annual Service Volumes",
+      "data_rows": 134,
+      "columns": 16,
+      "different_cells": 0
+    },
+    {
+      "sheet": "OAC Transport Directory",
+      "data_rows": 80,
+      "columns": 18,
+      "different_cells": 0
+    },
+    {
+      "sheet": "ZIP CD Crosswalk",
+      "data_rows": 274,
+      "columns": 13,
+      "different_cells": 0
+    }
+  ],
+  "mismatches": [],
+  "actual_sha256": "9a12fb251730b9a9f4cb5b11f02a9685cbfae313ae8c48d36c42f081af46a6d6",
+  "reference_sha256": "83c51c6b4110d49aaa1b0ef077789b18b6e6f74d491404e01141cec38f824e95",
+  "meaning": "Reproduction equivalence, not independent proof that every original source interpretation is correct."
+}
